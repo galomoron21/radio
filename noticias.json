@@ -1,117 +1,309 @@
 {
- "t": 1796407157247,
+ "t": 1796432348514,
  "items": [
   {
    "tema": "actualidad",
-   "titulo": "Árboles navideños artificiales: 6 medidas básicas para evitar cortocircuitos e incendios en el hogar",
-   "bajada": "Especialistas recomiendan desconectar la iluminación antes de dormir y comprobar el estado de cada conexión.",
-   "leer": "Árboles navideños artificiales: 6 medidas básicas para evitar cortocircuitos e incendios en el hogar. Especialistas recomiendan desconectar la iluminación antes de dormir y comprobar el estado de cada conexión.",
+   "titulo": "Altas temperaturas amenazan la producción de uva pisquera: el mar frente a Ica está 7 °C más caliente",
+   "bajada": "El Senamhi alertó que el aumento térmico puede adelantar la maduración de la vid, elevar su demanda de agua y afectar la calidad de la fruta destinada a la elaboración de pisco.",
+   "leer": "Altas temperaturas amenazan la producción de uva pisquera: el mar frente a Ica está 7 °C más caliente. El Senamhi alertó que el aumento térmico puede adelantar la maduración de la vid, elevar su demanda de agua y afectar la calidad de la fruta destinada a la elaboración de pisco.",
    "fuente": "infobae.com",
-   "t": 1796406981000
+   "t": 1796432018000
   },
   {
    "tema": "actualidad",
-   "titulo": "Sony abrió la preventa de PS5 reacondicionadas desde USD 499: no hay consolas nuevas",
-   "bajada": "Las unidades usadas y certificadas tienen garantía de un año y se enviarán este mes de diciembre, en plena temporada de compras navideñas.",
-   "leer": "Sony abrió la preventa de PS5 reacondicionadas desde USD 499: no hay consolas nuevas. Las unidades usadas y certificadas tienen garantía de un año y se enviarán este mes de diciembre, en plena temporada de compras navideñas.",
+   "titulo": "Se viene de nuevo el calor agobiante: qué día llegará a 33°C la temperatura máxima y cuándo lloverá",
+   "bajada": "El pronóstico anticipa un ascenso térmico desde el viernes y jornadas calurosas durante el fin de semana largo; las posibilidades de precipitaciones serán muy bajas en el período informado.",
+   "leer": "Se viene de nuevo el calor agobiante: qué día llegará a 33°C la temperatura máxima y cuándo lloverá. El pronóstico anticipa un ascenso térmico desde el viernes y jornadas calurosas durante el fin de semana largo; las posibilidades de precipitaciones serán muy bajas en el período informado.",
+   "fuente": "lanacion.com.ar",
+   "t": 1796431920000
+  },
+  {
+   "tema": "actualidad",
+   "titulo": "Qué dijo Gabriel Rolón sobre los momentos de la vida que son irrepetibles",
+   "bajada": "El reconocido psicoanalista indagó en la construcción de la plenitud y de las situaciones en las que la persona construye en sí misma un espacio capaz de albergar algún tipo de felicidad.",
+   "leer": "Qué dijo Gabriel Rolón sobre los momentos de la vida que son irrepetibles. El reconocido psicoanalista indagó en la construcción de la plenitud y de las situaciones en las que la persona construye en sí misma un espacio capaz de albergar algún tipo de felicidad.",
+   "fuente": "lanacion.com.ar",
+   "t": 1796431920000
+  },
+  {
+   "tema": "actualidad",
+   "titulo": "Super Niño 2026: qué se espera en la Argentina (y el mundo) del fenómeno que la ONU calificó como “el más intenso” de la historia moderna",
+   "bajada": "Los últimos pronósticos anticipan la llegada de un calor agobiante y lluvias intensas en distintas regiones del país; las autoridades alertaron: “Ya está haciendo daño”.",
+   "leer": "Super Niño 2026: qué se espera en la Argentina (y el mundo) del fenómeno que la ONU calificó como “el más intenso” de la historia moderna. Los últimos pronósticos anticipan la llegada de un calor agobiante y lluvias intensas en distintas regiones del país; las autoridades alertaron: “Ya está haciendo daño”.",
+   "fuente": "lanacion.com.ar",
+   "t": 1796431920000
+  },
+  {
+   "tema": "actualidad",
+   "titulo": "Un exasesor de seguridad de Donald Trump fue condenado a seis meses de prisión por usar información clasificada tras su paso por la Casa Blanca",
+   "bajada": "John Bolton también deberá pagar una multa de USD 2,25 millones. Se había declarado culpable de un cargo relacionado con el manejo ilegal de información de defensa.",
+   "leer": "Un exasesor de seguridad de Donald Trump fue condenado a seis meses de prisión por usar información clasificada tras su paso por la Casa Blanca. John Bolton también deberá pagar una multa de USD 2,25 millones. Se había declarado culpable de un cargo relacionado con el manejo ilegal de información de defensa.",
    "fuente": "infobae.com",
-   "t": 1796406900000
+   "t": 1796431903000
+  },
+  {
+   "tema": "actualidad",
+   "titulo": "Nuevas lluvias intensas vuelven a inundar Piura: el agua llega hasta la cintura en varios sectores de la ciudad",
+   "bajada": "Una tormenta eléctrica acompañó este jueves el aguacero que anegó El Chilcal, Dos Grifos y otras cuencas ciegas de la ciudad norteña, donde el agua alcanzó la cintura de los transeúntes apenas una semana después del devastador temporal del 26 de noviembre.",
+   "leer": "Nuevas lluvias intensas vuelven a inundar Piura: el agua llega hasta la cintura en varios sectores de la ciudad. Una tormenta eléctrica acompañó este jueves el aguacero que anegó El Chilcal, Dos Grifos y otras cuencas ciegas de la ciudad norteña, donde el agua alcanzó la cintura de los transeúntes apenas una semana después del devastador temporal del 26 de noviembre.",
+   "fuente": "infobae.com",
+   "t": 1796431889000
+  },
+  {
+   "tema": "actualidad",
+   "titulo": "Cómo construir crédito en Estados Unidos siendo inmigrante y qué cambió en 2026 para quienes usan ITIN",
+   "bajada": "Una orden ejecutiva abrió una revisión de las reglas sobre identificación bancaria, aunque no estableció la prohibición inmediata de operar con ese número.",
+   "leer": "Cómo construir crédito en Estados Unidos siendo inmigrante y qué cambió en 2026 para quienes usan ITIN. Una orden ejecutiva abrió una revisión de las reglas sobre identificación bancaria, aunque no estableció la prohibición inmediata de operar con ese número.",
+   "fuente": "clarin.com",
+   "t": 1796429759000
+  },
+  {
+   "tema": "actualidad",
+   "titulo": "Una carpa precaria y temperaturas bajo cero: Nueva York demanda a ICE para frenar un centro de detención de mujeres",
+   "bajada": "El centro, con capacidad para albergar 100 mujeres, está en sus etapas finales de construcción. La gobernadora del estado de Nueva York y la Fiscal General Letitia James dijeron que el ICE no ha respondido a sus preguntas sobre cómo proveerán los servicios básicos.",
+   "leer": "Una carpa precaria y temperaturas bajo cero: Nueva York demanda a ICE para frenar un centro de detención de mujeres. El centro, con capacidad para albergar 100 mujeres, está en sus etapas finales de construcción. La gobernadora del estado de Nueva York y la Fiscal General Letitia James dijeron que el ICE no ha respondido a sus preguntas sobre cómo proveerán los servicios básicos.",
+   "fuente": "clarin.com",
+   "t": 1796429392000
   },
   {
    "tema": "fútbol",
-   "titulo": "Santino Reartes fue seleccionado por Racing Club y Almirante Brown",
+   "titulo": "Video: el arriesgado lujo de Bono ante Darwin Núñez",
+   "bajada": "El marroquí, posible refuerzo de River, se animó a pisarla ante el delantero uruguayo, durante el partido del Al Hilal frente al Al-Diriyah.",
+   "leer": "Video: el arriesgado lujo de Bono ante Darwin Núñez. El marroquí, posible refuerzo de River, se animó a pisarla ante el delantero uruguayo, durante el partido del Al Hilal frente al Al-Diriyah.",
+   "fuente": "ole.com.ar",
+   "t": 1796429199000
+  },
+  {
+   "tema": "actualidad",
+   "titulo": "Diseño de baños: qué alternativas a la ducha abierta están incorporando los profesionales",
+   "bajada": "Buscan conservar la amplitud de los baños modernos y resolver algunos inconvenientes de las duchas sin cerramiento.",
+   "leer": "Diseño de baños: qué alternativas a la ducha abierta están incorporando los profesionales. Buscan conservar la amplitud de los baños modernos y resolver algunos inconvenientes de las duchas sin cerramiento.",
+   "fuente": "clarin.com",
+   "t": 1796429039000
+  },
+  {
+   "tema": "fútbol",
+   "titulo": "Tensión en San Lorenzo: números en rojo, contactos con la oposición y hasta amenazas de renuncia",
+   "bajada": "El Ciclón busca un nuevo manager para rearmar el plantel profesional, mientras la cúpula azulgrana busca alternativas para salir de la crisis económica e institucional.",
+   "leer": "Tensión en San Lorenzo: números en rojo, contactos con la oposición y hasta amenazas de renuncia. El Ciclón busca un nuevo manager para rearmar el plantel profesional, mientras la cúpula azulgrana busca alternativas para salir de la crisis económica e institucional.",
+   "fuente": "ole.com.ar",
+   "t": 1796429012000
+  },
+  {
+   "tema": "fútbol",
+   "titulo": "La Selección femenina venció a Uruguay y cerró una fecha FIFA más que positiva",
+   "bajada": "Tras el triunfo ante Alemania, el equipo de Portanova le ganó 2-1 a la Celeste y cerró una doble fecha de amistosos con buenas sensaciones de cara al Mundial de Brasil.",
+   "leer": "La Selección femenina venció a Uruguay y cerró una fecha FIFA más que positiva. Tras el triunfo ante Alemania, el equipo de Portanova le ganó 2-1 a la Celeste y cerró una doble fecha de amistosos con buenas sensaciones de cara al Mundial de Brasil.",
+   "fuente": "ole.com.ar",
+   "t": 1796428858000
+  },
+  {
+   "tema": "política",
+   "titulo": "En plena tensión con Milei, Lula se reunió y se sacó una foto con Kicillof en Uruguay",
+   "bajada": "El gobernador bonaerense viajó a Montevideo para participar de la entrega del primer Premio José “Pepe” Mujica al presidente de Brasil. El encuentro se produjo el mismo día en que el mandatario brasileño y el argentino evitaron saludarse durante la cumbre del Mercosur.",
+   "leer": "En plena tensión con Milei, Lula se reunió y se sacó una foto con Kicillof en Uruguay. El gobernador bonaerense viajó a Montevideo para participar de la entrega del primer Premio José “Pepe” Mujica al presidente de Brasil. El encuentro se produjo el mismo día en que el mandatario brasileño y el argentino evitaron saludarse durante la cumbre del Mercosur.",
+   "fuente": "clarin.com",
+   "t": 1796424416000
+  },
+  {
+   "tema": "política",
+   "titulo": "La pelea por una caja millonaria detrás de la ley contra la ludopatía en Buenos Aires",
+   "bajada": "La norma que crea fondos para combatir los efectos del juego financiados con un porcentaje de los premios, un aumento de Ingresos Brutos y un impuesto igual al 100% del gasto en publicidad. Sospechas de que La Cámpora podría manejar parte de esa fortuna.",
+   "leer": "La pelea por una caja millonaria detrás de la ley contra la ludopatía en Buenos Aires. La norma que crea fondos para combatir los efectos del juego financiados con un porcentaje de los premios, un aumento de Ingresos Brutos y un impuesto igual al 100% del gasto en publicidad. Sospechas de que La Cámpora podría manejar parte de esa fortuna.",
+   "fuente": "clarin.com",
+   "t": 1796424063000
+  },
+  {
+   "tema": "economía",
+   "titulo": "La industria sigue sin repuntar: cae la demanda interna y crecen las dificultades financieras de las empresas",
+   "bajada": "La actividad fabril mostró una leve mejora en octubre respecto del relevamiento del tercer trimestre, pero se mantuvo por debajo de los niveles de un año atrás.",
+   "leer": "La industria sigue sin repuntar: cae la demanda interna y crecen las dificultades financieras de las empresas. La actividad fabril mostró una leve mejora en octubre respecto del relevamiento del tercer trimestre, pero se mantuvo por debajo de los niveles de un año atrás.",
+   "fuente": "ambito.com",
+   "t": 1796423280000
+  },
+  {
+   "tema": "economía",
+   "titulo": "Creció el déficit del comercio con Brasil: rozó los US$ 160 millones y las importaciones pegaron un pequeño salto",
+   "bajada": "El intercambio modificó su perfil: cayeron US$ 192 millones las exportaciones de autos y crecieron US$ 56 millones las de trigo. Las compras a ese país volvieron a crecer luego de 12 meses en alza Las exportaciones, en cambio, cortaron una racha de ocho meses de subas.",
+   "leer": "Creció el déficit del comercio con Brasil: rozó los US$ 160 millones y las importaciones pegaron un pequeño salto. El intercambio modificó su perfil: cayeron US$ 192 millones las exportaciones de autos y crecieron US$ 56 millones las de trigo. Las compras a ese país volvieron a crecer luego de 12 meses en alza Las exportaciones, en cambio, cortaron una racha de ocho meses de subas.",
+   "fuente": "clarin.com",
+   "t": 1796422783000
+  },
+  {
+   "tema": "economía",
+   "titulo": "YPF congela el precio de sus garrafas: desde cuándo regirá la medida y el nuevo sistema de descuentos que se viene",
+   "bajada": "Horacio Marín anunció que la petrolera aplicará desde este sábado el mismo mecanismo que usa para amortiguar las subas de la nafta y el gasoil.",
+   "leer": "YPF congela el precio de sus garrafas: desde cuándo regirá la medida y el nuevo sistema de descuentos que se viene. Horacio Marín anunció que la petrolera aplicará desde este sábado el mismo mecanismo que usa para amortiguar las subas de la nafta y el gasoil.",
+   "fuente": "clarin.com",
+   "t": 1796422572000
+  },
+  {
+   "tema": "economía",
+   "titulo": "Milei redobló las críticas contra la UCA por la medición de pobreza: sacó de contexto una frase y habló de \"operetas\"",
+   "bajada": "El Presidente se metió en la polémica por la medición de la universidad al tomar una frase recortada de Agustín Salvia en la que reconocía un error en la muestra. Sin embargo, en la entrevista el sociólogo también aclaró que la falla no alteró los resultados, algo que el libertario evitó mencionar.",
+   "leer": "Milei redobló las críticas contra la UCA por la medición de pobreza: sacó de contexto una frase y habló de \"operetas\". El Presidente se metió en la polémica por la medición de la universidad al tomar una frase recortada de Agustín Salvia en la que reconocía un error en la muestra. Sin embargo, en la entrevista el sociólogo también aclaró que la falla no alteró los resultados, algo que el libertario evitó mencionar.",
+   "fuente": "ambito.com",
+   "t": 1796422020000
+  },
+  {
+   "tema": "política",
+   "titulo": "Jueces y especialistas ponen la lupa en la inteligencia artificial y su impacto en la sustentabilidad de los medios",
+   "bajada": "ADEPA y la Asociación de Magistrados organizaron un encuentro donde alertaron sobre el uso de contenidos periodísticos sin autorización para IA, la protección de los derechos de autor y el riesgo para el periodismo profesional.",
+   "leer": "Jueces y especialistas ponen la lupa en la inteligencia artificial y su impacto en la sustentabilidad de los medios. ADEPA y la Asociación de Magistrados organizaron un encuentro donde alertaron sobre el uso de contenidos periodísticos sin autorización para IA, la protección de los derechos de autor y el riesgo para el periodismo profesional.",
+   "fuente": "clarin.com",
+   "t": 1796422014000
+  },
+  {
+   "tema": "economía",
+   "titulo": "Las expectativas no mejoran: esperan un alza de la actividad de apenas 0,6% para este año",
+   "bajada": "Los analistas del mercado consultados por el Banco Central proyectan un avance mensual del 1,8% en los precios de noviembre. Y pronostican un salto en el superávit.",
+   "leer": "Las expectativas no mejoran: esperan un alza de la actividad de apenas 0,6% para este año. Los analistas del mercado consultados por el Banco Central proyectan un avance mensual del 1,8% en los precios de noviembre. Y pronostican un salto en el superávit.",
+   "fuente": "clarin.com",
+   "t": 1796421406000
+  },
+  {
+   "tema": "deportes",
+   "titulo": "Faustino Oro no deja de asombrar: a los 13 años, el gran maestro lidera el Argentino de ajedrez con puntaje ideal",
+   "bajada": "Este viernes derrotó al GM Fernando Peralta y suma 4 puntos en 4 partidas. El GM Diego Flores, ocho veces ganador, es el escolta a media unidad. El torneo se jugará en La Plata hasta el viernes 11 de diciembre.",
+   "leer": "Faustino Oro no deja de asombrar: a los 13 años, el gran maestro lidera el Argentino de ajedrez con puntaje ideal. Este viernes derrotó al GM Fernando Peralta y suma 4 puntos en 4 partidas. El GM Diego Flores, ocho veces ganador, es el escolta a media unidad. El torneo se jugará en La Plata hasta el viernes 11 de diciembre.",
+   "fuente": "clarin.com",
+   "t": 1796421329000
+  },
+  {
+   "tema": "fútbol",
+   "titulo": "Las Matadoras reciben a Boca Juniors con ACCESO EXCLUSIVO Y GRATUITO PARA SOCIOS",
    "bajada": "",
-   "leer": "Santino Reartes fue seleccionado por Racing Club y Almirante Brown.",
-   "fuente": "Revista Botineros",
-   "t": 1796406865000
-  },
-  {
-   "tema": "actualidad",
-   "titulo": "ATU detecta a más de 2.100 conductores sin brevete en Lima y Callao durante operativos de fiscalización",
-   "bajada": "Los choferes de cústeres, combis y buses que circulan sin brevete se exponen a multas de S/2.750, además de la interrupción de su recorrido y el traslado del vehículo al depósito.",
-   "leer": "ATU detecta a más de 2.100 conductores sin brevete en Lima y Callao durante operativos de fiscalización. Los choferes de cústeres, combis y buses que circulan sin brevete se exponen a multas de S/2.750, además de la interrupción de su recorrido y el traslado del vehículo al depósito.",
-   "fuente": "infobae.com",
-   "t": 1796406851000
-  },
-  {
-   "tema": "actualidad",
-   "titulo": "Presupuesto 2027 de la Ciudad: qué autos dejarán de pagar Patentes",
-   "bajada": "La aprobación en la Legislatura incluye modificaciones impositivas; cuáles son los conceptos que disminuyen, se mantienen iguales o desaparecen.",
-   "leer": "Presupuesto 2027 de la Ciudad: qué autos dejarán de pagar Patentes. La aprobación en la Legislatura incluye modificaciones impositivas; cuáles son los conceptos que disminuyen, se mantienen iguales o desaparecen.",
-   "fuente": "lanacion.com.ar",
-   "t": 1796406773000
-  },
-  {
-   "tema": "actualidad",
-   "titulo": "Avanza por Caminito la “Nelken Line”: Pina Bausch, Buenos Aires y una historia de amor correspondido",
-   "bajada": "Este sábado, la versión local de la performance comunitaria creada por la célebre coreógrafa alemana, avanzará paso a paso por La Boca con su coreografía de cuatro movimientos, uno por cada una de las estaciones del año.",
-   "leer": "Avanza por Caminito la “Nelken Line”: Pina Bausch, Buenos Aires y una historia de amor correspondido. Este sábado, la versión local de la performance comunitaria creada por la célebre coreógrafa alemana, avanzará paso a paso por La Boca con su coreografía de cuatro movimientos, uno por cada una de las estaciones del año.",
-   "fuente": "lanacion.com.ar",
-   "t": 1796406747000
-  },
-  {
-   "tema": "actualidad",
-   "titulo": "Cómo estará el tiempo durante el fin de semana largo en Buenos Aires y Mar del Plata",
-   "bajada": "El Servicio Meteorológico Nacional anticipó un marcado ascenso de las temperaturas para los próximos días; cuándo llegará el pico de calor.",
-   "leer": "Cómo estará el tiempo durante el fin de semana largo en Buenos Aires y Mar del Plata. El Servicio Meteorológico Nacional anticipó un marcado ascenso de las temperaturas para los próximos días; cuándo llegará el pico de calor.",
-   "fuente": "lanacion.com.ar",
-   "t": 1796406448000
+   "leer": "Las Matadoras reciben a Boca Juniors con ACCESO EXCLUSIVO Y GRATUITO PARA SOCIOS.",
+   "fuente": "Club Atlético Talleres",
+   "t": 1796420574000
   },
   {
    "tema": "fútbol",
-   "titulo": "Armá tu 11 de Boca para la semifinal del Clausura ante Rosario Central",
-   "bajada": "En Olé te invitamos a que juegues a ser el Vasco Arruabarrena por un rato. ¿Cuál sería tu equipo ideal para el complejo partido en el Gigante de Arroyito?",
-   "leer": "Armá tu 11 de Boca para la semifinal del Clausura ante Rosario Central. En Olé te invitamos a que juegues a ser el Vasco Arruabarrena por un rato. ¿Cuál sería tu equipo ideal para el complejo partido en el Gigante de Arroyito?",
-   "fuente": "ole.com.ar",
-   "t": 1796406070000
-  },
-  {
-   "tema": "fútbol",
-   "titulo": "Arruabarrena vs. Rosario Central, entre el paso clave como jugador y la polémica que no se olvida",
-   "bajada": "El Vasco buscará en el Gigante de Arroyito la clasificación a la final del Torneo Clausura.",
-   "leer": "Arruabarrena vs. Rosario Central, entre el paso clave como jugador y la polémica que no se olvida. El Vasco buscará en el Gigante de Arroyito la clasificación a la final del Torneo Clausura.",
-   "fuente": "ole.com.ar",
-   "t": 1796405996000
-  },
-  {
-   "tema": "fútbol",
-   "titulo": "Renato Civelli asumió como director deportivo de Banfield y habló de su juicio al club: \"Cuando salga la sentencia se arreglará\" y los dardos a Spinosa",
-   "bajada": "El ex defensor fue presentado en el Taladro para ocupar el puesto que dejó Cristian Lucchetti y aclaró su situación judicial frente a la institución. Darío Cvitanich llegó como Embajador Institucional.",
-   "leer": "Renato Civelli asumió como director deportivo de Banfield y habló de su juicio al club: \"Cuando salga la sentencia se arreglará\" y los dardos a Spinosa. El ex defensor fue presentado en el Taladro para ocupar el puesto que dejó Cristian Lucchetti y aclaró su situación judicial frente a la institución. Darío Cvitanich llegó como Embajador Institucional.",
-   "fuente": "ole.com.ar",
-   "t": 1796405706000
-  },
-  {
-   "tema": "actualidad",
-   "titulo": "La FDA investiga a una empresa que ofrecía medicamentos más baratos: qué deben saber los pacientes",
-   "bajada": "La causa penal pone bajo la lupa un programa que facilitaba medicamentos importados. Los pacientes pueden consultar con sus médicos ante dudas sobre los productos recibidos.",
-   "leer": "La FDA investiga a una empresa que ofrecía medicamentos más baratos: qué deben saber los pacientes. La causa penal pone bajo la lupa un programa que facilitaba medicamentos importados. Los pacientes pueden consultar con sus médicos ante dudas sobre los productos recibidos.",
-   "fuente": "clarin.com",
-   "t": 1796404915000
-  },
-  {
-   "tema": "actualidad",
-   "titulo": "Mató a una mujer de 78 puñaladas para recrear una escena de la serie Dexter: fue condenado a cadena perpetua",
-   "bajada": "Un estudiante forente mató a una mujer para imitar a su personaje televisivo favorito. La víctima fue apuñalada 78 veces en una habitación decorada como una escena de la ficción.",
-   "leer": "Mató a una mujer de 78 puñaladas para recrear una escena de la serie Dexter: fue condenado a cadena perpetua. Un estudiante forente mató a una mujer para imitar a su personaje televisivo favorito. La víctima fue apuñalada 78 veces en una habitación decorada como una escena de la ficción.",
-   "fuente": "clarin.com",
-   "t": 1796403792000
-  },
-  {
-   "tema": "actualidad",
-   "titulo": "¿Por qué quieren quitar el nombre de John Wayne del aeropuerto de California? Las polémicas frases que reavivaron el debate",
-   "bajada": "Sus opiniones sobre la población afroamericana, los pueblos originarios y la comunidad LGBTQ+ motivaron una votación para retirar su nombre de la terminal local. Donald Trump rechazó la decisión y anticipó una respuesta del gobierno federal.",
-   "leer": "Sus opiniones sobre la población afroamericana, los pueblos originarios y la comunidad LGBTQ+ motivaron una votación para retirar su nombre de la terminal local. Donald Trump rechazó la decisión y anticipó una respuesta del gobierno federal.",
-   "fuente": "clarin.com",
-   "t": 1796403715000
-  },
-  {
-   "tema": "fútbol",
-   "titulo": "El Racing que le espera a Guillermo Barros Schelotto",
+   "titulo": "Roca será anfitrión del CEC y Racing en un Triangular Amistoso",
    "bajada": "",
-   "leer": "El Racing que le espera a Guillermo Barros Schelotto.",
-   "fuente": "TyC Sports",
-   "t": 1796403620000
+   "leer": "Roca será anfitrión del CEC y Racing en un Triangular Amistoso.",
+   "fuente": "El Chubut",
+   "t": 1796419500000
+  },
+  {
+   "tema": "fútbol",
+   "titulo": "El nuevo sponsor que presentó Boca y la coincidencia con el título que ganó hace 15 años",
+   "bajada": "",
+   "leer": "El nuevo sponsor que presentó Boca y la coincidencia con el título que ganó hace 15 años.",
+   "fuente": "Olé",
+   "t": 1796419155000
+  },
+  {
+   "tema": "deportes",
+   "titulo": "Banfield apela a los ídolos, pero no como refuerzos: Civelli será director deportivo y puso en duda la posibilidad de incorporar",
+   "bajada": "Asumió en el cargo aunque tiene un juicio pendiente con el club. También se sumó Cvitanich como \"embajador institucional\", aunque seguirá representando jugadores. El presidente Mariotto y su estrategia para mantenerse en la Liga Profesional.",
+   "leer": "Banfield apela a los ídolos, pero no como refuerzos: Civelli será director deportivo y puso en duda la posibilidad de incorporar. Asumió en el cargo aunque tiene un juicio pendiente con el club. También se sumó Cvitanich como \"embajador institucional\", aunque seguirá representando jugadores. El presidente Mariotto y su estrategia para mantenerse en la Liga Profesional.",
+   "fuente": "clarin.com",
+   "t": 1796418968000
+  },
+  {
+   "tema": "fútbol",
+   "titulo": "River y Boss Recovery renuevan su alianza por el bienestar de los atletas del Club",
+   "bajada": "",
+   "leer": "River y Boss Recovery renuevan su alianza por el bienestar de los atletas del Club.",
+   "fuente": "www.riverplate.com",
+   "t": 1796418246000
+  },
+  {
+   "tema": "fútbol",
+   "titulo": "Matheo Carrazán, el joven talento de Atlético Boxing Club que continuará su carrera en Racing Club",
+   "bajada": "",
+   "leer": "Matheo Carrazán, el joven talento de Atlético Boxing Club que continuará su carrera en Racing Club.",
+   "fuente": "La Opinión Austral",
+   "t": 1796418218000
+  },
+  {
+   "tema": "deportes",
+   "titulo": "River vs. Independiente: quién ganó más clásicos, el historial y los últimos enfrentamientos",
+   "bajada": "El Millonario y el Rojo se enfrentan por las semifinales del Torneo Clausura 2026. Cómo está el historial entre ambos equipos y cuáles fueron los resultados de los últimos clásicos.",
+   "leer": "River vs. Independiente: quién ganó más clásicos, el historial y los últimos enfrentamientos. El Millonario y el Rojo se enfrentan por las semifinales del Torneo Clausura 2026. Cómo está el historial entre ambos equipos y cuáles fueron los resultados de los últimos clásicos.",
+   "fuente": "clarin.com",
+   "t": 1796418117000
+  },
+  {
+   "tema": "sociedad",
+   "titulo": "Tragedia en La Pampa: murieron un hombre, su bebé de 4 meses y una adolescente tras un choque frontal",
+   "bajada": "Ocurrió este viernes por la madrugada cerca de Toay, entre un camión y un auto en el que viajaba una familia de Santa Rosa. Una mujer de 35 años y un chico de 13 permanecen internados. El chofer del camión quedó detenido.",
+   "leer": "Tragedia en La Pampa: murieron un hombre, su bebé de 4 meses y una adolescente tras un choque frontal. Ocurrió este viernes por la madrugada cerca de Toay, entre un camión y un auto en el que viajaba una familia de Santa Rosa. Una mujer de 35 años y un chico de 13 permanecen internados. El chofer del camión quedó detenido.",
+   "fuente": "clarin.com",
+   "t": 1796417083000
+  },
+  {
+   "tema": "sociedad",
+   "titulo": "Importante logro argentino contra las superbacterias que hacen que los antibióticos no funcionen: cómo lo hicieron",
+   "bajada": "Científicos del Malbrán las redujeron 78% en el Hospital Pedro de Elizalde. Lo hicieron mediante un sistema de control de las bacterias multirresistentes. El trabajo fue destacado en una de las revistas más importantes de EE.UU.",
+   "leer": "Importante logro argentino contra las superbacterias que hacen que los antibióticos no funcionen: cómo lo hicieron. Científicos del Malbrán las redujeron 78% en el Hospital Pedro de Elizalde. Lo hicieron mediante un sistema de control de las bacterias multirresistentes. El trabajo fue destacado en una de las revistas más importantes de EE.UU.",
+   "fuente": "clarin.com",
+   "t": 1796414406000
+  },
+  {
+   "tema": "fútbol",
+   "titulo": "Carlos Matheu confió en que \"algún día\" será entrenador de Independiente",
+   "bajada": "",
+   "leer": "Carlos Matheu confió en que \"algún día\" será entrenador de Independiente.",
+   "fuente": "DeporTV",
+   "t": 1796412780000
+  },
+  {
+   "tema": "fútbol",
+   "titulo": "Elecciones en Independiente: Daniel Gonzalez presentó su plataforma de gestión",
+   "bajada": "",
+   "leer": "Elecciones en Independiente: Daniel Gonzalez presentó su plataforma de gestión.",
+   "fuente": "ANDigital",
+   "t": 1796411291000
+  },
+  {
+   "tema": "música",
+   "titulo": "Alejandro Ros, el diseñador favorito del rock argentino: “La música era un refugio”",
+   "bajada": "",
+   "leer": "Alejandro Ros, el diseñador favorito del rock argentino: “La música era un refugio”.",
+   "fuente": "Rolling Stone en Español",
+   "t": 1796410604000
+  },
+  {
+   "tema": "música",
+   "titulo": "Llega Retropartuza 3, con rock nacional, cumbia y latinos",
+   "bajada": "",
+   "leer": "Llega Retropartuza 3, con rock nacional, cumbia y latinos.",
+   "fuente": "Diario La Capital de Mar del Plata",
+   "t": 1796409172000
+  },
+  {
+   "tema": "espectáculos",
+   "titulo": "Ivonne Guzmán, de las sombras de Bandana a encontrar su voz en La Delio Valdez: \"Tenía ganas de hacerme de abajo\"",
+   "bajada": "Después de exposición masiva con Bandana, empezó desde cero y cuenta por qué necesitó encontrar un camino propio. En diálogo con Clarín , también habló de Lumbrer a, su último disco, y de cómo la llegada de su hijo cambió su manera de mirar el mundo.",
+   "leer": "Ivonne Guzmán, de las sombras de Bandana a encontrar su voz en La Delio Valdez: \"Tenía ganas de hacerme de abajo\". Después de exposición masiva con Bandana, empezó desde cero y cuenta por qué necesitó encontrar un camino propio. En diálogo con Clarín , también habló de Lumbrer a, su último disco, y de cómo la llegada de su hijo cambió su manera de mirar el mundo.",
+   "fuente": "clarin.com",
+   "t": 1796407970000
+  },
+  {
+   "tema": "el mundo",
+   "titulo": "La avioneta denunciada por Cuba por sobrevolar La Habana y tirar panfletos anticastristas aterrizó de emergencia en EE.UU.: la piloteaba un canadiense que iba con su perro",
+   "bajada": "El presidente cubano, Miguel Díaz-Canel, denunció la violación del espacio aéreo. El panfleto pide \"libertad de expresión, de religión, de periodismo, de reunión pacífica y de pensamiento independiente\".",
+   "leer": "La avioneta denunciada por Cuba por sobrevolar La Habana y tirar panfletos anticastristas aterrizó de emergencia en EE.UU.: la piloteaba un canadiense que iba con su perro. El presidente cubano, Miguel Díaz-Canel, denunció la violación del espacio aéreo. El panfleto pide \"libertad de expresión, de religión, de periodismo, de reunión pacífica y de pensamiento independiente\".",
+   "fuente": "clarin.com",
+   "t": 1796406779000
+  },
+  {
+   "tema": "clima",
+   "titulo": "Súper Niño 2026-27 en vacaciones de verano en la Costa Atlántica: qué dicen los expertos sobre elegir este destino y las lluvias",
+   "bajada": "",
+   "leer": "Súper Niño 2026-27 en vacaciones de verano en la Costa Atlántica: qué dicen los expertos sobre elegir este destino y las lluvias.",
+   "fuente": "El Destape",
+   "t": 1796404349000
+  },
+  {
+   "tema": "el mundo",
+   "titulo": "España: a menos de una semana de las elecciones, Vox ya choca con la patronal por el rol de la inmigración en la economía",
+   "bajada": "Las propuestas del partido de Santiago Abascal para frenar regularizaciones y expulsar extranjeros desataron fuertes cruces con las cámaras empresarias. Desde la patronal advirtieron que faltan trabajadores para sostener la actividad productiva y defendieron la necesidad de una acogida legal y ordenada.",
+   "leer": "España: a menos de una semana de las elecciones, Vox ya choca con la patronal por el rol de la inmigración en la economía. Las propuestas del partido de Santiago Abascal para frenar regularizaciones y expulsar extranjeros desataron fuertes cruces con las cámaras empresarias. Desde la patronal advirtieron que faltan trabajadores para sostener la actividad productiva y defendieron la necesidad de una acogida legal y ordenada.",
+   "fuente": "clarin.com",
+   "t": 1796403534000
   },
   {
    "tema": "fútbol",
@@ -122,20 +314,28 @@
    "t": 1796401611000
   },
   {
-   "tema": "música",
-   "titulo": "Los alumnos de la Escuela de Rock protagonizaron un show especial para cerrar el ciclo 2026",
-   "bajada": "",
-   "leer": "Los alumnos de la Escuela de Rock protagonizaron un show especial para cerrar el ciclo 2026.",
-   "fuente": "Guaymallén",
-   "t": 1796401501000
+   "tema": "espectáculos",
+   "titulo": "Qué tiene Luis Miguel que sigue provocando suspiros después de más de 40 años de carrera",
+   "bajada": "El mexicano inició su carrera hace más de cuarenta años y sigue despertando pasiones. Fanáticas de sus clubes explican qué es eso que lo hace único y por qué su música las acompaña desde siempre.",
+   "leer": "Qué tiene Luis Miguel que sigue provocando suspiros después de más de 40 años de carrera. El mexicano inició su carrera hace más de cuarenta años y sigue despertando pasiones. Fanáticas de sus clubes explican qué es eso que lo hace único y por qué su música las acompaña desde siempre.",
+   "fuente": "clarin.com",
+   "t": 1796401506000
   },
   {
-   "tema": "fútbol",
-   "titulo": "Las bochas crecen en Mendoza: Boca Juniors de Godoy Cruz inauguró nuevas canchas sintéticas con el apoyo de la Subsecretaría de Deportes",
+   "tema": "clima",
+   "titulo": "El agujero de ozono sobre la Argentina: hay alerta por sol extremo y mayor radiación",
    "bajada": "",
-   "leer": "Las bochas crecen en Mendoza: Boca Juniors de Godoy Cruz inauguró nuevas canchas sintéticas con el apoyo de la Subsecretaría de Deportes.",
-   "fuente": "PRENSA GOBIERNO DE MENDOZA",
-   "t": 1796400501000
+   "leer": "El agujero de ozono sobre la Argentina: hay alerta por sol extremo y mayor radiación.",
+   "fuente": "C5N",
+   "t": 1796400120000
+  },
+  {
+   "tema": "recitales",
+   "titulo": "Saramalacara anunció \"La Ejecución Pública\": cuándo será su esperado show en el Estadio Obras",
+   "bajada": "",
+   "leer": "Saramalacara anunció \"La Ejecución Pública\": cuándo será su esperado show en el Estadio Obras.",
+   "fuente": "Crónica",
+   "t": 1796398860000
   },
   {
    "tema": "espectáculos",
@@ -144,78 +344,6 @@
    "leer": "Locura por \"Avengers: Doomsday\": Robert Downey Jr., Pedro Pascal y elenco hicieron historia en la CCXP de Brasil. Las figuras de Marvel encabezaron por primera vez en persona el panel de Marvel Day antes del estreno de diciembre. Se presentó un adelanto exclusivo de la película.",
    "fuente": "clarin.com",
    "t": 1796398171000
-  },
-  {
-   "tema": "clima",
-   "titulo": "Alerta meteorológica por tormentas fuertes: La Pampa, entre las provincias afectadas durante el fin de semana",
-   "bajada": "",
-   "leer": "Alerta meteorológica por tormentas fuertes: La Pampa, entre las provincias afectadas durante el fin de semana.",
-   "fuente": "En Boca de Todos HD",
-   "t": 1796398017000
-  },
-  {
-   "tema": "economía",
-   "titulo": "Cayó el empleo en EEUU y sorprendió al mercado, pero no cambian las expectativas de suba de tasas de la Fed",
-   "bajada": "La decisión se conoce a pocos días de que la Reserva Federal (Fed) se reuna para decidir si subirá la tasa una última vez antes de que termine el año.",
-   "leer": "Cayó el empleo en EEUU y sorprendió al mercado, pero no cambian las expectativas de suba de tasas de la Fed. La decisión se conoce a pocos días de que la Reserva Federal (Fed) se reuna para decidir si subirá la tasa una última vez antes de que termine el año.",
-   "fuente": "ambito.com",
-   "t": 1796397840000
-  },
-  {
-   "tema": "sociedad",
-   "titulo": "Voraz incendio en una fábrica en Malvinas Argentinas: evacúan a las empresas linderas y la columna de humo se ve a kilómetros",
-   "bajada": "Una planta que produce alcohol se incendia por motivos que todavía no se conocen. Más de 10 dotaciones de bomberos de cuarteles cercanos al lugar combaten las llamas que todavía no han podido ser contenidas.",
-   "leer": "Voraz incendio en una fábrica en Malvinas Argentinas: evacúan a las empresas linderas y la columna de humo se ve a kilómetros. Una planta que produce alcohol se incendia por motivos que todavía no se conocen. Más de 10 dotaciones de bomberos de cuarteles cercanos al lugar combaten las llamas que todavía no han podido ser contenidas.",
-   "fuente": "clarin.com",
-   "t": 1796397677000
-  },
-  {
-   "tema": "fútbol",
-   "titulo": "El acuerdo clave que cerró River para la ampliación y el techado del Monumental",
-   "bajada": "",
-   "leer": "El acuerdo clave que cerró River para la ampliación y el techado del Monumental.",
-   "fuente": "Olé",
-   "t": 1796397595000
-  },
-  {
-   "tema": "política",
-   "titulo": "Javier Milei habló de un Mercosur \"vetusto\" y advirtió: \"Cuando haya coincidencias iremos juntos y cuando no, cada país seguirá su camino\"",
-   "bajada": "El presidente argentino defendió las negociaciones individuales de los países que integran el bloque regional. Argentina asumirá la presidencia pro témpore del Mercosur tras este encuentro en Montevideo.",
-   "leer": "Javier Milei habló de un Mercosur \"vetusto\" y advirtió: \"Cuando haya coincidencias iremos juntos y cuando no, cada país seguirá su camino\". El presidente argentino defendió las negociaciones individuales de los países que integran el bloque regional. Argentina asumirá la presidencia pro témpore del Mercosur tras este encuentro en Montevideo.",
-   "fuente": "clarin.com",
-   "t": 1796397521000
-  },
-  {
-   "tema": "economía",
-   "titulo": "4 días sin bancos en la Argentina: qué trámites pueden realizarse por home banking y cómo retirar dinero",
-   "bajada": "Por el fin de semana XXL de diciembre, los bancos públicos y privados de todo el país suspenderán la atención presencial.",
-   "leer": "4 días sin bancos en la Argentina: qué trámites pueden realizarse por home banking y cómo retirar dinero. Por el fin de semana XXL de diciembre, los bancos públicos y privados de todo el país suspenderán la atención presencial.",
-   "fuente": "ambito.com",
-   "t": 1796397000000
-  },
-  {
-   "tema": "espectáculos",
-   "titulo": "Robert Pattinson casi deja la actuación por el diseño de muebles, pero no vendió ni un sofá",
-   "bajada": "El actor confesó que pensó en abandonar la profesión por la falta de trabajo y dedicarse al diseño de mobiliario. Aunque mandó a fabricar seis sofás exclusivos para la venta, no logró vender ninguno antes de consolidarse con grandes papeles en Hollywood.",
-   "leer": "Robert Pattinson casi deja la actuación por el diseño de muebles, pero no vendió ni un sofá. El actor confesó que pensó en abandonar la profesión por la falta de trabajo y dedicarse al diseño de mobiliario. Aunque mandó a fabricar seis sofás exclusivos para la venta, no logró vender ninguno antes de consolidarse con grandes papeles en Hollywood.",
-   "fuente": "clarin.com",
-   "t": 1796395228000
-  },
-  {
-   "tema": "política",
-   "titulo": "Corrupción en la AFA: arrancó un megaoperativo para tasar la nueva mansión de Pilar adjudicada a Pablo Toviggino",
-   "bajada": "Peritos de la Corte Suprema con la Policía Federal llegaron esta mañana a la propiedad de La Lonja por orden del juez Rafecas. Se estima que en 15 días se conocerá el valor del inmueble, sus mejoras, el mobiliario y elementos de valor.",
-   "leer": "Corrupción en la AFA: arrancó un megaoperativo para tasar la nueva mansión de Pilar adjudicada a Pablo Toviggino. Peritos de la Corte Suprema con la Policía Federal llegaron esta mañana a la propiedad de La Lonja por orden del juez Rafecas. Se estima que en 15 días se conocerá el valor del inmueble, sus mejoras, el mobiliario y elementos de valor.",
-   "fuente": "clarin.com",
-   "t": 1796395145000
-  },
-  {
-   "tema": "política",
-   "titulo": "Los 10 momentos de tensión entre Patricia Bullrich y Javier Milei que agitan la interna de La Libertad Avanza",
-   "bajada": "La senadora desafió durante todo el año al Presidente. El racconto de cada vez en la que amenazó con irse del Gobierno y generó momentos incómodos para Milei.",
-   "leer": "Los 10 momentos de tensión entre Patricia Bullrich y Javier Milei que agitan la interna de La Libertad Avanza. La senadora desafió durante todo el año al Presidente. El racconto de cada vez en la que amenazó con irse del Gobierno y generó momentos incómodos para Milei.",
-   "fuente": "clarin.com",
-   "t": 1796394219000
   },
   {
    "tema": "fútbol",
@@ -234,22 +362,6 @@
    "t": 1796392260000
   },
   {
-   "tema": "el mundo",
-   "titulo": "Rusia insiste con la supuesta charla entre Macron y Burnham, un caso de manual de desinformación de Moscú",
-   "bajada": "El Kremlin asegura que un presunto diálogo entre ambos líderes, filtrado a las redes, sobre prolongar la guerra en Ucrania hasta 2029 es auténtico. ¿Qué buscaría el gobierno ruso con esta acusación?",
-   "leer": "Rusia insiste con la supuesta charla entre Macron y Burnham, un caso de manual de desinformación de Moscú. El Kremlin asegura que un presunto diálogo entre ambos líderes, filtrado a las redes, sobre prolongar la guerra en Ucrania hasta 2029 es auténtico. ¿Qué buscaría el gobierno ruso con esta acusación?",
-   "fuente": "clarin.com",
-   "t": 1796391066000
-  },
-  {
-   "tema": "recitales",
-   "titulo": "Argentina sigue esperando: Bruno Mars anunció Europa y todavía no hay fecha para el país",
-   "bajada": "",
-   "leer": "Argentina sigue esperando: Bruno Mars anunció Europa y todavía no hay fecha para el país.",
-   "fuente": "NewsDigitales",
-   "t": 1796391000000
-  },
-  {
    "tema": "fútbol",
    "titulo": "El mensaje de Culotta a los hinchas de San Lorenzo: \"La gente tiene que ser consciente...\"",
    "bajada": "",
@@ -258,124 +370,12 @@
    "t": 1796390505000
   },
   {
-   "tema": "el mundo",
-   "titulo": "Antes de que el matrimonio abierto se popularizara, Warren Buffett hacía lo suyo",
-   "bajada": "El «Oráculo de Omaha» parecía adelantarse a su tiempo en lo que respecta a los asuntos del corazón menos convencionales.",
-   "leer": "Antes de que el matrimonio abierto se popularizara, Warren Buffett hacía lo suyo. El «Oráculo de Omaha» parecía adelantarse a su tiempo en lo que respecta a los asuntos del corazón menos convencionales.",
-   "fuente": "clarin.com",
-   "t": 1796390336000
-  },
-  {
-   "tema": "música",
-   "titulo": "El Museo Mar se llena de Rock durante el fin de semana",
-   "bajada": "",
-   "leer": "El Museo Mar se llena de Rock durante el fin de semana.",
-   "fuente": "0223.com.ar",
-   "t": 1796386500000
-  },
-  {
-   "tema": "sociedad",
-   "titulo": "Súper Niño en Argentina, EN VIVO: cuándo llegará el pico de las lluvias y cuáles serán las provincias más afectadas",
-   "bajada": "La situación por la crecida del Río Paraná aún es muy preocupante en Santa Fe y Rosario. Mientras que el Servicio Meteorológico anticipa una jornada ventosa y con fuerte ascenso térmico para este viernes en el AMBA.",
-   "leer": "La situación por la crecida del Río Paraná aún es muy preocupante en Santa Fe y Rosario. Mientras que el Servicio Meteorológico anticipa una jornada ventosa y con fuerte ascenso térmico para este viernes en el AMBA.",
-   "fuente": "clarin.com",
-   "t": 1796383348000
-  },
-  {
-   "tema": "clima",
-   "titulo": "Calor extremo: cómo estará el tiempo durante el fin de semana largo",
-   "bajada": "",
-   "leer": "Calor extremo: cómo estará el tiempo durante el fin de semana largo.",
-   "fuente": "Infobae",
-   "t": 1796380380000
-  },
-  {
-   "tema": "economía",
-   "titulo": "La producción automotriz cayó 17,8% en noviembre y acumula -15,7% en el año",
-   "bajada": "Las terminales agrupadas en ADEFA fabricaron 31.210 vehículos el mes pasado y 391.654 en 11 meses. El mes pasado retrocedieron tanto las ventas al mercado interno como las exportaciones.",
-   "leer": "La producción automotriz cayó 17,8% en noviembre y acumula -15,7% en el año. Las terminales agrupadas en ADEFA fabricaron 31.210 vehículos el mes pasado y 391.654 en 11 meses. El mes pasado retrocedieron tanto las ventas al mercado interno como las exportaciones.",
-   "fuente": "clarin.com",
-   "t": 1796374913000
-  },
-  {
-   "tema": "deportes",
-   "titulo": "Boca y River, ante la chance de una final que puede ser el paraíso o el infierno",
-   "bajada": "Boca viene de ganarle la Copa Argentina a Platense, acumula tres títulos en apenas 25 días y lleva tres Superclásicos consecutivos sin perder. River, en cambio, necesita conquistar el Clausura para salvar un año difícil y clasificarse a la Libertadores 2027.",
-   "leer": "Boca y River, ante la chance de una final que puede ser el paraíso o el infierno. Boca viene de ganarle la Copa Argentina a Platense, acumula tres títulos en apenas 25 días y lleva tres Superclásicos consecutivos sin perder. River, en cambio, necesita conquistar el Clausura para salvar un año difícil y clasificarse a la Libertadores 2027.",
-   "fuente": "clarin.com",
-   "t": 1796374912000
-  },
-  {
-   "tema": "deportes",
-   "titulo": "El TC define su campeón en La Plata: 15 pilotos con chances de festejar y un circuito con historia de desenlaces infartantes",
-   "bajada": "Julián Santero, Agustín Canapino, Otto Fritzler y Matías Rossi, separados por apenas 23 puntos, son los principales candidatos a conquistar la Copa de Oro. De la consagración agónica del Titán en 2017 al escándalo del sabotaje a Mariano Werner en 2024, los antecedentes de las grandes definiciones en el Roberto Mouras.",
-   "leer": "El TC define su campeón en La Plata: 15 pilotos con chances de festejar y un circuito con historia de desenlaces infartantes. Julián Santero, Agustín Canapino, Otto Fritzler y Matías Rossi, separados por apenas 23 puntos, son los principales candidatos a conquistar la Copa de Oro. De la consagración agónica del Titán en 2017 al escándalo del sabotaje a Mariano Werner en 2024, los antecedentes de las grandes definiciones en el Roberto Mouras.",
-   "fuente": "clarin.com",
-   "t": 1796374912000
-  },
-  {
-   "tema": "deportes",
-   "titulo": "El tenis argentino tiene su gran fiesta en los Interclubes: un torneo de jerarquía internacional y la apuesta por fortalecer las bases",
-   "bajada": "La Liga de Primera reunirá en Vicente López a 13 jugadores del top 100 y a 48 representantes de diez países en las Copas Davis y Billie Jean King. El crecimiento de la competencia entre clubes y el desafío de consolidar a la Argentina como potencia mundial.",
-   "leer": "El tenis argentino tiene su gran fiesta en los Interclubes: un torneo de jerarquía internacional y la apuesta por fortalecer las bases. La Liga de Primera reunirá en Vicente López a 13 jugadores del top 100 y a 48 representantes de diez países en las Copas Davis y Billie Jean King. El crecimiento de la competencia entre clubes y el desafío de consolidar a la Argentina como potencia mundial.",
-   "fuente": "clarin.com",
-   "t": 1796374912000
-  },
-  {
-   "tema": "economía",
-   "titulo": "El sueño coreano: cómo es el caso con el que se compara el Gobierno para \"transformar la Argentina\"",
-   "bajada": "En un foro del BID, el viceministro José Luis Daza comparó la apertura de Corea del Sur en 1964 con el giro que inició Milei en 2023. Qué lecciones toma el Gobierno y qué condiciones mira la banca coreana para financiar proyectos en la región.",
-   "leer": "El sueño coreano: cómo es el caso con el que se compara el Gobierno para \"transformar la Argentina\". En un foro del BID, el viceministro José Luis Daza comparó la apertura de Corea del Sur en 1964 con el giro que inició Milei en 2023. Qué lecciones toma el Gobierno y qué condiciones mira la banca coreana para financiar proyectos en la región.",
-   "fuente": "clarin.com",
-   "t": 1796374911000
-  },
-  {
-   "tema": "economía",
-   "titulo": "Con las tasas bajo presión, el Banco Central usa una herramienta extraordinaria para darle liquidez a los bancos",
-   "bajada": "El organismo abrirá una ventanilla especial para los bancos en medio del fin de semana XL.",
-   "leer": "Con las tasas bajo presión, el Banco Central usa una herramienta extraordinaria para darle liquidez a los bancos. El organismo abrirá una ventanilla especial para los bancos en medio del fin de semana XL.",
-   "fuente": "clarin.com",
-   "t": 1796374910000
-  },
-  {
-   "tema": "espectáculos",
-   "titulo": "Qué hacer en Buenos Aires este fin de semana largo: más de 60 planes para disfrutar del viernes 4 al martes 8, con recitales, teatro, cine, streaming, muestras y gratis",
-   "bajada": "Desde teatros y estadios hasta el sillón de casa: planes para todos este finde en la ciudad. Este viernes, sábado, domingo, lunes y martes hay una gran oferta de espectáculos. Para salir o ver desde el sillón.",
-   "leer": "Qué hacer en Buenos Aires este fin de semana largo: más de 60 planes para disfrutar del viernes 4 al martes 8, con recitales, teatro, cine, streaming, muestras y gratis. Desde teatros y estadios hasta el sillón de casa: planes para todos este finde en la ciudad. Este viernes, sábado, domingo, lunes y martes hay una gran oferta de espectáculos. Para salir o ver desde el sillón.",
-   "fuente": "clarin.com",
-   "t": 1796374910000
-  },
-  {
    "tema": "tecnología",
    "titulo": "Sin WhatsApp ni redes sociales: cómo son y cuánto cuestan los celulares que Natalia Oreiro eligió para su hijo",
    "bajada": "La actriz uruguaya reveló que Merlín Atahualpa, de 14 años, utiliza un dispositivo que solo permite realizar llamadas y enviar mensajes de texto. Conocidos como dumb phones , estos equipos buscan reducir la dependencia de las pantallas.",
    "leer": "Sin WhatsApp ni redes sociales: cómo son y cuánto cuestan los celulares que Natalia Oreiro eligió para su hijo. La actriz uruguaya reveló que Merlín Atahualpa, de 14 años, utiliza un dispositivo que solo permite realizar llamadas y enviar mensajes de texto. Conocidos como dumb phones , estos equipos buscan reducir la dependencia de las pantallas.",
    "fuente": "clarin.com",
    "t": 1796373947000
-  },
-  {
-   "tema": "fútbol",
-   "titulo": "Boca va por todo: el plan de Arruabarrena para la semifinal contra Central",
-   "bajada": "",
-   "leer": "Boca va por todo: el plan de Arruabarrena para la semifinal contra Central.",
-   "fuente": "TyC Sports",
-   "t": 1796350984000
-  },
-  {
-   "tema": "fútbol",
-   "titulo": "Boca no para: goleó a Independiente en Avellaneda y es finalista del Torneo Proyección: reviví lo mejor",
-   "bajada": "",
-   "leer": "Boca no para: goleó a Independiente en Avellaneda y es finalista del Torneo Proyección: reviví lo mejor.",
-   "fuente": "TyC Sports",
-   "t": 1796349468000
-  },
-  {
-   "tema": "fútbol",
-   "titulo": "Boca venció a Independiente y definirá el Torneo Proyección con Talleres, que superó a River",
-   "bajada": "",
-   "leer": "Boca venció a Independiente y definirá el Torneo Proyección con Talleres, que superó a River.",
-   "fuente": "ESPN Argentina",
-   "t": 1796349240000
   }
  ]
 }
