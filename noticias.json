@@ -1,93 +1,237 @@
 {
- "t": 1796515574295,
+ "t": 1796542509969,
  "items": [
   {
    "tema": "actualidad",
-   "titulo": "Murió el exministro de Ciencia y Tecnología Roberto Salvarezza a los 74 años",
-   "bajada": "El investigador y exdiputado nacional se desempeñó como titular de esa cartera desde 2019 hasta 2021; hondo pesar en la comunidad científica.",
-   "leer": "Murió el exministro de Ciencia y Tecnología Roberto Salvarezza a los 74 años. El investigador y exdiputado nacional se desempeñó como titular de esa cartera desde 2019 hasta 2021; hondo pesar en la comunidad científica.",
-   "fuente": "lanacion.com.ar",
-   "t": 1796515484000
-  },
-  {
-   "tema": "actualidad",
-   "titulo": "Lula da Silva se sometió a dos intervenciones quirúrgicas y retomará sus actividades el lunes",
-   "bajada": "El presidente de Brasil, de 81 años, fue intervenido en el Hospital Sírio-Libanés de São Paulo; ambos procedimientos se realizaron sin complicaciones.",
-   "leer": "Lula da Silva se sometió a dos intervenciones quirúrgicas y retomará sus actividades el lunes. El presidente de Brasil, de 81 años, fue intervenido en el Hospital Sírio-Libanés de São Paulo; ambos procedimientos se realizaron sin complicaciones.",
-   "fuente": "lanacion.com.ar",
-   "t": 1796515346000
-  },
-  {
-   "tema": "actualidad",
-   "titulo": "Universitario vs Alianza Lima: se revelaron los cambios drásticos en el arbitraje y VAR para las finales de Liga 1 2026",
-   "bajada": "Los duelos de ida y vuelta entre ‘cremas’ y ‘blanquiazules’ contarán con medidas para reforzar el trabajo arbitral y reducir errores.",
-   "leer": "Universitario vs Alianza Lima: se revelaron los cambios drásticos en el arbitraje y VAR para las finales de Liga 1 2026. Los duelos de ida y vuelta entre ‘cremas’ y ‘blanquiazules’ contarán con medidas para reforzar el trabajo arbitral y reducir errores.",
+   "titulo": "Resultado del Baloto y Revancha HOY: números ganadores del sábado 5 de diciembre de 2026",
+   "bajada": "Enseguida los resultados del sorteo Baloto y averigüe si ha sido uno de los ganadores.",
+   "leer": "Resultado del Baloto y Revancha HOY: números ganadores del sábado 5 de diciembre de 2026. Enseguida los resultados del sorteo Baloto y averigüe si ha sido uno de los ganadores.",
    "fuente": "infobae.com",
-   "t": 1796515296000
+   "t": 1796542267000
+  },
+  {
+   "tema": "actualidad",
+   "titulo": "Lula se opera para extirpar un cáncer de piel en el brazo y se somete a una cirugía de párpados",
+   "bajada": "El presidente de Brasil, Luiz Inácio Lula da Silva, ha sido operado este sábado en el Hospital Sirio-Libanés de Sao Paulo para extirparle un cáncer de piel en el brazo derecho, y además se ha sometido a una cirugía plástica en los párpados inferiores.",
+   "leer": "Lula se opera para extirpar un cáncer de piel en el brazo y se somete a una cirugía de párpados. El presidente de Brasil, Luiz Inácio Lula da Silva, ha sido operado este sábado en el Hospital Sirio-Libanés de Sao Paulo para extirparle un cáncer de piel en el brazo derecho, y además se ha sometido a una cirugía plástica en los párpados inferiores.",
+   "fuente": "infobae.com",
+   "t": 1796542255000
+  },
+  {
+   "tema": "actualidad",
+   "titulo": "Detienen en Ecuador a excarabinero de Chile requerido por dos asesinatos hace 53 años",
+   "bajada": "Quito, 6 dic (EFE).- La Policía ecuatoriana detuvo a un excarabinero requerido por la justicia de Chile por dos asesinatos ocurrido hace 53 años, informó el ministro del Interior del país andino, John Reimberg.",
+   "leer": "Detienen en Ecuador a excarabinero de Chile requerido por dos asesinatos hace 53 años. Quito, 6 dic (EFE).- La Policía ecuatoriana detuvo a un excarabinero requerido por la justicia de Chile por dos asesinatos ocurrido hace 53 años, informó el ministro del Interior del país andino, John Reimberg.",
+   "fuente": "infobae.com",
+   "t": 1796542249000
+  },
+  {
+   "tema": "actualidad",
+   "titulo": "Gabriel Rolón reflexiona sobre qué significa ser un hijo deseado y cómo se expresa el amor en la familia",
+   "bajada": "En una entrevista exclusiva para LN+, el psicoanalista y escritor reflexionó sobre la naturaleza humana y propuso una mirada cruda sobre el amor, la muerte y la persistencia de los mandatos sociales.",
+   "leer": "Gabriel Rolón reflexiona sobre qué significa ser un hijo deseado y cómo se expresa el amor en la familia. En una entrevista exclusiva para LN+, el psicoanalista y escritor reflexionó sobre la naturaleza humana y propuso una mirada cruda sobre el amor, la muerte y la persistencia de los mandatos sociales.",
+   "fuente": "lanacion.com.ar",
+   "t": 1796540400000
+  },
+  {
+   "tema": "fútbol",
+   "titulo": "Rosario Central buscará frenar a Boca Juniors",
+   "bajada": "",
+   "leer": "Rosario Central buscará frenar a Boca Juniors.",
+   "fuente": "El Litoral | Novedades de Corrientes",
+   "t": 1796540400000
+  },
+  {
+   "tema": "música",
+   "titulo": "El centro porteño latirá con música, cine y el espíritu de la Navidad",
+   "bajada": "",
+   "leer": "El centro porteño latirá con música, cine y el espíritu de la Navidad.",
+   "fuente": "Perfil",
+   "t": 1796540250000
+  },
+  {
+   "tema": "actualidad",
+   "titulo": "Israel anunció que atacó al jefe militar de Hamas, Nafez Sabih, en Gaza",
+   "bajada": "El primer ministro israelí, Benjamin Netanyahu, y el ministro de Defensa, Israel Katz, confirmaron que la operación tenía como objetivo eliminar al líder terrorista.",
+   "leer": "Israel anunció que atacó al jefe militar de Hamas, Nafez Sabih, en Gaza. El primer ministro israelí, Benjamin Netanyahu, y el ministro de Defensa, Israel Katz, confirmaron que la operación tenía como objetivo eliminar al líder terrorista.",
+   "fuente": "lanacion.com.ar",
+   "t": 1796539780000
+  },
+  {
+   "tema": "actualidad",
+   "titulo": "El desafío más sigiloso para la próxima elección",
+   "bajada": "El tema IA quedó fuera de la reforma electoral, pero preocupa mucho a la justicia, que busca acordar un código con las plataformas digitales; los problemas de sesgo y las opacidades en la financiación.",
+   "leer": "El desafío más sigiloso para la próxima elección. El tema IA quedó fuera de la reforma electoral, pero preocupa mucho a la justicia, que busca acordar un código con las plataformas digitales; los problemas de sesgo y las opacidades en la financiación.",
+   "fuente": "lanacion.com.ar",
+   "t": 1796539653000
+  },
+  {
+   "tema": "actualidad",
+   "titulo": "La psicóloga Sofía Gimbert recuerda una reflexión de Nelson Mandela sobre el perdón: \"No hay mayor milagro navideño que la reconciliación entre quienes antes se consideraban enemigos\"",
+   "bajada": "Hay vínculos rotos que duelen más en Navidad que en cualquier otra época del año. Una psicóloga explica cuándo vale la pena intentar reparar lo que se rompió.",
+   "leer": "La psicóloga Sofía Gimbert recuerda una reflexión de Nelson Mandela sobre el perdón: \"No hay mayor milagro navideño que la reconciliación entre quienes antes se consideraban enemigos\". Hay vínculos rotos que duelen más en Navidad que en cualquier otra época del año. Una psicóloga explica cuándo vale la pena intentar reparar lo que se rompió.",
+   "fuente": "clarin.com",
+   "t": 1796536817000
+  },
+  {
+   "tema": "actualidad",
+   "titulo": "En 2018, compró un terreno en Hawái y construyeron una casa de medio millón de dólares: la constructora se equivocó de parcela y todo terminó de la peor manera",
+   "bajada": "Una constructora levantó una vivienda en el lote equivocado. El error terminó en una disputa sobre propiedad, permisos y responsabilidades.",
+   "leer": "En 2018, compró un terreno en Hawái y construyeron una casa de medio millón de dólares: la constructora se equivocó de parcela y todo terminó de la peor manera. Una constructora levantó una vivienda en el lote equivocado. El error terminó en una disputa sobre propiedad, permisos y responsabilidades.",
+   "fuente": "clarin.com",
+   "t": 1796535377000
+  },
+  {
+   "tema": "actualidad",
+   "titulo": "Peppa Pig: las actitudes \"inquietantes\" que pueden influir en el comportamiento de los chicos",
+   "bajada": "La popular serie infantil presenta situaciones que permiten hablar de convivencia, cortesía y resolución de conflictos, pero también muestra actitudes como el egoísmo y las faltas de respeto. Especialistas advierten que los adultos cumplen un papel clave para que los niños comprendan lo que ven en pantalla.",
+   "leer": "Peppa Pig: las actitudes \"inquietantes\" que pueden influir en el comportamiento de los chicos. La popular serie infantil presenta situaciones que permiten hablar de convivencia, cortesía y resolución de conflictos, pero también muestra actitudes como el egoísmo y las faltas de respeto. Especialistas advierten que los adultos cumplen un papel clave para que los niños comprendan lo que ven en pantalla.",
+   "fuente": "clarin.com",
+   "t": 1796534897000
+  },
+  {
+   "tema": "fútbol",
+   "titulo": "Meza quiere liderar a Independiente a la final del Torneo Clausura",
+   "bajada": "",
+   "leer": "Meza quiere liderar a Independiente a la final del Torneo Clausura.",
+   "fuente": "Diario Época Corrientes",
+   "t": 1796534712000
+  },
+  {
+   "tema": "fútbol",
+   "titulo": "El hito histórico que podría alcanzar Boca Juniors sobre el cierre del 2026",
+   "bajada": "",
+   "leer": "El hito histórico que podría alcanzar Boca Juniors sobre el cierre del 2026.",
+   "fuente": "Infobae",
+   "t": 1796530620000
+  },
+  {
+   "tema": "deportes",
+   "titulo": "La muerte de otro peleador sobre el ring conmociona al deporte mundial: un cross de derecha al cuerpo lo dejó en la lona con convulsiones",
+   "bajada": "El luchador polaco Janusz Magdon se desplomó en el ring, tras recibir un golpe al cuerpo sobre el final del primer asalto. Tenía 38 años. La velada de combates sin guantes en Polonia debió ser suspendida, tras la muerte del luchador y la Policía abrió una investigación del caso.",
+   "leer": "La muerte de otro peleador sobre el ring conmociona al deporte mundial: un cross de derecha al cuerpo lo dejó en la lona con convulsiones. El luchador polaco Janusz Magdon se desplomó en el ring, tras recibir un golpe al cuerpo sobre el final del primer asalto. Tenía 38 años. La velada de combates sin guantes en Polonia debió ser suspendida, tras la muerte del luchador y la Policía abrió una investigación del caso.",
+   "fuente": "clarin.com",
+   "t": 1796530289000
+  },
+  {
+   "tema": "fútbol",
+   "titulo": "Ponzio empieza a definir el equipo de River para recibir a Independiente",
+   "bajada": "",
+   "leer": "Ponzio empieza a definir el equipo de River para recibir a Independiente.",
+   "fuente": "ESPN Argentina",
+   "t": 1796529645000
+  },
+  {
+   "tema": "sociedad",
+   "titulo": "Cayó en la ludopatía a los 16 años y llegó a apostar en un partido al ping-pong en China: \"Es muy jodido salir\"",
+   "bajada": "Durante cuatro años, Valentino Solda (22) mantuvo una doble vida marcada por el descontrol financiero y la necesidad constante de revancha. \"Esta adicción es una cruz que cargaré para toda la vida\", afirma. Y celebra que se haya votado una ley que pueda ayudar a jóvenes como él.",
+   "leer": "Cayó en la ludopatía a los 16 años y llegó a apostar en un partido al ping-pong en China: \"Es muy jodido salir\". Durante cuatro años, Valentino Solda (22) mantuvo una doble vida marcada por el descontrol financiero y la necesidad constante de revancha. \"Esta adicción es una cruz que cargaré para toda la vida\", afirma. Y celebra que se haya votado una ley que pueda ayudar a jóvenes como él.",
+   "fuente": "clarin.com",
+   "t": 1796529616000
+  },
+  {
+   "tema": "música",
+   "titulo": "Mar del PLata: Charly Moreno y Los Chikilines llevarán el rock nacional, la cumbia y los clásicos latinos a Abbey Road",
+   "bajada": "",
+   "leer": "Mar del PLata: Charly Moreno y Los Chikilines llevarán el rock nacional, la cumbia y los clásicos latinos a Abbey Road.",
+   "fuente": "NOVA Bonaerense",
+   "t": 1796526261000
+  },
+  {
+   "tema": "sociedad",
+   "titulo": "Check in de patentes y drones: en el último fin de semana largo del año empezaron los controles \"filtro\" en La Frontera de Pinamar",
+   "bajada": "La Municipalidad implementó un nuevo registro y el cobro de una Ecotasa. Buscan desalentar a quienes no son habitués y van a exhibirse en la arena. Este sábado hubo pocos turistas en la zona por la incertidumbre sobre las condiciones para circular.",
+   "leer": "Check in de patentes y drones: en el último fin de semana largo del año empezaron los controles \"filtro\" en La Frontera de Pinamar. La Municipalidad implementó un nuevo registro y el cobro de una Ecotasa. Buscan desalentar a quienes no son habitués y van a exhibirse en la arena. Este sábado hubo pocos turistas en la zona por la incertidumbre sobre las condiciones para circular.",
+   "fuente": "clarin.com",
+   "t": 1796526136000
   },
   {
    "tema": "economía",
-   "titulo": "Alivio en las góndolas: cayó el precio de los alimentos en la primera semana de diciembre",
-   "bajada": "Los precios de las frutas, lácteos y carnes explicaron la reducción. Optimismo oficialista para que la inflación se reduzca más allá del 2%.",
-   "leer": "Alivio en las góndolas: cayó el precio de los alimentos en la primera semana de diciembre. Los precios de las frutas, lácteos y carnes explicaron la reducción. Optimismo oficialista para que la inflación se reduzca más allá del 2%.",
+   "titulo": "Fausto Spotorno: “De acá a las elecciones no hay mucho que se pueda hacer bajo este esquema\"",
+   "bajada": "El economista sostuvo que, sin inversión, los intentos de reactivar la economía en el corto plazo son “magia redistributiva”. También analizó las dudas del mercado detrás del riesgo país, las dificultades para expandir el crédito y la salida del cepo.",
+   "leer": "Fausto Spotorno: “De acá a las elecciones no hay mucho que se pueda hacer bajo este esquema\". El economista sostuvo que, sin inversión, los intentos de reactivar la economía en el corto plazo son “magia redistributiva”. También analizó las dudas del mercado detrás del riesgo país, las dificultades para expandir el crédito y la salida del cepo.",
    "fuente": "ambito.com",
-   "t": 1796515253000
-  },
-  {
-   "tema": "actualidad",
-   "titulo": "Daniel López Rosetti explicó por qué las emociones influyen en nuestra forma de razonar",
-   "bajada": "El especialista detalló cómo la actividad programada impacta en la salud mental; además, dijo que el ejercicio físico actúa como una herramienta terapéutica.",
-   "leer": "Daniel López Rosetti explicó por qué las emociones influyen en nuestra forma de razonar. El especialista detalló cómo la actividad programada impacta en la salud mental; además, dijo que el ejercicio físico actúa como una herramienta terapéutica.",
-   "fuente": "lanacion.com.ar",
-   "t": 1796515200000
-  },
-  {
-   "tema": "actualidad",
-   "titulo": "Alessandra Rojo de la Vega alerta por incendio en bodega de Santa María Insurgentes",
-   "bajada": "La alcaldesa de Cuauhtémoc pide a la comunidad que evite circular por la zona de Oyamel y Abedules mientras bomberos y PC atienden el siniestro.",
-   "leer": "Alessandra Rojo de la Vega alerta por incendio en bodega de Santa María Insurgentes. La alcaldesa de Cuauhtémoc pide a la comunidad que evite circular por la zona de Oyamel y Abedules mientras bomberos y PC atienden el siniestro.",
-   "fuente": "infobae.com",
-   "t": 1796515199000
-  },
-  {
-   "tema": "actualidad",
-   "titulo": "Milei cierra el Congreso de la Juventud de LLA en Rosario: “Vamos a hundir y enterrar ese pasado decadente”",
-   "bajada": "El Presidente fue el orador principal del encuentro que organizó el sector que responde a Karina Milei. Con más de 5.000 militantes y una foto que mostró estructura de cara a las elecciones del año próximo.",
-   "leer": "Milei cierra el Congreso de la Juventud de LLA en Rosario: “Vamos a hundir y enterrar ese pasado decadente”. El Presidente fue el orador principal del encuentro que organizó el sector que responde a Karina Milei. Con más de 5.000 militantes y una foto que mostró estructura de cara a las elecciones del año próximo.",
-   "fuente": "infobae.com",
-   "t": 1796515103000
+   "t": 1796526000000
   },
   {
    "tema": "fútbol",
-   "titulo": "Por qué Rosario Central festejó en la previa del duelo ante Boca",
-   "bajada": "El Canalla tuvo una jornada inolvidable antes de medirse frente al Xeneize por la semi del Clausura. Los motivos...",
-   "leer": "Por qué Rosario Central festejó en la previa del duelo ante Boca. El Canalla tuvo una jornada inolvidable antes de medirse frente al Xeneize por la semi del Clausura. Los motivos...",
+   "titulo": "River - Independiente y Central - Boca, las claves de las semis del Clausura con un Súper latente",
+   "bajada": "El Millo y el Rojo juegan un clásico en el Monumental (19.00 hs) y, en Rosario, Central y Boca chocan en un partidazo con gusto a revancha (22.00 hs). Los probables equipos y toda la data.",
+   "leer": "River - Independiente y Central - Boca, las claves de las semis del Clausura con un Súper latente. El Millo y el Rojo juegan un clásico en el Monumental (19.00 hs) y, en Rosario, Central y Boca chocan en un partidazo con gusto a revancha (22.00 hs). Los probables equipos y toda la data.",
    "fuente": "ole.com.ar",
-   "t": 1796514417000
+   "t": 1796521768000
   },
   {
    "tema": "fútbol",
-   "titulo": "La formación de River vs. Independiente, por el Torneo Clausura",
+   "titulo": "LRF: Racing Club de Carhué buscará dos títulos en las finales de los playoffs de inferiores",
    "bajada": "",
-   "leer": "La formación de River vs. Independiente, por el Torneo Clausura.",
-   "fuente": "TyC Sports",
-   "t": 1796514273000
+   "leer": "LRF: Racing Club de Carhué buscará dos títulos en las finales de los playoffs de inferiores.",
+   "fuente": "Cambio 2000",
+   "t": 1796520409000
   },
   {
    "tema": "fútbol",
-   "titulo": "Domingo de definiciones: la Primera Nacional busca finalistas",
-   "bajada": "Se vienen las semifinales del reducido con la mira en la Primera División. A las 19, Atlanta vs. Deportivo Madryn, y a las 21, Tristán Suárez frente a Colón.",
-   "leer": "Domingo de definiciones: la Primera Nacional busca finalistas. Se vienen las semifinales del reducido con la mira en la Primera División. A las 19, Atlanta vs. Deportivo Madryn, y a las 21, Tristán Suárez frente a Colón.",
-   "fuente": "ole.com.ar",
-   "t": 1796513961000
+   "titulo": "San Lorenzo apuesta por los arqueros que hay en el club",
+   "bajada": "",
+   "leer": "San Lorenzo apuesta por los arqueros que hay en el club.",
+   "fuente": "Mundo Azulgrana",
+   "t": 1796519989000
   },
   {
    "tema": "fútbol",
-   "titulo": "La lista de River para la semifinal ante Independiente",
-   "bajada": "Con el regreso de Portillo, los concentrados del DT para un partido clave.",
-   "leer": "La lista de River para la semifinal ante Independiente. Con el regreso de Portillo, los concentrados del DT para un partido clave.",
+   "titulo": "Abierto de Palermo: La Natividad-La Dolfina avanzó a la final y va por la Triple Corona de polo",
+   "bajada": "La fusión familiar se impuso por 18-16 ante La Hache y definirá el título frente a La Zeta el próximo sábado, en busca de conquistar los tres grandes torneos del año tras festejar en Hurlingham y Tortugas.",
+   "leer": "Abierto de Palermo: La Natividad-La Dolfina avanzó a la final y va por la Triple Corona de polo. La fusión familiar se impuso por 18-16 ante La Hache y definirá el título frente a La Zeta el próximo sábado, en busca de conquistar los tres grandes torneos del año tras festejar en Hurlingham y Tortugas.",
    "fuente": "ole.com.ar",
-   "t": 1796513898000
+   "t": 1796519911000
+  },
+  {
+   "tema": "fútbol",
+   "titulo": "Arrayago, el pibe que no deja de sorprender en Independiente: su adaptación, la semi con River y el sueño de la Selección",
+   "bajada": "",
+   "leer": "Arrayago, el pibe que no deja de sorprender en Independiente: su adaptación, la semi con River y el sueño de la Selección.",
+   "fuente": "Olé",
+   "t": 1796519686000
+  },
+  {
+   "tema": "fútbol",
+   "titulo": "Matías Fernández, el crack de Independiente Rivadavia que es buscado desde el fútbol mexicano",
+   "bajada": "En las últimas horas, Atlas realizó una oferta para hacerse con el pase del futbolista de la Lepra Mendocina y comenzaron las negociaciones entre las dirigencias.",
+   "leer": "Matías Fernández, el crack de Independiente Rivadavia que es buscado desde el fútbol mexicano. En las últimas horas, Atlas realizó una oferta para hacerse con el pase del futbolista de la Lepra Mendocina y comenzaron las negociaciones entre las dirigencias.",
+   "fuente": "ole.com.ar",
+   "t": 1796519659000
+  },
+  {
+   "tema": "fútbol",
+   "titulo": "Barracas Central venció 1-0 a River Plate y se consagró campeón de la Primera División del futsal argentino",
+   "bajada": "",
+   "leer": "Barracas Central venció 1-0 a River Plate y se consagró campeón de la Primera División del futsal argentino.",
+   "fuente": "Infobae",
+   "t": 1796519640000
+  },
+  {
+   "tema": "economía",
+   "titulo": "El déficit comercial con Brasil volvió a crecer en noviembre por primera vez en un año",
+   "bajada": "Las compras aumentaron 1,8% y las ventas retrocedieron 0,7%, según Abeceb. En el acumulado de 2026, el saldo negativo sigue por debajo del registrado en 2025.",
+   "leer": "El déficit comercial con Brasil volvió a crecer en noviembre por primera vez en un año. Las compras aumentaron 1,8% y las ventas retrocedieron 0,7%, según Abeceb. En el acumulado de 2026, el saldo negativo sigue por debajo del registrado en 2025.",
+   "fuente": "ambito.com",
+   "t": 1796519100000
+  },
+  {
+   "tema": "política",
+   "titulo": "En un acto con jóvenes, Milei culpó a la oposición por la economía y dijo que ganará en primera vuelta",
+   "bajada": "El Presidente habló en Rosario, atacó al kirchnerismo y dijo que quieren volver para ser \"más chorros y corruptos\". Dijo que la economía crece \"subterraneamente\".",
+   "leer": "En un acto con jóvenes, Milei culpó a la oposición por la economía y dijo que ganará en primera vuelta. El Presidente habló en Rosario, atacó al kirchnerismo y dijo que quieren volver para ser \"más chorros y corruptos\". Dijo que la economía crece \"subterraneamente\".",
+   "fuente": "clarin.com",
+   "t": 1796517460000
+  },
+  {
+   "tema": "deportes",
+   "titulo": "Barracas Central le ganó a River y salió campeón de futsal en una final marcada por los cánticos contra Chiqui Tapia",
+   "bajada": "El Guapo se impuso por 1-0 con un gol de Alan De Candia en el Polideportivo Roberto Pando de San Lorenzo. Los hinchas del Millonario apuntaron contra el presidente de la AFA en medio del enfrentamiento entre las dirigencias de ambos clubes.",
+   "leer": "Barracas Central le ganó a River y salió campeón de futsal en una final marcada por los cánticos contra Chiqui Tapia. El Guapo se impuso por 1-0 con un gol de Alan De Candia en el Polideportivo Roberto Pando de San Lorenzo. Los hinchas del Millonario apuntaron contra el presidente de la AFA en medio del enfrentamiento entre las dirigencias de ambos clubes.",
+   "fuente": "clarin.com",
+   "t": 1796516294000
   },
   {
    "tema": "fútbol",
@@ -98,7 +242,7 @@
    "t": 1796513160000
   },
   {
-   "tema": "actualidad",
+   "tema": "política",
    "titulo": "Murió Roberto Salvarezza, exministro de Ciencia y Tecnología de Alberto Fernández",
    "bajada": "Tenía 74 años. También fue diputado nacional entre 2017 y 2019, y presidente del Conicet durante el segundo mandato de Cristina Kirchner. Desde 2024 conducía el Directorio de la Comisión de Investigaciones Científicas (CIC) de la provincia de Buenos Aires. Los mensajes de despedida.",
    "leer": "Murió Roberto Salvarezza, exministro de Ciencia y Tecnología de Alberto Fernández. Tenía 74 años. También fue diputado nacional entre 2017 y 2019, y presidente del Conicet durante el segundo mandato de Cristina Kirchner. Desde 2024 conducía el Directorio de la Comisión de Investigaciones Científicas (CIC) de la provincia de Buenos Aires. Los mensajes de despedida.",
@@ -106,7 +250,7 @@
    "t": 1796512653000
   },
   {
-   "tema": "actualidad",
+   "tema": "deportes",
    "titulo": "Racing va por Rodrigo De Paul: los llamados de Milito, el factor Tini y el ambicioso plan para refundar el equipo en 2027",
    "bajada": "El campeón del mundo evalúa seriamente dejar Inter Miami y regresar al club donde se formó. Con Guillermo Barros Schelotto como futuro DT, la Academia busca repatriar a otras figuras para volver a ser competitiva.",
    "leer": "Racing va por Rodrigo De Paul: los llamados de Milito, el factor Tini y el ambicioso plan para refundar el equipo en 2027. El campeón del mundo evalúa seriamente dejar Inter Miami y regresar al club donde se formó. Con Guillermo Barros Schelotto como futuro DT, la Academia busca repatriar a otras figuras para volver a ser competitiva.",
@@ -114,108 +258,12 @@
    "t": 1796512371000
   },
   {
-   "tema": "actualidad",
-   "titulo": "Camioneros, el club de los Moyano, no frena su ascenso meteórico y quedó a un paso de la Primera Nacional",
-   "bajada": "Empató 1-1 con Talleres de Remedios de Escalada y se clasificó para la final del Reducido de la Primera B. Después de pasar por los torneos federales, cambió de rumbo y ahora está ante la posibilidad de conseguir su tercer ascenso consecutivo.",
-   "leer": "Camioneros, el club de los Moyano, no frena su ascenso meteórico y quedó a un paso de la Primera Nacional. Empató 1-1 con Talleres de Remedios de Escalada y se clasificó para la final del Reducido de la Primera B. Después de pasar por los torneos federales, cambió de rumbo y ahora está ante la posibilidad de conseguir su tercer ascenso consecutivo.",
-   "fuente": "clarin.com",
-   "t": 1796512038000
-  },
-  {
-   "tema": "fútbol",
-   "titulo": "Arruabarrena definió la lista de convocados de Boca Juniors para la semifinal ante Rosario Central",
-   "bajada": "",
-   "leer": "Arruabarrena definió la lista de convocados de Boca Juniors para la semifinal ante Rosario Central.",
-   "fuente": "DSports",
-   "t": 1796510388000
-  },
-  {
-   "tema": "economía",
-   "titulo": "Plazo fijo: cuánto se obtiene al colocar $500.000 en un plazo fijo",
-   "bajada": "Las entidades financieras ofrecen distintas tasas para depósitos tradicionales. Los intereses varían según la cantidad de días elegidos.",
-   "leer": "Plazo fijo: cuánto se obtiene al colocar $500.000 en un plazo fijo. Las entidades financieras ofrecen distintas tasas para depósitos tradicionales. Los intereses varían según la cantidad de días elegidos.",
-   "fuente": "ambito.com",
-   "t": 1796508000000
-  },
-  {
-   "tema": "fútbol",
-   "titulo": "Pronósticos River Plate vs Independiente: el Millonario sueña con la final del Clausura",
-   "bajada": "",
-   "leer": "Pronósticos River Plate vs Independiente: el Millonario sueña con la final del Clausura.",
-   "fuente": "La Página Millonaria",
-   "t": 1796508000000
-  },
-  {
-   "tema": "fútbol",
-   "titulo": "Máximo Atrio, la apuesta de San Lorenzo para el futuro",
-   "bajada": "",
-   "leer": "Máximo Atrio, la apuesta de San Lorenzo para el futuro.",
-   "fuente": "Mundo Azulgrana",
-   "t": 1796507688000
-  },
-  {
-   "tema": "deportes",
-   "titulo": "Faustino Oro no para de ganar: venció a otro gran maestro y es el único líder del Campeonato Argentino de ajedrez",
-   "bajada": "El prodigio argentino derrotó a Sandro Mareco y consiguió su quinta victoria consecutiva en La Plata. Este domingo, por la sexta ronda, se enfrentará con piezas negras a Ian Ocampos.",
-   "leer": "Faustino Oro no para de ganar: venció a otro gran maestro y es el único líder del Campeonato Argentino de ajedrez. El prodigio argentino derrotó a Sandro Mareco y consiguió su quinta victoria consecutiva en La Plata. Este domingo, por la sexta ronda, se enfrentará con piezas negras a Ian Ocampos.",
-   "fuente": "clarin.com",
-   "t": 1796506733000
-  },
-  {
-   "tema": "sociedad",
-   "titulo": "Escándalo en San Juan: investigan a un grupo de Telegram que difundía fotos íntimas de mujeres",
-   "bajada": "\"El que no aporta se va\", se arengaba en el grupo de casi 100 miembros, y en el que había disponible un listado con nombres de mujeres sanjuaninas de quienes había contenido íntimo. El Ministerio Público de San Juan convocó a las denunciantes, y anunció que ya identificó a algunos integrantes del grupo.",
-   "leer": "Escándalo en San Juan: investigan a un grupo de Telegram que difundía fotos íntimas de mujeres. \"El que no aporta se va\", se arengaba en el grupo de casi 100 miembros, y en el que había disponible un listado con nombres de mujeres sanjuaninas de quienes había contenido íntimo. El Ministerio Público de San Juan convocó a las denunciantes, y anunció que ya identificó a algunos integrantes del grupo.",
-   "fuente": "clarin.com",
-   "t": 1796506593000
-  },
-  {
-   "tema": "fútbol",
-   "titulo": "River busca la final ante Independiente con un historial que marca una clara superioridad",
-   "bajada": "",
-   "leer": "River busca la final ante Independiente con un historial que marca una clara superioridad.",
-   "fuente": "El Liberal",
-   "t": 1796506178000
-  },
-  {
-   "tema": "fútbol",
-   "titulo": "Torneo Clausura: dos semifinales de lujo para un gran domingo de fútbol y definiciones",
-   "bajada": "",
-   "leer": "Torneo Clausura: dos semifinales de lujo para un gran domingo de fútbol y definiciones.",
-   "fuente": "Página|12",
-   "t": 1796505624000
-  },
-  {
-   "tema": "fútbol",
-   "titulo": "Boca Juniors define su equipo para la semifinal ante Rosario Central",
-   "bajada": "",
-   "leer": "Boca Juniors define su equipo para la semifinal ante Rosario Central.",
-   "fuente": "HolaSalta Noticias",
-   "t": 1796505411000
-  },
-  {
    "tema": "política",
-   "titulo": "Las fotos del allanamiento en la nueva mansión de Pilar: la Copa del Mundo, estatuas religiosas y detalles que apuntan a Toviggino",
-   "bajada": "Durante cuatro horas, la Policía Federal inspeccionó la propiedad melliza que se le atribuye al tesorero de la AFA. Objetos de fútbol, estatuas de caballos y anotaciones entre los elementos que secuestró la justicia en la causa por lavado de dinero.",
-   "leer": "Las fotos del allanamiento en la nueva mansión de Pilar: la Copa del Mundo, estatuas religiosas y detalles que apuntan a Toviggino. Durante cuatro horas, la Policía Federal inspeccionó la propiedad melliza que se le atribuye al tesorero de la AFA. Objetos de fútbol, estatuas de caballos y anotaciones entre los elementos que secuestró la justicia en la causa por lavado de dinero.",
+   "titulo": "Máximo Kirchner habló bajo el balcón de Cristina y calentó la interna: \"Es hora de que el peronismo diga qué va a hacer\"",
+   "bajada": "Además enfatizó que a la sociedad argentina \"no le alcanza únicamente con que Javier Milei no sea más presidente\". Por su parte, la exmandataria salió al balcón durante el acto, en el que también participaron dirigentes gremiales y sociales.",
+   "leer": "Máximo Kirchner habló bajo el balcón de Cristina y calentó la interna: \"Es hora de que el peronismo diga qué va a hacer\". Además enfatizó que a la sociedad argentina \"no le alcanza únicamente con que Javier Milei no sea más presidente\". Por su parte, la exmandataria salió al balcón durante el acto, en el que también participaron dirigentes gremiales y sociales.",
    "fuente": "clarin.com",
-   "t": 1796503464000
-  },
-  {
-   "tema": "política",
-   "titulo": "Alejandro Catterberg: \"A principio de año Milei ganaba en primera vuelta, ahora iría a un balotaje apretado\"",
-   "bajada": "El director de Poliarquía, una de las consultoras más prestigiosas del mercado, analizó el año electoral. Dijo que no ve las condiciones para que Bullrich sea candidata y que el peronismo perdió un atributo clave: ser el garante del orden.",
-   "leer": "Alejandro Catterberg: \"A principio de año Milei ganaba en primera vuelta, ahora iría a un balotaje apretado\". El director de Poliarquía, una de las consultoras más prestigiosas del mercado, analizó el año electoral. Dijo que no ve las condiciones para que Bullrich sea candidata y que el peronismo perdió un atributo clave: ser el garante del orden.",
-   "fuente": "clarin.com",
-   "t": 1796502970000
-  },
-  {
-   "tema": "política",
-   "titulo": "Macri y Bullrich comparten un diagnóstico parecido sobre Milei, miran a los gobernadores y dilatan definiciones hasta 2027",
-   "bajada": "Ambos están preocupados por la economía. El ex presidente no descarta que un mandatario provincial deba ser el candidato presidencial. La ex ministra sigue apostando a la diferenciación y busca el apoyo de ejecutivos locales.",
-   "leer": "Macri y Bullrich comparten un diagnóstico parecido sobre Milei, miran a los gobernadores y dilatan definiciones hasta 2027. Ambos están preocupados por la economía. El ex presidente no descarta que un mandatario provincial deba ser el candidato presidencial. La ex ministra sigue apostando a la diferenciación y busca el apoyo de ejecutivos locales.",
-   "fuente": "clarin.com",
-   "t": 1796501226000
+   "t": 1796511166000
   },
   {
    "tema": "tecnología",
@@ -224,6 +272,14 @@
    "leer": "OpenAI y Anthropic aseguran que hallaron una serie de vulnerabilidades en la criptografía que protege Internet: qué medida urgente recomiendan. Ambas empresas, líderes a nivel global en el desarrollo de la inteligencia artificial, emitieron un comunicado conjunto alertando sobre sus descubrimientos, aunque sin dar mayores precisiones. Las compañías creadoras de ChatGPT y Claude insistieron en la necesidad de adoptar seguridad poscuántica.",
    "fuente": "clarin.com",
    "t": 1796500155000
+  },
+  {
+   "tema": "recitales",
+   "titulo": "Oscar Ruggeri anunció que será abuelo por quinta vez sin el permiso de su hija Candela: “Te voy a matar, papá”",
+   "bajada": "",
+   "leer": "Oscar Ruggeri anunció que será abuelo por quinta vez sin el permiso de su hija Candela: “Te voy a matar, papá”.",
+   "fuente": "Canal26",
+   "t": 1796498155000
   },
   {
    "tema": "el mundo",
@@ -239,23 +295,7 @@
    "bajada": "",
    "leer": "La temporada llegó a su jornada de cierre.",
    "fuente": "Racing Club - Sitio Oficial",
-   "t": 1796497139000
-  },
-  {
-   "tema": "deportes",
-   "titulo": "Inter y una remontada de película ante Frosinone: con una asistencia de Lautaro Martínez, pasó del 1-4 al 4-4 en un final electrizante",
-   "bajada": "El delantero argentino fue titular y participó del segundo gol del equipo milanés. Los Nerazzurri perdían por dos tantos de diferencia a los 90 minutos y rescataron un empate impensado con dos goles en apenas un minuto.",
-   "leer": "Inter y una remontada de película ante Frosinone: con una asistencia de Lautaro Martínez, pasó del 1-4 al 4-4 en un final electrizante. El delantero argentino fue titular y participó del segundo gol del equipo milanés. Los Nerazzurri perdían por dos tantos de diferencia a los 90 minutos y rescataron un empate impensado con dos goles en apenas un minuto.",
-   "fuente": "clarin.com",
-   "t": 1796497043000
-  },
-  {
-   "tema": "deportes",
-   "titulo": "Tigre busca DT para 2027 y Javier Mascherano es el principal candidato para asumir en el Matador",
-   "bajada": "La institución de Victoria evalúa alternativas para su banco de suplentes e inició gestiones para conocer la situación del entrenador. El DT se encuentra libre luego de haber dejado la conducción del Inter Miami de Lionel Messi.",
-   "leer": "Tigre busca DT para 2027 y Javier Mascherano es el principal candidato para asumir en el Matador. La institución de Victoria evalúa alternativas para su banco de suplentes e inició gestiones para conocer la situación del entrenador. El DT se encuentra libre luego de haber dejado la conducción del Inter Miami de Lionel Messi.",
-   "fuente": "clarin.com",
-   "t": 1796493631000
+   "t": 1796497235000
   },
   {
    "tema": "el mundo",
@@ -274,14 +314,6 @@
    "t": 1796491991000
   },
   {
-   "tema": "sociedad",
-   "titulo": "El Gobierno declaró la emergencia ígnea y prohibió el fuego en los Parques Nacionales de la Patagonia",
-   "bajada": "La medida anticipa un verano especialmente peligroso a partir del fenómeno del \"Súper Niño\". El año pasado se quemaron cerca de 55 mil hectáreas. Millonarias multas por el manejo de fuego.",
-   "leer": "El Gobierno declaró la emergencia ígnea y prohibió el fuego en los Parques Nacionales de la Patagonia. La medida anticipa un verano especialmente peligroso a partir del fenómeno del \"Súper Niño\". El año pasado se quemaron cerca de 55 mil hectáreas. Millonarias multas por el manejo de fuego.",
-   "fuente": "clarin.com",
-   "t": 1796489136000
-  },
-  {
    "tema": "espectáculos",
    "titulo": "Walt Disney habría cumplido 125 años: de sus fracasos a su visita a la Argentina y el mito de su cadáver",
    "bajada": "A pesar de los fracasos que pusieron en riesgo su carrera, nunca dejó de apostar por sus ideas. Su paso por el conurbano bonaerense y la leyenda que todavía rodea su muerte.",
@@ -296,78 +328,6 @@
    "leer": "Provincia de Buenos Aires | Alerta amarilla por tormentas para este domingo 6 de diciembre.-.",
    "fuente": "Convergencias",
    "t": 1796484751000
-  },
-  {
-   "tema": "música",
-   "titulo": "Mar del PLata: Charly Moreno y Los Chikilines llevarán el rock nacional, la cumbia y los clásicos latinos a Abbey Road",
-   "bajada": "",
-   "leer": "Mar del PLata: Charly Moreno y Los Chikilines llevarán el rock nacional, la cumbia y los clásicos latinos a Abbey Road.",
-   "fuente": "NOVA Bonaerense",
-   "t": 1796482676000
-  },
-  {
-   "tema": "fútbol",
-   "titulo": "Ezequiel Cannavo ya sabe qué pasará con su futuro en Racing",
-   "bajada": "",
-   "leer": "Ezequiel Cannavo ya sabe qué pasará con su futuro en Racing.",
-   "fuente": "El Primer Grande",
-   "t": 1796478487000
-  },
-  {
-   "tema": "tecnología",
-   "titulo": "Telegram y WhatsApp alertan por ciberataques a iPhone y piden actualizar iOS",
-   "bajada": "WhatsApp detectó infecciones y exige actualizar el sistema operativo de Apple. Telegram también envía avisos, aunque Durov no detalló el alcance de los ataques. Coruna y DarkSword permiten atacar celulares con versiones antiguas al visitar sitios web.",
-   "leer": "Telegram y WhatsApp alertan por ciberataques a iPhone y piden actualizar iOS. WhatsApp detectó infecciones y exige actualizar el sistema operativo de Apple. Telegram también envía avisos, aunque Durov no detalló el alcance de los ataques. Coruna y DarkSword permiten atacar celulares con versiones antiguas al visitar sitios web.",
-   "fuente": "clarin.com",
-   "t": 1796475608000
-  },
-  {
-   "tema": "música",
-   "titulo": "Sábado de rock nacional en San Juan con homenajes a Korneta Suárez y al Indio Solari",
-   "bajada": "",
-   "leer": "Sábado de rock nacional en San Juan con homenajes a Korneta Suárez y al Indio Solari.",
-   "fuente": "Diario de Cuyo",
-   "t": 1796469660000
-  },
-  {
-   "tema": "clima",
-   "titulo": "El SMN confirmó cuándo llegan las tormentas a Buenos Aires mientras rigen alertas por temporales en 13 provincias",
-   "bajada": "",
-   "leer": "El SMN confirmó cuándo llegan las tormentas a Buenos Aires mientras rigen alertas por temporales en 13 provincias.",
-   "fuente": "Crónica",
-   "t": 1796469600000
-  },
-  {
-   "tema": "economía",
-   "titulo": "Las finanzas perdieron dos colosos en 2026: Alan Greenspan y Warrent Buffet",
-   "bajada": "Economía de No Ficción. Fueron dos sabios de la economía y las finanzas. Ambos sentían curiosidad por los datos, su procesamiento y sus análisis. No siempre acertaron y lo aceptaban.",
-   "leer": "Las finanzas perdieron dos colosos en 2026: Alan Greenspan y Warrent Buffet. Economía de No Ficción. Fueron dos sabios de la economía y las finanzas. Ambos sentían curiosidad por los datos, su procesamiento y sus análisis. No siempre acertaron y lo aceptaban.",
-   "fuente": "clarin.com",
-   "t": 1796462045000
-  },
-  {
-   "tema": "economía",
-   "titulo": "Fue ejecutivo de una multinacional, vivió en Estados Unidos en dos períodos y ahora maneja su propia bodega boutique",
-   "bajada": "A los 71 años, Rolando Meninato combina el asesoramiento a empresas agrícolas con la conducción de una bodega en Maipú, Mendoza. Trabajó casi 40 años en Dow. Fue distinguido como Emprendedor Agroindustrial en los Testimonios Clarín Rural 2026.",
-   "leer": "Fue ejecutivo de una multinacional, vivió en Estados Unidos en dos períodos y ahora maneja su propia bodega boutique. A los 71 años, Rolando Meninato combina el asesoramiento a empresas agrícolas con la conducción de una bodega en Maipú, Mendoza. Trabajó casi 40 años en Dow. Fue distinguido como Emprendedor Agroindustrial en los Testimonios Clarín Rural 2026.",
-   "fuente": "clarin.com",
-   "t": 1796461553000
-  },
-  {
-   "tema": "espectáculos",
-   "titulo": "Chris Columbus, el director de Mi pobre angelito: estrella en el Paseo de la Fama, a 25 años de la primera Harry Potter dirigirá Gremlins 3",
-   "bajada": "Nadie quería comprarle el guion de la primera \"Gremlins\", hasta que lo leyó Spielberg. También escribió el guion de \"Los Goonies\" y dirigió \"Papá por siempre\" y \"Rent\".",
-   "leer": "Chris Columbus, el director de Mi pobre angelito: estrella en el Paseo de la Fama, a 25 años de la primera Harry Potter dirigirá Gremlins 3. Nadie quería comprarle el guion de la primera \"Gremlins\", hasta que lo leyó Spielberg. También escribió el guion de \"Los Goonies\" y dirigió \"Papá por siempre\" y \"Rent\".",
-   "fuente": "clarin.com",
-   "t": 1796461325000
-  },
-  {
-   "tema": "espectáculos",
-   "titulo": "El arte de dirigir una orquesta: un referente de 86 y una promesa de 21 unidos por misma pasión",
-   "bajada": "Guillermo Scarabino, referente de la dirección orquestal y la docencia, tiene 86 años y una trayectoria internacional. Micaela Sánchez Polverini, de 21, comienza a abrirse camino en una profesión que exige estudio, sensibilidad y liderazgo.",
-   "leer": "El arte de dirigir una orquesta: un referente de 86 y una promesa de 21 unidos por misma pasión. Guillermo Scarabino, referente de la dirección orquestal y la docencia, tiene 86 años y una trayectoria internacional. Micaela Sánchez Polverini, de 21, comienza a abrirse camino en una profesión que exige estudio, sensibilidad y liderazgo.",
-   "fuente": "clarin.com",
-   "t": 1796461204000
   }
  ]
 }
