@@ -1,85 +1,285 @@
 {
- "t": 1797022491768,
+ "t": 1797073702021,
  "items": [
   {
-   "tema": "actualidad",
-   "titulo": "El Gobierno evita comentarios sobre la publicación de The Telegraph y Caputo exige que se apruebe la ley Malvinas",
-   "bajada": "El medio británico afirmó que Downing Street prepara penalidades para la Argentina; en la Casa Rosada y la Cancillería evitan opinar si no se confirma; el Gobierno suma el proyecto sobre la soberanía a Diputados.",
-   "leer": "El Gobierno evita comentarios sobre la publicación de The Telegraph y Caputo exige que se apruebe la ley Malvinas. El medio británico afirmó que Downing Street prepara penalidades para la Argentina; en la Casa Rosada y la Cancillería evitan opinar si no se confirma; el Gobierno suma el proyecto sobre la soberanía a Diputados.",
-   "fuente": "lanacion.com.ar",
-   "t": 1797022193000
-  },
-  {
    "tema": "fútbol",
-   "titulo": "Los dos ídolos de Boca que Teo Gutiérrez quisiera tener en su despedida",
-   "bajada": "El colombiano prepara una fiesta con fuerte presencia riverplatense, pero también tiene dos nombres xeneizes en su lista de deseos.",
-   "leer": "Los dos ídolos de Boca que Teo Gutiérrez quisiera tener en su despedida. El colombiano prepara una fiesta con fuerte presencia riverplatense, pero también tiene dos nombres xeneizes en su lista de deseos.",
-   "fuente": "ole.com.ar",
-   "t": 1797022135000
-  },
-  {
-   "tema": "actualidad",
-   "titulo": "Icónico plato de Navidad: dentro de una medialuna y de bondiola ahumada, nueve versiones de vitel toné para comer más allá de las fiestas",
-   "bajada": "Del tradicional peceto a las preparaciones con lomo braseado, tapa de asado y ojo de bife a la parrilla, con salsas que incorporan wasabi o mostarda de peras; dónde probarlas, cuánto cuestan y qué distingue a cada propuesta.",
-   "leer": "Icónico plato de Navidad: dentro de una medialuna y de bondiola ahumada, nueve versiones de vitel toné para comer más allá de las fiestas. Del tradicional peceto a las preparaciones con lomo braseado, tapa de asado y ojo de bife a la parrilla, con salsas que incorporan wasabi o mostarda de peras; dónde probarlas, cuánto cuestan y qué distingue a cada propuesta.",
-   "fuente": "lanacion.com.ar",
-   "t": 1797022108000
-  },
-  {
-   "tema": "actualidad",
-   "titulo": "“Mi situación ya está al límite”: robos, pumas y miles de guanacos tienen en vilo a los productores en el sur",
-   "bajada": "En Santa Cruz advierten sobre las pérdidas de ganado ovino por el abigeato y los ataques de pumas; esperan un financiamiento prometido para reforzar los alambrados ante el avance de los 2,5 millones de guanacos que se estima hay en la provincia.",
-   "leer": "“Mi situación ya está al límite”: robos, pumas y miles de guanacos tienen en vilo a los productores en el sur. En Santa Cruz advierten sobre las pérdidas de ganado ovino por el abigeato y los ataques de pumas; esperan un financiamiento prometido para reforzar los alambrados ante el avance de los 2,5 millones de guanacos que se estima hay en la provincia.",
-   "fuente": "lanacion.com.ar",
-   "t": 1797022108000
-  },
-  {
-   "tema": "actualidad",
-   "titulo": "El petróleo brent tocó mínimos desde agosto por las esperanzas de distensión en Medio Oriente",
-   "bajada": "El referencial europeo perdió 5,41 dólares en Londres por las expectativas de una reducción de las tensiones en Oriente Medio, mientras el WTI descendió un 5,76 % hasta 73,72 por barril.",
-   "leer": "El petróleo brent tocó mínimos desde agosto por las esperanzas de distensión en Medio Oriente. El referencial europeo perdió 5,41 dólares en Londres por las expectativas de una reducción de las tensiones en Oriente Medio, mientras el WTI descendió un 5,76 % hasta 73,72 por barril.",
-   "fuente": "infobae.com",
-   "t": 1797022097000
-  },
-  {
-   "tema": "actualidad",
-   "titulo": "Temblor hoy 11 de diciembre en México: se registró un sismo de magnitud 2.8 en BCS",
-   "bajada": "Sigue en vivo todas las actualizaciones sobre movimientos telúricos a lo largo y ancho del país.",
-   "leer": "Temblor hoy 11 de diciembre en México: se registró un sismo de magnitud 2.8 en BCS. Sigue en vivo todas las actualizaciones sobre movimientos telúricos a lo largo y ancho del país.",
-   "fuente": "infobae.com",
-   "t": 1797022069000
-  },
-  {
-   "tema": "actualidad",
-   "titulo": "Zelenski da su apoyo a la propuesta de Trump para un alto el fuego de Año Nuevo y Navidad",
-   "bajada": "Berlín, 11 dic (EFE).- El presidente ucraniano, Volodímir Zelenski, anunció este viernes que apoya la propuesta de su homólogo estadounidense, Donald Trump, de declarar una tregua en Ucrania con ocasión del Año Nuevo y de la Navidad ortodoxa, que según este último ha sido aceptada ya por Moscú. EFE.",
-   "leer": "Zelenski da su apoyo a la propuesta de Trump para un alto el fuego de Año Nuevo y Navidad. Berlín, 11 dic (EFE).- El presidente ucraniano, Volodímir Zelenski, anunció este viernes que apoya la propuesta de su homólogo estadounidense, Donald Trump, de declarar una tregua en Ucrania con ocasión del Año Nuevo y de la Navidad ortodoxa, que según este último ha sido aceptada ya por Moscú. EFE.",
-   "fuente": "infobae.com",
-   "t": 1797021955000
-  },
-  {
-   "tema": "fútbol",
-   "titulo": "Bomba en Unión: Leonardo Madelón dejó de ser el DT tras un fuerte cortocircuito con Luis Spahn",
-   "bajada": "El técnico dio un portazo en el Tatengue luego de que el presidente públicamente se quejara de los refuerzos que pidió de cara al armado del plantel de 2027.",
-   "leer": "Bomba en Unión: Leonardo Madelón dejó de ser el DT tras un fuerte cortocircuito con Luis Spahn. El técnico dio un portazo en el Tatengue luego de que el presidente públicamente se quejara de los refuerzos que pidió de cara al armado del plantel de 2027.",
-   "fuente": "ole.com.ar",
-   "t": 1797021688000
-  },
-  {
-   "tema": "fútbol",
-   "titulo": "Cómo está el césped del Único de La Plata a 24 horas de la final entre River y Rosario Central",
-   "bajada": "En la antesala de la definición del Clausura, el estado del campo de juego encendió las alarmas tanto en el Millonario como en el Canalla.",
-   "leer": "Cómo está el césped del Único de La Plata a 24 horas de la final entre River y Rosario Central. En la antesala de la definición del Clausura, el estado del campo de juego encendió las alarmas tanto en el Millonario como en el Canalla.",
-   "fuente": "ole.com.ar",
-   "t": 1797021389000
-  },
-  {
-   "tema": "fútbol",
-   "titulo": "“Boca Juniors”: la reacción de Max Verstappen cuando reconoció la Bombonera en un desafío con su compañero de Red Bull",
+   "titulo": "River Plate y Rosario Central definen esta tarde al campeón del Torneo Clausura en La Plata",
    "bajada": "",
-   "leer": "“Boca Juniors”: la reacción de Max Verstappen cuando reconoció la Bombonera en un desafío con su compañero de Red Bull.",
+   "leer": "River Plate y Rosario Central definen esta tarde al campeón del Torneo Clausura en La Plata.",
+   "fuente": "Diario Primera Linea",
+   "t": 1797073262000
+  },
+  {
+   "tema": "actualidad",
+   "titulo": "HelpAge alerta de barreras para que los mayores puedan vivir de forma autónoma: pobreza, accesibilidad y cuidados",
+   "bajada": "HelpAge International España ha advertido de las barreras y dificultades para que las personas mayores puedan mantener una vida independiente en la comunidad.",
+   "leer": "HelpAge alerta de barreras para que los mayores puedan vivir de forma autónoma: pobreza, accesibilidad y cuidados. HelpAge International España ha advertido de las barreras y dificultades para que las personas mayores puedan mantener una vida independiente en la comunidad.",
+   "fuente": "infobae.com",
+   "t": 1797073256000
+  },
+  {
+   "tema": "actualidad",
+   "titulo": "Álex Grijelmo: \"Las redes sociales no representan a la sociedad ni al lenguaje\"",
+   "bajada": "Magdalena Tsanis Madrid, 12 dic (EFE).- El periodista y escritor Álex Grijelmo (Burgos, 1956) ingresará este domingo como académico en la silla 'o' de la RAE después de toda una vida dedicada al estudio y defensa del español desde el periodismo, esa \"zona límite\" donde el vocabulario está en continua evolución.",
+   "leer": "Álex Grijelmo: \"Las redes sociales no representan a la sociedad ni al lenguaje\". Magdalena Tsanis Madrid, 12 dic (EFE).- El periodista y escritor Álex Grijelmo (Burgos, 1956) ingresará este domingo como académico en la silla 'o' de la RAE después de toda una vida dedicada al estudio y defensa del español desde el periodismo, esa \"zona límite\" donde el vocabulario está en continua evolución.",
+   "fuente": "infobae.com",
+   "t": 1797073244000
+  },
+  {
+   "tema": "actualidad",
+   "titulo": "¿Cuánto durarán las vacaciones escolares de verano? Esto se sabe sobre el regreso a clases 2027 en Perú",
+   "bajada": "Los escolares se preparan para iniciar sus vacaciones de verano tras el cierre del año lectivo 2026. Conoce cuándo terminarán las clases, cuántos meses durará el descanso y en qué fecha regresarían a las aulas en 2027.",
+   "leer": "Los escolares se preparan para iniciar sus vacaciones de verano tras el cierre del año lectivo 2026. Conoce cuándo terminarán las clases, cuántos meses durará el descanso y en qué fecha regresarían a las aulas en 2027.",
+   "fuente": "infobae.com",
+   "t": 1797073201000
+  },
+  {
+   "tema": "actualidad",
+   "titulo": "Las tasas de la polémica. Nueve claves sobre los caminos rurales de la provincia de Buenos Aires",
+   "bajada": ":root{--nd-box-15: calc(var(--nd-unit) * 1.5);--nd-box-30: calc(var(--nd-unit) * 3);--nd-box-45: calc(var(--nd-unit) * 4.5);--nd-box-60: calc(var(--nd-unit) * 6);--nd-box-75: calc(var(--nd-unit) * 7.5);--nd-box-90: calc(var(--nd-unit) * 9);--nd-box-105: calc(var(--nd-unit) * 10.5);--nd-box-120:.",
+   "leer": "Las tasas de la polémica. Nueve claves sobre los caminos rurales de la provincia de Buenos Aires. :root{--nd-box-15: calc(var(--nd-unit) * 1.5);--nd-box-30: calc(var(--nd-unit) * 3);--nd-box-45: calc(var(--nd-unit) * 4.5);--nd-box-60: calc(var(--nd-unit) * 6);--nd-box-75: calc(var(--nd-unit) * 7.5);--nd-box-90: calc(var(--nd-unit) * 9);--nd-box-105: calc(var(--nd-unit) * 10.5);--nd-box-120:.",
+   "fuente": "lanacion.com.ar",
+   "t": 1797072443000
+  },
+  {
+   "tema": "actualidad",
+   "titulo": "Komorebi: el fenómeno que aparece cuando cambia la luz del jardín",
+   "bajada": "Con los días más largos y las copas cubiertas de hojas, el paso del sol genera contrastes y efectos visuales que transforman la experiencia del paisaje.",
+   "leer": "Komorebi: el fenómeno que aparece cuando cambia la luz del jardín. Con los días más largos y las copas cubiertas de hojas, el paso del sol genera contrastes y efectos visuales que transforman la experiencia del paisaje.",
+   "fuente": "lanacion.com.ar",
+   "t": 1797072126000
+  },
+  {
+   "tema": "fútbol",
+   "titulo": "El jugador de Deportivo Madryn que postergó su casamiento para jugar la final ante Colón",
+   "bajada": "Alejandro Gutiérrez, zaguero del Aurinegro, retrasó su boda tras doce años de noviazgo porque la fecha elegida se superpuso con el partido de ida en Santa Fe.",
+   "leer": "El jugador de Deportivo Madryn que postergó su casamiento para jugar la final ante Colón. Alejandro Gutiérrez, zaguero del Aurinegro, retrasó su boda tras doce años de noviazgo porque la fecha elegida se superpuso con el partido de ida en Santa Fe.",
+   "fuente": "ole.com.ar",
+   "t": 1797071920000
+  },
+  {
+   "tema": "fútbol",
+   "titulo": "El antecedente de Caruzzo: las incorporaciones en su primera gestión",
+   "bajada": "",
+   "leer": "El antecedente de Caruzzo: las incorporaciones en su primera gestión.",
+   "fuente": "Mundo Azulgrana",
+   "t": 1797071844000
+  },
+  {
+   "tema": "fútbol",
+   "titulo": "Central no tiene fronteras: las insólitas historias de los hinchas canallas de India, Japón, Francia e Italia",
+   "bajada": "Un hindú devoto del Trinche Carlovich, una pareja casada por Aldo Poy en el Gigante de Arroyito, un parisino que se presenta como argentino y un asiático que camina las calles de Beppu al ritmo del Canalla. Todos ellos, unidos por el amor a los mismos colores.",
+   "leer": "Central no tiene fronteras: las insólitas historias de los hinchas canallas de India, Japón, Francia e Italia. Un hindú devoto del Trinche Carlovich, una pareja casada por Aldo Poy en el Gigante de Arroyito, un parisino que se presenta como argentino y un asiático que camina las calles de Beppu al ritmo del Canalla. Todos ellos, unidos por el amor a los mismos colores.",
+   "fuente": "ole.com.ar",
+   "t": 1797071632000
+  },
+  {
+   "tema": "actualidad",
+   "titulo": "Pepe Chatruc, en boca de todos: su romance oculto con una conocida periodista",
+   "bajada": "Todo habría comenzado tras una entrevista en un evento, con mensajes directos y un nivel de intensidad que ya da que hablar en el ambiente.",
+   "leer": "Pepe Chatruc, en boca de todos: su romance oculto con una conocida periodista. Todo habría comenzado tras una entrevista en un evento, con mensajes directos y un nivel de intensidad que ya da que hablar en el ambiente.",
+   "fuente": "lanacion.com.ar",
+   "t": 1797071554000
+  },
+  {
+   "tema": "fútbol",
+   "titulo": "La extraña racha de Driussi contra Rosario Central que buscará romper en la definición del Clausura",
+   "bajada": "Sumando los tres cruces del año contra el Canalla, el delantero no pudo completar una hora en cancha. Pero llega a la final como el killer de River en 2026.",
+   "leer": "La extraña racha de Driussi contra Rosario Central que buscará romper en la definición del Clausura. Sumando los tres cruces del año contra el Canalla, el delantero no pudo completar una hora en cancha. Pero llega a la final como el killer de River en 2026.",
+   "fuente": "ole.com.ar",
+   "t": 1797071302000
+  },
+  {
+   "tema": "clima",
+   "titulo": "Alerta naranja y amarilla por fuertes tormentas en Córdoba y 13 provincias: las zonas afectadas",
+   "bajada": "",
+   "leer": "Alerta naranja y amarilla por fuertes tormentas en Córdoba y 13 provincias: las zonas afectadas.",
+   "fuente": "Cadena 3 Argentina",
+   "t": 1797070973000
+  },
+  {
+   "tema": "economía",
+   "titulo": "Economía 2027: qué proyecta la city para el dólar, la inflación y el crecimiento en un año electoral",
+   "bajada": "Los analistas anticipan una recuperación moderada, una desaceleración de los precios y una mayor demanda de divisas. Los vencimientos de deuda y la incertidumbre política pondrán a prueba la estabilidad financiera.",
+   "leer": "Economía 2027: qué proyecta la city para el dólar, la inflación y el crecimiento en un año electoral. Los analistas anticipan una recuperación moderada, una desaceleración de los precios y una mayor demanda de divisas. Los vencimientos de deuda y la incertidumbre política pondrán a prueba la estabilidad financiera.",
+   "fuente": "ambito.com",
+   "t": 1797069600000
+  },
+  {
+   "tema": "economía",
+   "titulo": "Coparticipación: a 30 años de una deuda constitucional, qué provincias ganan y cuáles pierden con el actual reparto",
+   "bajada": "La reforma constitucional de 1994 establecía que debía sancionarse una nueva ley antes de fines de 1996. Tres décadas después, sigue vigente un régimen transitorio de 1988 que genera profundas distorsiones en la distribución de recursos entre las provincias.",
+   "leer": "Coparticipación: a 30 años de una deuda constitucional, qué provincias ganan y cuáles pierden con el actual reparto. La reforma constitucional de 1994 establecía que debía sancionarse una nueva ley antes de fines de 1996. Tres décadas después, sigue vigente un régimen transitorio de 1988 que genera profundas distorsiones en la distribución de recursos entre las provincias.",
+   "fuente": "ambito.com",
+   "t": 1797069600000
+  },
+  {
+   "tema": "música",
+   "titulo": "Charly, Spinetta, Cerati y Bowie: las historias detrás del periodista que conoció a todos",
+   "bajada": "",
+   "leer": "Charly, Spinetta, Cerati y Bowie: las historias detrás del periodista que conoció a todos.",
    "fuente": "TN",
-   "t": 1797021093000
+   "t": 1797064320000
+  },
+  {
+   "tema": "fútbol",
+   "titulo": "Elecciones urgentes para cambiar el destino de un club que está a la deriva",
+   "bajada": "",
+   "leer": "Elecciones urgentes para cambiar el destino de un club que está a la deriva.",
+   "fuente": "Perfil",
+   "t": 1797062697000
+  },
+  {
+   "tema": "el mundo",
+   "titulo": "El presidente de Nicaragua, Daniel Ortega fue internado en un hospital de Managua bajo estricto hermetismo oficial: su estado sería grave",
+   "bajada": "Medios nicaragüenses informaron que fuentes cercanas a la familia gobernante remarcaron que su condición se deterioró tras una recaída a principios de este mes. Los especialistas intentan estabilizar al líder de 81 años en una sala especial del centro militar de la capital de Nicaragua.",
+   "leer": "El presidente de Nicaragua, Daniel Ortega fue internado en un hospital de Managua bajo estricto hermetismo oficial: su estado sería grave. Medios nicaragüenses informaron que fuentes cercanas a la familia gobernante remarcaron que su condición se deterioró tras una recaída a principios de este mes. Los especialistas intentan estabilizar al líder de 81 años en una sala especial del centro militar de la capital de Nicaragua.",
+   "fuente": "clarin.com",
+   "t": 1797054151000
+  },
+  {
+   "tema": "deportes",
+   "titulo": "Anthony Joshua fue un poco más que Tyson Fury y en fallo dividido se coronó como nuevo supercampeón pesado de la AMB",
+   "bajada": "El combate más esperado del año se concretó en Cardiff, pero no cumplió con las expectativas y terminó en abucheos. Dos de las tarjetas vieron ganador al boxeador de Watford, mientras que la tercera decretó empate.",
+   "leer": "Anthony Joshua fue un poco más que Tyson Fury y en fallo dividido se coronó como nuevo supercampeón pesado de la AMB. El combate más esperado del año se concretó en Cardiff, pero no cumplió con las expectativas y terminó en abucheos. Dos de las tarjetas vieron ganador al boxeador de Watford, mientras que la tercera decretó empate.",
+   "fuente": "clarin.com",
+   "t": 1797048223000
+  },
+  {
+   "tema": "economía",
+   "titulo": "Jensen Huang le dijo al Senado que EE.UU. y China están unidos por la IA",
+   "bajada": "Planteó que el poder en el mundo de la IA hoy no está en las últimas innovaciones sino en el control de los estándares de aplicación, porque de esa forma se extiende la hegemonía IA estadounidense en el planeta entero.",
+   "leer": "Jensen Huang le dijo al Senado que EE.UU. y China están unidos por la IA. Planteó que el poder en el mundo de la IA hoy no está en las últimas innovaciones sino en el control de los estándares de aplicación, porque de esa forma se extiende la hegemonía IA estadounidense en el planeta entero.",
+   "fuente": "clarin.com",
+   "t": 1797047995000
+  },
+  {
+   "tema": "economía",
+   "titulo": "La \"destrucción creativa\" en Europa depende de flexibilizar sus mercados laborales",
+   "bajada": "El \"modelo danés\", que por un lado desregula y por el otro genera consensos entre empresarios y trabajadores, en base a acuerdos y capacitaicón, puede ser el modelo a seguir.",
+   "leer": "La \"destrucción creativa\" en Europa depende de flexibilizar sus mercados laborales. El \"modelo danés\", que por un lado desregula y por el otro genera consensos entre empresarios y trabajadores, en base a acuerdos y capacitaicón, puede ser el modelo a seguir.",
+   "fuente": "clarin.com",
+   "t": 1797047515000
+  },
+  {
+   "tema": "música",
+   "titulo": "La Fiesta Britpop desembarca en Campana con todos los clásicos europeos y del rock nacional",
+   "bajada": "",
+   "leer": "La Fiesta Britpop desembarca en Campana con todos los clásicos europeos y del rock nacional.",
+   "fuente": "Campana Noticias",
+   "t": 1797047204000
+  },
+  {
+   "tema": "el mundo",
+   "titulo": "Contrarreloj, el Congreso de EE.UU. aprobó una ley de financiamiento para evitar el cierre del gobierno",
+   "bajada": "El Senado, controlado por los republicanos, dio curso a la iniciativa a última hora del viernes, cuando los recursos públicos actuales vencían este sábado. La medida fue respaldada con 82 votos a favor y 14 en contra.",
+   "leer": "Contrarreloj, el Congreso de EE.UU. aprobó una ley de financiamiento para evitar el cierre del gobierno. El Senado, controlado por los republicanos, dio curso a la iniciativa a última hora del viernes, cuando los recursos públicos actuales vencían este sábado. La medida fue respaldada con 82 votos a favor y 14 en contra.",
+   "fuente": "clarin.com",
+   "t": 1797044862000
+  },
+  {
+   "tema": "fútbol",
+   "titulo": "La Liga Argentina de Básquetbol | Noticia | Racing cortó la mala racha en Avellaneda",
+   "bajada": "",
+   "leer": "La Liga Argentina de Básquetbol | Noticia | Racing cortó la mala racha en Avellaneda.",
+   "fuente": "Liga Nacional de Básquet",
+   "t": 1797042112000
+  },
+  {
+   "tema": "política",
+   "titulo": "Feroz interna libertaria: el diputado Jairo Guzmán apuntó contra Santiago Caputo tras la muerte de un funcionario del PAMI en Santa Cruz",
+   "bajada": "\"Debe dar explicaciones\", dijo el referente de Milei en la provincia, que acusó al asesor de haber tomado decisiones que dejaron en \"absoluta desprotección\" a Maximiliano Krueger. En la incendiaria conferencia de prensa habló de las peleas de poder en La Libertad Avanza, pero no respondió a las denuncias de corrupción.",
+   "leer": "Feroz interna libertaria: el diputado Jairo Guzmán apuntó contra Santiago Caputo tras la muerte de un funcionario del PAMI en Santa Cruz. \"Debe dar explicaciones\", dijo el referente de Milei en la provincia, que acusó al asesor de haber tomado decisiones que dejaron en \"absoluta desprotección\" a Maximiliano Krueger. En la incendiaria conferencia de prensa habló de las peleas de poder en La Libertad Avanza, pero no respondió a las denuncias de corrupción.",
+   "fuente": "clarin.com",
+   "t": 1797040869000
+  },
+  {
+   "tema": "fútbol",
+   "titulo": "Independiente detalló su millonaria deuda antes de las elecciones: los impactantes números",
+   "bajada": "",
+   "leer": "Independiente detalló su millonaria deuda antes de las elecciones: los impactantes números.",
+   "fuente": "Olé",
+   "t": 1797040474000
+  },
+  {
+   "tema": "fútbol",
+   "titulo": "Boca Juniors se consagró campeón en el Clausura femenino",
+   "bajada": "",
+   "leer": "Boca Juniors se consagró campeón en el Clausura femenino.",
+   "fuente": "ESPN Argentina",
+   "t": 1797039480000
+  },
+  {
+   "tema": "fútbol",
+   "titulo": "Boca Juniors reaccionó a tiempo al golpe de Talleres y conquistó el Torneo Clausura de fútbol femenino",
+   "bajada": "",
+   "leer": "Boca Juniors reaccionó a tiempo al golpe de Talleres y conquistó el Torneo Clausura de fútbol femenino.",
+   "fuente": "Infobae",
+   "t": 1797037260000
+  },
+  {
+   "tema": "fútbol",
+   "titulo": "Listado histórico de los campeones de la Liga Argentina",
+   "bajada": "",
+   "leer": "Listado histórico de los campeones de la Liga Argentina.",
+   "fuente": "TyC Sports",
+   "t": 1797036256000
+  },
+  {
+   "tema": "política",
+   "titulo": "Envuelto en la polémica y tras el freno del Gobierno, se realizó el homenaje a Santucho",
+   "bajada": "Luego del suspendido acto en la UBA, el hijo del guerrillero del ERP y militantes de izquierda reivindicaron al también líder del PRT. Estuvieron Bregman, Castillo, Zamora y tocó Peteco Carabajal.",
+   "leer": "Envuelto en la polémica y tras el freno del Gobierno, se realizó el homenaje a Santucho. Luego del suspendido acto en la UBA, el hijo del guerrillero del ERP y militantes de izquierda reivindicaron al también líder del PRT. Estuvieron Bregman, Castillo, Zamora y tocó Peteco Carabajal.",
+   "fuente": "clarin.com",
+   "t": 1797032050000
+  },
+  {
+   "tema": "política",
+   "titulo": "Echaron al jefe de la Fuerza Aérea, a meses del escándalo que generó con Chile por decir que el Estrecho de Magallanes era argentino",
+   "bajada": "En Agosto pasado, el jefe del Estado Mayor General de la Fuerza Aérea Argentina, Gustavo Javier Valverde, había desatado una polémica al mencionar a \"Magallanes\" como zona argentina en la que hay que mantener presencia. Hoy, el ministro de Defensa anunció su relevo a través de redes sociales.",
+   "leer": "Echaron al jefe de la Fuerza Aérea, a meses del escándalo que generó con Chile por decir que el Estrecho de Magallanes era argentino. En Agosto pasado, el jefe del Estado Mayor General de la Fuerza Aérea Argentina, Gustavo Javier Valverde, había desatado una polémica al mencionar a \"Magallanes\" como zona argentina en la que hay que mantener presencia. Hoy, el ministro de Defensa anunció su relevo a través de redes sociales.",
+   "fuente": "clarin.com",
+   "t": 1797031818000
+  },
+  {
+   "tema": "deportes",
+   "titulo": "Jorge Almirón sufrió una descompensación y encendió las alarmas en Rosario Central a horas de la final con River por el Torneo Clausura",
+   "bajada": "El entrenador del Canalla debió ausentarse de la conferencia de prensa y fue reemplazado por su ayudante de campo, Pablo Ricchetti. En medio de la expectativa por la definición en La Plata, el cuerpo técnico confirmó que tendrá a todos los futbolistas a disposición.",
+   "leer": "Jorge Almirón sufrió una descompensación y encendió las alarmas en Rosario Central a horas de la final con River por el Torneo Clausura. El entrenador del Canalla debió ausentarse de la conferencia de prensa y fue reemplazado por su ayudante de campo, Pablo Ricchetti. En medio de la expectativa por la definición en La Plata, el cuerpo técnico confirmó que tendrá a todos los futbolistas a disposición.",
+   "fuente": "clarin.com",
+   "t": 1797031259000
+  },
+  {
+   "tema": "clima",
+   "titulo": "Fin de semana con alerta amarilla por tormentas",
+   "bajada": "",
+   "leer": "Fin de semana con alerta amarilla por tormentas.",
+   "fuente": "La Voz del Pueblo",
+   "t": 1797028677000
+  },
+  {
+   "tema": "fútbol",
+   "titulo": "Final en La Plata - Recomendaciones para los hinchas",
+   "bajada": "",
+   "leer": "Final en La Plata - Recomendaciones para los hinchas.",
+   "fuente": "https://www.riverplate.com/",
+   "t": 1797024785000
+  },
+  {
+   "tema": "economía",
+   "titulo": "La producción de petróleo ya rompió la barrera del millón de barriles diarios y la industria se ilusiona con duplicar esa cifra",
+   "bajada": "Así lo anticipó la secretaria de Energía, María del Carmen Tettamanti. También aseguró que en 2027 caerán a la mitad las importaciones de barcos con gas licuado. Hace menos de 10 años, la producción de petróleo había tocado un mínimo desde 1979.",
+   "leer": "La producción de petróleo ya rompió la barrera del millón de barriles diarios y la industria se ilusiona con duplicar esa cifra. Así lo anticipó la secretaria de Energía, María del Carmen Tettamanti. También aseguró que en 2027 caerán a la mitad las importaciones de barcos con gas licuado. Hace menos de 10 años, la producción de petróleo había tocado un mínimo desde 1979.",
+   "fuente": "clarin.com",
+   "t": 1797024579000
+  },
+  {
+   "tema": "fútbol",
+   "titulo": "El inesperado competidor con una oferta millonaria que le apareció a Racing por Cristian Pavón",
+   "bajada": "",
+   "leer": "El inesperado competidor con una oferta millonaria que le apareció a Racing por Cristian Pavón.",
+   "fuente": "TyC Sports",
+   "t": 1797023847000
   },
   {
    "tema": "recitales",
@@ -90,7 +290,7 @@
    "t": 1797019233000
   },
   {
-   "tema": "actualidad",
+   "tema": "deportes",
    "titulo": "Se retira Hugo Lloris, el arquero que fue campeón del mundo con Francia y sufrió a Messi en la final de Qatar 2022",
    "bajada": "A los 39 años, el ex capitán del seleccionado francés anunció que pondrá fin a su carrera profesional. Es el futbolista con más presencias en la historia de Les Bleus, con los que disputó cuatro Mundiales.",
    "leer": "Se retira Hugo Lloris, el arquero que fue campeón del mundo con Francia y sufrió a Messi en la final de Qatar 2022. A los 39 años, el ex capitán del seleccionado francés anunció que pondrá fin a su carrera profesional. Es el futbolista con más presencias en la historia de Les Bleus, con los que disputó cuatro Mundiales.",
@@ -98,68 +298,20 @@
    "t": 1797018059000
   },
   {
-   "tema": "actualidad",
-   "titulo": "Una perra antinarcóticos descubrió a dos mujeres con cocaína en un operativo antinarcóticos y posó sonriente junto a las detenidas",
-   "bajada": "Se trata de Mali, de la División Drogas Peligrosas, que ya salió en las fotos de otros detenidos por tenencia y venta de estupefacientes en Concordia. Una de las mujeres, de 27 años, quedó detenida por llevar consigo 289 gramos y más de 25 envoltorios de cocaína.",
-   "leer": "Una perra antinarcóticos descubrió a dos mujeres con cocaína en un operativo antinarcóticos y posó sonriente junto a las detenidas. Se trata de Mali, de la División Drogas Peligrosas, que ya salió en las fotos de otros detenidos por tenencia y venta de estupefacientes en Concordia. Una de las mujeres, de 27 años, quedó detenida por llevar consigo 289 gramos y más de 25 envoltorios de cocaína.",
+   "tema": "espectáculos",
+   "titulo": "De Rocco Granata a Román El Original, cómo \"Marina\" pasó de ser un hit italiano a un clásico de la cumbia villera",
+   "bajada": "El tema nació en Italia, se convirtió en un éxito internacional y décadas después encontró una segunda vida en las bailantas argentinas.",
+   "leer": "De Rocco Granata a Román El Original, cómo \"Marina\" pasó de ser un hit italiano a un clásico de la cumbia villera. El tema nació en Italia, se convirtió en un éxito internacional y décadas después encontró una segunda vida en las bailantas argentinas.",
    "fuente": "clarin.com",
-   "t": 1797017944000
+   "t": 1797016236000
   },
   {
-   "tema": "actualidad",
-   "titulo": "Milei no tendrá candidato a gobernador en Neuquén: LLA irá solo con listas cortas en la primera elección de 2027",
-   "bajada": "Fue una decisión de la mesa política de la Casa Rosada.",
-   "leer": "Milei no tendrá candidato a gobernador en Neuquén: LLA irá solo con listas cortas en la primera elección de 2027. Fue una decisión de la mesa política de la Casa Rosada.",
+   "tema": "sociedad",
+   "titulo": "Emiliano Yacobitti con Clarín: \"Las universidades públicas son los lugares más auditados del Estado nacional, y en el caso de la UBA un poco más\"",
+   "bajada": "El dirigente radical fue electo como nuevo rector de esa casa de estudios. Reclamó más diálogo al Gobierno y le pidió a Milei que “tome a las universidades públicas como su principal herramienta de crecimiento”.",
+   "leer": "Emiliano Yacobitti con Clarín: \"Las universidades públicas son los lugares más auditados del Estado nacional, y en el caso de la UBA un poco más\". El dirigente radical fue electo como nuevo rector de esa casa de estudios. Reclamó más diálogo al Gobierno y le pidió a Milei que “tome a las universidades públicas como su principal herramienta de crecimiento”.",
    "fuente": "clarin.com",
-   "t": 1797017934000
-  },
-  {
-   "tema": "economía",
-   "titulo": "El petróleo cayó más de un 6% tras el voto estadounidense por poner fin a la guerra en Medio Oriente",
-   "bajada": "Ambas referencias se encaminaban a su segundo descenso semanal consecutivo, con una caída del 7% cada uno de punta a punta.",
-   "leer": "El petróleo cayó más de un 6% tras el voto estadounidense por poner fin a la guerra en Medio Oriente. Ambas referencias se encaminaban a su segundo descenso semanal consecutivo, con una caída del 7% cada uno de punta a punta.",
-   "fuente": "ambito.com",
-   "t": 1797017280000
-  },
-  {
-   "tema": "economía",
-   "titulo": "El dólar global se aproximó a su séptima suba semanal, con un mercado escétpico ante el comercio de IA",
-   "bajada": "La divisa bajaba el último día pero mantenía las ganancias semanales tras haber registrado su mayor ganancia porcentual diaria del año durante la sesión previa.",
-   "leer": "El dólar global se aproximó a su séptima suba semanal, con un mercado escétpico ante el comercio de IA. La divisa bajaba el último día pero mantenía las ganancias semanales tras haber registrado su mayor ganancia porcentual diaria del año durante la sesión previa.",
-   "fuente": "ambito.com",
-   "t": 1797017160000
-  },
-  {
-   "tema": "fútbol",
-   "titulo": "Los tres refuerzos a los que apuntará Boca Juniors en el inicio del mercado de pases",
-   "bajada": "",
-   "leer": "Los tres refuerzos a los que apuntará Boca Juniors en el inicio del mercado de pases.",
-   "fuente": "Infobae",
-   "t": 1797012420000
-  },
-  {
-   "tema": "fútbol",
-   "titulo": "Nakis con Olé: su plan para Independiente, qué es el peso en AFA y \"me molesta cuando cargan a mis hijas\"",
-   "bajada": "",
-   "leer": "Nakis con Olé: su plan para Independiente, qué es el peso en AFA y \"me molesta cuando cargan a mis hijas\".",
-   "fuente": "Olé",
-   "t": 1797012283000
-  },
-  {
-   "tema": "el mundo",
-   "titulo": "Donald Trump anunció que Vladimir Putin aceptó una tregua por Navidad y Año Nuevo en Ucrania",
-   "bajada": "Serían en realidad dos períodos de cese del fuego: del 31 de diciembre al 2 de enero y otra del 6 al 8 de enero, para la Navidad ortodoxa. El presidente francés Emmanuel Macron anunció que el líder ucraniano Volodimir Zelenski también estaría de acuerdo.",
-   "leer": "Donald Trump anunció que Vladimir Putin aceptó una tregua por Navidad y Año Nuevo en Ucrania. Serían en realidad dos períodos de cese del fuego: del 31 de diciembre al 2 de enero y otra del 6 al 8 de enero, para la Navidad ortodoxa. El presidente francés Emmanuel Macron anunció que el líder ucraniano Volodimir Zelenski también estaría de acuerdo.",
-   "fuente": "clarin.com",
-   "t": 1797012173000
-  },
-  {
-   "tema": "política",
-   "titulo": "Martín Menem convocó la sesión para aprobar la suspensión de las PASO y avanzar con la Ley Malvinas",
-   "bajada": "Diputados arranca la temporada de extraordinarias con temas clave para el Gobierno. El temario incluye también biocombustible que fue reclamado por los gobernadores.",
-   "leer": "Martín Menem convocó la sesión para aprobar la suspensión de las PASO y avanzar con la Ley Malvinas. Diputados arranca la temporada de extraordinarias con temas clave para el Gobierno. El temario incluye también biocombustible que fue reclamado por los gobernadores.",
-   "fuente": "clarin.com",
-   "t": 1797011600000
+   "t": 1797015812000
   },
   {
    "tema": "espectáculos",
@@ -170,220 +322,12 @@
    "t": 1797011539000
   },
   {
-   "tema": "economía",
-   "titulo": "La minería no desacelera: avanzan las inversiones y surgen nuevas oportunidades",
-   "bajada": "",
-   "leer": "La minería no desacelera: avanzan las inversiones y surgen nuevas oportunidades.",
-   "fuente": "clarin.com",
-   "t": 1797011291000
-  },
-  {
-   "tema": "deportes",
-   "titulo": "Mundial de fútbol femenino Brasil 2027: Argentina quedó en el Grupo C y se enfrentará con España, Australia y Malawi",
-   "bajada": "La Selección dirigida por Germán Portanova tendrá como principal rival a la vigente campeona del mundo. El torneo se disputará entre el 24 de junio y el 25 de julio y la Albiceleste buscará superar por primera vez la fase de grupos.",
-   "leer": "Mundial de fútbol femenino Brasil 2027: Argentina quedó en el Grupo C y se enfrentará con España, Australia y Malawi. La Selección dirigida por Germán Portanova tendrá como principal rival a la vigente campeona del mundo. El torneo se disputará entre el 24 de junio y el 25 de julio y la Albiceleste buscará superar por primera vez la fase de grupos.",
-   "fuente": "clarin.com",
-   "t": 1797010878000
-  },
-  {
-   "tema": "deportes",
-   "titulo": "Faustino Oro, en boca de todos: cerró invicto su histórico título argentino, está en el top 200 del mundo y jugará un torneazo cerca de Corrientes y Callao",
-   "bajada": "El prodigio de 13 años le ganó al MI Maximiliano Pérez en la ronda final y ganó con 9,5 puntos en 11 rondas. \"Estuvo todo de diez\", sintetizó como si hiciera falta decirlo una vez más. Desde el domingo competirá en el fortísimo Magistral Szmetan-Giardelli.",
-   "leer": "Faustino Oro, en boca de todos: cerró invicto su histórico título argentino, está en el top 200 del mundo y jugará un torneazo cerca de Corrientes y Callao. El prodigio de 13 años le ganó al MI Maximiliano Pérez en la ronda final y ganó con 9,5 puntos en 11 rondas. \"Estuvo todo de diez\", sintetizó como si hiciera falta decirlo una vez más. Desde el domingo competirá en el fortísimo Magistral Szmetan-Giardelli.",
-   "fuente": "clarin.com",
-   "t": 1797009898000
-  },
-  {
-   "tema": "economía",
-   "titulo": "El riesgo país cierra la semana en alza y el dólar se mantiene estable en $ 1.655",
-   "bajada": "El indicador de JP Morgan sube 1%, a 932 puntos. Las acciones rebotan hasta 5%.",
-   "leer": "El riesgo país cierra la semana en alza y el dólar se mantiene estable en $ 1.655. El indicador de JP Morgan sube 1%, a 932 puntos. Las acciones rebotan hasta 5%.",
-   "fuente": "clarin.com",
-   "t": 1797009781000
-  },
-  {
    "tema": "recitales",
    "titulo": "Xuxa anunció su histórico show en Vélez",
    "bajada": "",
    "leer": "Xuxa anunció su histórico show en Vélez.",
    "fuente": "Diario Época Corrientes",
    "t": 1797009260000
-  },
-  {
-   "tema": "política",
-   "titulo": "China vuelve a cruzar al embajador de Estados Unidos en Argentina y lo acusa de difundir mentiras",
-   "bajada": "El portavoz de la Embajada de China respondió a las declaraciones de Peter Lamelas, que había cuestionado el modelo económico del gigante asiático. Un nuevo capítulo de la disputa entre Washington y Beijing en el país.",
-   "leer": "China vuelve a cruzar al embajador de Estados Unidos en Argentina y lo acusa de difundir mentiras. El portavoz de la Embajada de China respondió a las declaraciones de Peter Lamelas, que había cuestionado el modelo económico del gigante asiático. Un nuevo capítulo de la disputa entre Washington y Beijing en el país.",
-   "fuente": "clarin.com",
-   "t": 1797009212000
-  },
-  {
-   "tema": "fútbol",
-   "titulo": "La formación de River vs. Rosario Central, por la final del Torneo Clausura",
-   "bajada": "",
-   "leer": "La formación de River vs. Rosario Central, por la final del Torneo Clausura.",
-   "fuente": "TyC Sports",
-   "t": 1797007965000
-  },
-  {
-   "tema": "el mundo",
-   "titulo": "León XIV ratifica el giro de Francisco sobre la familia y pide “acompañar sin condenar” a convivientes, divorciados y parejas gays",
-   "bajada": "El Vaticano publicó el informe de síntesis del encuentro de obispos de octubre, que se demoró por la operación del Papa por un cáncer de pulmón. El texto difundido junto a una carta de León XIV busca dejar atrás las posturas de sanción para acompañar a las personas en el punto real donde se encuentran.",
-   "leer": "León XIV ratifica el giro de Francisco sobre la familia y pide “acompañar sin condenar” a convivientes, divorciados y parejas gays. El Vaticano publicó el informe de síntesis del encuentro de obispos de octubre, que se demoró por la operación del Papa por un cáncer de pulmón. El texto difundido junto a una carta de León XIV busca dejar atrás las posturas de sanción para acompañar a las personas en el punto real donde se encuentran.",
-   "fuente": "clarin.com",
-   "t": 1797006792000
-  },
-  {
-   "tema": "sociedad",
-   "titulo": "Emiliano Yacobitti fue elegido nuevo rector de la UBA",
-   "bajada": "Será para el periodo 2027-2031. Su candidatura recibió 176 votos a favor y hubo 57 abstenciones y sólo dos votos negativos. El dirigente radical es el actual vicerrector de la universidad.",
-   "leer": "Emiliano Yacobitti fue elegido nuevo rector de la UBA. Será para el periodo 2027-2031. Su candidatura recibió 176 votos a favor y hubo 57 abstenciones y sólo dos votos negativos. El dirigente radical es el actual vicerrector de la universidad.",
-   "fuente": "clarin.com",
-   "t": 1797005637000
-  },
-  {
-   "tema": "deportes",
-   "titulo": "Se viene la despedida de Carlos Tevez: de Messi a Colapinto y más estrellas, todos los invitados de un evento que promete paralizar al deporte mundial",
-   "bajada": "El capitán de la Argentina campeona del mundo en Qatar será la máxima figura de la fiesta. Entre las presencias se destacan las de Agüero, Batistuta, Paredes, Buffon, Ferdinand, Evra, Chiellini y Park Ji-Sung.",
-   "leer": "Se viene la despedida de Carlos Tevez: de Messi a Colapinto y más estrellas, todos los invitados de un evento que promete paralizar al deporte mundial. El capitán de la Argentina campeona del mundo en Qatar será la máxima figura de la fiesta. Entre las presencias se destacan las de Agüero, Batistuta, Paredes, Buffon, Ferdinand, Evra, Chiellini y Park Ji-Sung.",
-   "fuente": "clarin.com",
-   "t": 1797005582000
-  },
-  {
-   "tema": "fútbol",
-   "titulo": "Cómo será la seguridad para la final Rosario Central-River Plate en La Plata",
-   "bajada": "",
-   "leer": "Cómo será la seguridad para la final Rosario Central-River Plate en La Plata.",
-   "fuente": "DeporTV",
-   "t": 1797005340000
-  },
-  {
-   "tema": "fútbol",
-   "titulo": "El Nocturno de Racing Club de Carhué pone primera: 36 equipos animarán la sexta edición",
-   "bajada": "",
-   "leer": "El Nocturno de Racing Club de Carhué pone primera: 36 equipos animarán la sexta edición.",
-   "fuente": "Cambio 2000",
-   "t": 1797004291000
-  },
-  {
-   "tema": "tecnología",
-   "titulo": "Huawei Pura X Max: cómo es el nuevo celular con formato pasaporte que desafía al iPhone Duo en Argentina",
-   "bajada": "La tecnológica anunció el lanzamiento internacional de un modelo que hasta ahora se vendía exclusivamente en China. Este nuevo formato apuesta por dispositivos más anchos y compactos que se convierten en pequeñas tablets. Qué otras marcas preparan el desembarco de sus plegables en el país.",
-   "leer": "Huawei Pura X Max: cómo es el nuevo celular con formato pasaporte que desafía al iPhone Duo en Argentina. La tecnológica anunció el lanzamiento internacional de un modelo que hasta ahora se vendía exclusivamente en China. Este nuevo formato apuesta por dispositivos más anchos y compactos que se convierten en pequeñas tablets. Qué otras marcas preparan el desembarco de sus plegables en el país.",
-   "fuente": "clarin.com",
-   "t": 1797004237000
-  },
-  {
-   "tema": "economía",
-   "titulo": "Tras un mes y medio paralizada, Pauny reanudó sus actividades de manera temporal para fabricar dos tractores y pagar sueldos atrasados",
-   "bajada": "El martes comenzaron con los trabajos de pintura y ensamblaje de las unidades, labores que culminaron este viernes a la madrugada. Los ingresos por las futuras ventas servirán para cancelar parte de la deuda salarial que la empresa mantiene con sus 460 empleados.",
-   "leer": "Tras un mes y medio paralizada, Pauny reanudó sus actividades de manera temporal para fabricar dos tractores y pagar sueldos atrasados. El martes comenzaron con los trabajos de pintura y ensamblaje de las unidades, labores que culminaron este viernes a la madrugada. Los ingresos por las futuras ventas servirán para cancelar parte de la deuda salarial que la empresa mantiene con sus 460 empleados.",
-   "fuente": "clarin.com",
-   "t": 1797004235000
-  },
-  {
-   "tema": "sociedad",
-   "titulo": "Violento choque y vuelco de un camión con acoplado en la autopista Illia: el chofer debió ser rescatado por los bomberos",
-   "bajada": "Ocurrió de madrugada, y obligó a cortar el tránsito en ambos sentidos. Más tarde hubo otro accidente con un camión en avenida Sarmiento al 4300, entre la autopista Arturo Illia y avenida Casares.",
-   "leer": "Violento choque y vuelco de un camión con acoplado en la autopista Illia: el chofer debió ser rescatado por los bomberos. Ocurrió de madrugada, y obligó a cortar el tránsito en ambos sentidos. Más tarde hubo otro accidente con un camión en avenida Sarmiento al 4300, entre la autopista Arturo Illia y avenida Casares.",
-   "fuente": "clarin.com",
-   "t": 1797003779000
-  },
-  {
-   "tema": "espectáculos",
-   "titulo": "Rock en Baradero confirmó su regreso en 2027: cuándo es, el precio de las entradas y cómo comprarlas",
-   "bajada": "El festival se realizará nuevamente en el Anfiteatro Municipal de Baradero. Habrá más de 30 bandas en dos jornadas y todavía resta anunciar el line up.",
-   "leer": "Rock en Baradero confirmó su regreso en 2027: cuándo es, el precio de las entradas y cómo comprarlas. El festival se realizará nuevamente en el Anfiteatro Municipal de Baradero. Habrá más de 30 bandas en dos jornadas y todavía resta anunciar el line up.",
-   "fuente": "clarin.com",
-   "t": 1797003037000
-  },
-  {
-   "tema": "música",
-   "titulo": "Murió Vitico, leyenda del rock nacional",
-   "bajada": "",
-   "leer": "Murió Vitico, leyenda del rock nacional.",
-   "fuente": "BHInfo",
-   "t": 1797001872000
-  },
-  {
-   "tema": "tecnología",
-   "titulo": "Jugamos The Legend of Zelda: Ocarina of Time: por qué un clásico de hace 28 años sigue siendo uno de los mejores videojuegos del mundo",
-   "bajada": "La remake del emblemático título de Nintendo 64 llegó a Switch 2 en coincidencia con el 40° aniversario de la franquicia. Aunque quedó a la sombra de GTA VI en The Game Awards 2026, tiene argumentos de sobra para competir con las grandes producciones actuales.",
-   "leer": "Jugamos The Legend of Zelda: Ocarina of Time: por qué un clásico de hace 28 años sigue siendo uno de los mejores videojuegos del mundo. La remake del emblemático título de Nintendo 64 llegó a Switch 2 en coincidencia con el 40° aniversario de la franquicia. Aunque quedó a la sombra de GTA VI en The Game Awards 2026, tiene argumentos de sobra para competir con las grandes producciones actuales.",
-   "fuente": "clarin.com",
-   "t": 1797001540000
-  },
-  {
-   "tema": "espectáculos",
-   "titulo": "Bruno Gelber, declarado Personalidad Emérita de la Cultura: \"Soy profundamente argentino\"",
-   "bajada": "El pianista argentino recibió el reconocimiento durante una ceremonia en el Palacio Libertad, donde repasó su trayectoria y recordó sus comienzos en la música.",
-   "leer": "Bruno Gelber, declarado Personalidad Emérita de la Cultura: \"Soy profundamente argentino\". El pianista argentino recibió el reconocimiento durante una ceremonia en el Palacio Libertad, donde repasó su trayectoria y recordó sus comienzos en la música.",
-   "fuente": "clarin.com",
-   "t": 1796999902000
-  },
-  {
-   "tema": "música",
-   "titulo": "Compiladxs despide el año con una noche de rock nacional, música y gastronomía",
-   "bajada": "",
-   "leer": "Compiladxs despide el año con una noche de rock nacional, música y gastronomía.",
-   "fuente": "Diario Mendoza",
-   "t": 1796998560000
-  },
-  {
-   "tema": "política",
-   "titulo": "Gran Bretaña evalúa medidas contra Argentina como represalia a las sanciones de Milei",
-   "bajada": "Según The Telegraph, las medidas podrían afectar a empresas argentinas bajo jurisdicción británica. El primer ministro coincidirá con Milei por primera vez la semana que viene en la cumbre del G20 en Florida, Estados Unidos.",
-   "leer": "Gran Bretaña evalúa medidas contra Argentina como represalia a las sanciones de Milei. Según The Telegraph, las medidas podrían afectar a empresas argentinas bajo jurisdicción británica. El primer ministro coincidirá con Milei por primera vez la semana que viene en la cumbre del G20 en Florida, Estados Unidos.",
-   "fuente": "clarin.com",
-   "t": 1796997026000
-  },
-  {
-   "tema": "fútbol",
-   "titulo": "Un ex San Lorenzo anunció su retiro del fútbol tras una extensa carrera en México",
-   "bajada": "",
-   "leer": "Un ex San Lorenzo anunció su retiro del fútbol tras una extensa carrera en México.",
-   "fuente": "Mundo Azulgrana",
-   "t": 1796995263000
-  },
-  {
-   "tema": "fútbol",
-   "titulo": "Qué proponen los cinco candidatos a presidente de Independiente",
-   "bajada": "",
-   "leer": "Qué proponen los cinco candidatos a presidente de Independiente.",
-   "fuente": "El Economista - Últimas noticias económicas y financieras",
-   "t": 1796995140000
-  },
-  {
-   "tema": "fútbol",
-   "titulo": "Atención, Racing: el club de Brasil que irá por Carlos Alcaraz",
-   "bajada": "",
-   "leer": "Atención, Racing: el club de Brasil que irá por Carlos Alcaraz.",
-   "fuente": "TyC Sports",
-   "t": 1796990753000
-  },
-  {
-   "tema": "fútbol",
-   "titulo": "San Lorenzo no tiene paz: tras acordar con Piatti, Matías Palacios reclama más de medio millón de dólares y podría inhibir al club",
-   "bajada": "",
-   "leer": "San Lorenzo no tiene paz: tras acordar con Piatti, Matías Palacios reclama más de medio millón de dólares y podría inhibir al club.",
-   "fuente": "Olé",
-   "t": 1796987423000
-  },
-  {
-   "tema": "clima",
-   "titulo": "Calor de 29 grados y un cambio en el pronóstico: qué día del fin de semana podrían volver las lluvias a Buenos Aires",
-   "bajada": "",
-   "leer": "Calor de 29 grados y un cambio en el pronóstico: qué día del fin de semana podrían volver las lluvias a Buenos Aires.",
-   "fuente": "Canal26",
-   "t": 1796983200000
-  },
-  {
-   "tema": "clima",
-   "titulo": "Alerta meteorológica para este viernes 11 de diciembre: cuándo podrían volver las lluvias a Buenos Aires, según el SMN",
-   "bajada": "",
-   "leer": "Alerta meteorológica para este viernes 11 de diciembre: cuándo podrían volver las lluvias a Buenos Aires, según el SMN.",
-   "fuente": "La 100",
-   "t": 1796958231000
   }
  ]
 }
