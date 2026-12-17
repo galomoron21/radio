@@ -1,37 +1,301 @@
 {
- "t": 1797525366808,
+ "t": 1797542096211,
  "items": [
   {
    "tema": "actualidad",
-   "titulo": "Novedad en el transporte: ya se puede pagar con tarjeta, celular y QR en las siete líneas de trenes del AMBA",
-   "bajada": "Los ramales incorporaron nuevas formas de pago, que se suman a las ya existentes; cómo se valida el viaje.",
-   "leer": "Novedad en el transporte: ya se puede pagar con tarjeta, celular y QR en las siete líneas de trenes del AMBA. Los ramales incorporaron nuevas formas de pago, que se suman a las ya existentes; cómo se valida el viaje.",
+   "titulo": "La Conmebol definió las fechas de los partidos entre Boca y Palmeiras por la Recopa Sudamericana",
+   "bajada": "La ida será el jueves 18 de febrero en la Bombonera; una semana después se jugará la revancha en San Pablo.",
+   "leer": "La Conmebol definió las fechas de los partidos entre Boca y Palmeiras por la Recopa Sudamericana. La ida será el jueves 18 de febrero en la Bombonera; una semana después se jugará la revancha en San Pablo.",
    "fuente": "lanacion.com.ar",
-   "t": 1797525263000
+   "t": 1797541841000
   },
   {
    "tema": "actualidad",
-   "titulo": "Las medias arriba de los zapatos",
-   "bajada": "En la Argentina, muchas experiencias de cambio de régimen terminaron fracasando por los costos generados al no respetar la idea de secuencia óptima.",
-   "leer": "Las medias arriba de los zapatos. En la Argentina, muchas experiencias de cambio de régimen terminaron fracasando por los costos generados al no respetar la idea de secuencia óptima.",
-   "fuente": "lanacion.com.ar",
-   "t": 1797524739000
+   "titulo": "Investigaban a una banda narco y encontraron pruebas contra un funcionario del propio juzgado: lo detuvieron",
+   "bajada": "Ocurrió en la Justicia federal de San Martín. Encontraron audios, mensajes y capturas de transferencias que comprometerían al sospechoso. Tras indagarlo, la jueza se apartó de la causa.",
+   "leer": "Investigaban a una banda narco y encontraron pruebas contra un funcionario del propio juzgado: lo detuvieron. Ocurrió en la Justicia federal de San Martín. Encontraron audios, mensajes y capturas de transferencias que comprometerían al sospechoso. Tras indagarlo, la jueza se apartó de la causa.",
+   "fuente": "infobae.com",
+   "t": 1797541751000
   },
   {
    "tema": "actualidad",
-   "titulo": "\"Aires de cambio\": El Banco Central renovó su histórico cartel de entrada por la nueva Carta Orgánica",
-   "bajada": "La semana pasada el presidente Javier Milei \"descolgó\" el letrero que había puesto el kirchnerismo en Reconquista 266. El nuevo mandato del BCRA será solo combatir la inflación.",
-   "leer": "\"Aires de cambio\": El Banco Central renovó su histórico cartel de entrada por la nueva Carta Orgánica. La semana pasada el presidente Javier Milei \"descolgó\" el letrero que había puesto el kirchnerismo en Reconquista 266. El nuevo mandato del BCRA será solo combatir la inflación.",
+   "titulo": "Estado de sitio, narco y ocho décadas de conflicto: por qué Guatemala amplió el régimen de excepción a Escuintla y San Marcos",
+   "bajada": "El presidente Bernardo Arévalo extendió las restricciones de libertades a nuevos territorios tras un primer mes de operativos. Detrás de la medida hay puertos estratégicos, amapola y disputas armadas que el crimen organizado transformó en zonas de guerra.",
+   "leer": "Estado de sitio, narco y ocho décadas de conflicto: por qué Guatemala amplió el régimen de excepción a Escuintla y San Marcos. El presidente Bernardo Arévalo extendió las restricciones de libertades a nuevos territorios tras un primer mes de operativos. Detrás de la medida hay puertos estratégicos, amapola y disputas armadas que el crimen organizado transformó en zonas de guerra.",
+   "fuente": "infobae.com",
+   "t": 1797541707000
+  },
+  {
+   "tema": "actualidad",
+   "titulo": "INE extiende, oficialmente, la vigencia de más de 4.2 millones credenciales para votar que vencen en 2026",
+   "bajada": "El Consejo General amplió hasta el 6 de junio de 2027 la validez para garantizar el derecho al voto en los comicios federales de ese año.",
+   "leer": "INE extiende, oficialmente, la vigencia de más de 4.2 millones credenciales para votar que vencen en 2026. El Consejo General amplió hasta el 6 de junio de 2027 la validez para garantizar el derecho al voto en los comicios federales de ese año.",
+   "fuente": "infobae.com",
+   "t": 1797541686000
+  },
+  {
+   "tema": "actualidad",
+   "titulo": "De las albóndigas a la berenjena: qué platos sirven los restaurantes italianos que seducen a los más jóvenes",
+   "bajada": "Cinco propuestas en la ciudad de Buenos Aires y la zona norte del conurbano reflejan la evolución de la tradicional cantina ítalo-argentina entre recetas regionales y nuevas técnicas.",
+   "leer": "De las albóndigas a la berenjena: qué platos sirven los restaurantes italianos que seducen a los más jóvenes. Cinco propuestas en la ciudad de Buenos Aires y la zona norte del conurbano reflejan la evolución de la tradicional cantina ítalo-argentina entre recetas regionales y nuevas técnicas.",
+   "fuente": "lanacion.com.ar",
+   "t": 1797541634000
+  },
+  {
+   "tema": "fútbol",
+   "titulo": "Luciano Nakis asumió en Independiente de Avellaneda: los tres urgentes de su gestión para 2027",
+   "bajada": "",
+   "leer": "Luciano Nakis asumió en Independiente de Avellaneda: los tres urgentes de su gestión para 2027.",
+   "fuente": "Los Andes",
+   "t": 1797541558000
+  },
+  {
+   "tema": "actualidad",
+   "titulo": "El Pentágono desclasificó nuevos archivos que revelan un supuesto encuentro cara a cara con extraterrestres",
+   "bajada": "El Departamento de Guerra difundió nuevos registros sobre fenómenos anómalos; los documentos contienen un relato sobre la supuesta recuperación de restos biológicos en la década de 1960.",
+   "leer": "El Pentágono desclasificó nuevos archivos que revelan un supuesto encuentro cara a cara con extraterrestres. El Departamento de Guerra difundió nuevos registros sobre fenómenos anómalos; los documentos contienen un relato sobre la supuesta recuperación de restos biológicos en la década de 1960.",
+   "fuente": "lanacion.com.ar",
+   "t": 1797541391000
+  },
+  {
+   "tema": "fútbol",
+   "titulo": "Susto en la Conference League: un arquero sufrió un durísimo golpe y se lo llevaron en ambulancia",
+   "bajada": "Tomas Svedkauskas, del Zalgiris de Lituania, fue protagonista de una desafortunada acción en el partido contra el Friburgo de Alemania. Mirá el video.",
+   "leer": "Susto en la Conference League: un arquero sufrió un durísimo golpe y se lo llevaron en ambulancia. Tomas Svedkauskas, del Zalgiris de Lituania, fue protagonista de una desafortunada acción en el partido contra el Friburgo de Alemania. Mirá el video.",
+   "fuente": "ole.com.ar",
+   "t": 1797540980000
+  },
+  {
+   "tema": "fútbol",
+   "titulo": "Tras rechazar la oferta de Racing, a que otro club de Argentina se sumará Cristian Pavón",
+   "bajada": "",
+   "leer": "Tras rechazar la oferta de Racing, a que otro club de Argentina se sumará Cristian Pavón.",
+   "fuente": "Lmneuquen.com",
+   "t": 1797540780000
+  },
+  {
+   "tema": "fútbol",
+   "titulo": "El recuerdo de Jesús de Miguel: Andorra lo homenajeó y Tenerife se impuso en la Copa del Rey",
+   "bajada": "Los hinchas locales aplaudieron en memoria del futbolista fallecido y justo llegó el 1-0. Luego, la visita se clasificó a octavos por penales.",
+   "leer": "El recuerdo de Jesús de Miguel: Andorra lo homenajeó y Tenerife se impuso en la Copa del Rey. Los hinchas locales aplaudieron en memoria del futbolista fallecido y justo llegó el 1-0. Luego, la visita se clasificó a octavos por penales.",
+   "fuente": "ole.com.ar",
+   "t": 1797540644000
+  },
+  {
+   "tema": "fútbol",
+   "titulo": "Cristian Tarragona cruzó con dureza a Luis Spahn en Unión: \"Si me ofrecía lo que dice, ¿no hubiera firmado ya?\"",
+   "bajada": "El atacante desmintió una propuesta récord del club santafesino y cuestionó el manejo de la dirigencia que derivó en la renuncia del último entrenador.",
+   "leer": "El atacante desmintió una propuesta récord del club santafesino y cuestionó el manejo de la dirigencia que derivó en la renuncia del último entrenador.",
+   "fuente": "ole.com.ar",
+   "t": 1797540429000
+  },
+  {
+   "tema": "actualidad",
+   "titulo": "Eisenkot aborda con el jefe del CENTCOM la seguridad regional antes de ver a Trump",
+   "bajada": "El líder israelí y el comandante de CENTCOM se reunieron en Jerusalén para tratar la cooperación militar y la seguridad en Oriente Medio. Eisenkot se verá con Trump en EE.UU., siendo su primer encuentro con un líder israelí distinto a Netanyahu, para discutir temas de seguridad regional.",
+   "leer": "Eisenkot aborda con el jefe del CENTCOM la seguridad regional antes de ver a Trump. El líder israelí y el comandante de CENTCOM se reunieron en Jerusalén para tratar la cooperación militar y la seguridad en Oriente Medio. Eisenkot se verá con Trump en EE.UU., siendo su primer encuentro con un líder israelí distinto a Netanyahu, para discutir temas de seguridad regional.",
    "fuente": "clarin.com",
-   "t": 1797524688000
+   "t": 1797538811000
+  },
+  {
+   "tema": "economía",
+   "titulo": "La canasta de crianza subió hasta 1,9% en noviembre, por encima de la inflación",
+   "bajada": "El componente de cuidado, que incluye el tiempo teórico requerido de cuidado, fue el que más aumentó, con una suba de 2,5%, según informó INDEC.",
+   "leer": "La canasta de crianza subió hasta 1,9% en noviembre, por encima de la inflación. El componente de cuidado, que incluye el tiempo teórico requerido de cuidado, fue el que más aumentó, con una suba de 2,5%, según informó INDEC.",
+   "fuente": "ambito.com",
+   "t": 1797538800000
   },
   {
    "tema": "actualidad",
-   "titulo": "Julio Guth, sobre la ensalada rusa de Navidad: el secreto está en el corte jardinera para que todo tenga una cocción pareja",
-   "bajada": "Seguí los consejos del experto para lograr una receta delicada, sabrosa y abundante con la que puedas sorprender a tu familia; ¡manos a la obra!",
-   "leer": "Julio Guth, sobre la ensalada rusa de Navidad: el secreto está en el corte jardinera para que todo tenga una cocción pareja. Seguí los consejos del experto para lograr una receta delicada, sabrosa y abundante con la que puedas sorprender a tu familia; ¡manos a la obra!",
-   "fuente": "lanacion.com.ar",
-   "t": 1797524679000
+   "titulo": "Comenzó la era Nakis en Independiente, con mucha ilusión y dos frentes: buscar un DT y atender un pasivo millonario",
+   "bajada": "En las elecciones del domingo pasado le ganó por 778 votos de diferencia a Gastón Gaudio. Asumió el timón de una comisión directiva que también encabezan Federico Di Pace y Daniel Bertoni. La principal urgencia es encontrar un entrenador; y la deuda heredada promete ser mayor de lo que se pensaba.",
+   "leer": "Comenzó la era Nakis en Independiente, con mucha ilusión y dos frentes: buscar un DT y atender un pasivo millonario. En las elecciones del domingo pasado le ganó por 778 votos de diferencia a Gastón Gaudio. Asumió el timón de una comisión directiva que también encabezan Federico Di Pace y Daniel Bertoni. La principal urgencia es encontrar un entrenador; y la deuda heredada promete ser mayor de lo que se pensaba.",
+   "fuente": "clarin.com",
+   "t": 1797538238000
+  },
+  {
+   "tema": "actualidad",
+   "titulo": "El avance de la opinión por sobre la información en el periodismo, eje de un debate en el Instituto Cervantes de Madrid",
+   "bajada": "Directores y editores de medios de Iberoamérica, entre ellos Ricardo Kirschbaum de Clarín, analizaron los desafíos de la profesión en un escenario de polarización y desconfianza. La irrupción de la inteligencia artificial en las redacciones fue otro de los ejes de la conversación.",
+   "leer": "El avance de la opinión por sobre la información en el periodismo, eje de un debate en el Instituto Cervantes de Madrid. Directores y editores de medios de Iberoamérica, entre ellos Ricardo Kirschbaum de Clarín, analizaron los desafíos de la profesión en un escenario de polarización y desconfianza. La irrupción de la inteligencia artificial en las redacciones fue otro de los ejes de la conversación.",
+   "fuente": "clarin.com",
+   "t": 1797538231000
+  },
+  {
+   "tema": "economía",
+   "titulo": "El dueño de Guapaleta y Abuela Goye lanzó un cacerolazo contra los impuestos abusivos",
+   "bajada": "Esteban Wolf está recolectando firmas entre emprendedores y pymes. Aseguran que no se trata de oponerse al pago de impuestos sino a que reduzcan Ingresos Brutos y tasas en provincias y retenciones e impuesto al cheque en la Nación. Los argumentos.",
+   "leer": "El dueño de Guapaleta y Abuela Goye lanzó un cacerolazo contra los impuestos abusivos. Esteban Wolf está recolectando firmas entre emprendedores y pymes. Aseguran que no se trata de oponerse al pago de impuestos sino a que reduzcan Ingresos Brutos y tasas en provincias y retenciones e impuesto al cheque en la Nación. Los argumentos.",
+   "fuente": "clarin.com",
+   "t": 1797538100000
+  },
+  {
+   "tema": "política",
+   "titulo": "Dos jueces golpeados por el caso AFA favorecieron a Cristina Kirchner en la polémica por la tobillera",
+   "bajada": "Mariano Borinsky y Diego Barroetaveña, cuestionados por la Corte por su intervención en causas vinculadas a la corrupción en la AFA, votaron a favor de quitarle la tobillera electrónica a la ex presidenta. La escasez de tobilleras como argumento. Incluso el segundo cambió de posición.",
+   "leer": "Dos jueces golpeados por el caso AFA favorecieron a Cristina Kirchner en la polémica por la tobillera. Mariano Borinsky y Diego Barroetaveña, cuestionados por la Corte por su intervención en causas vinculadas a la corrupción en la AFA, votaron a favor de quitarle la tobillera electrónica a la ex presidenta. La escasez de tobilleras como argumento. Incluso el segundo cambió de posición.",
+   "fuente": "clarin.com",
+   "t": 1797537922000
+  },
+  {
+   "tema": "política",
+   "titulo": "\"Te espero para una nota mano a mano en la Casa Rosada”: Milei aceptó el desafío de Pedro Rosemblat y le dará una entrevista",
+   "bajada": "Desde Estados Unidos, el Presidente respondió a unas declaraciones en las que el periodista lo invitó a su programa. El comunicador se enteró en vivo de la novedad: \"Le tomamos la palabra\".",
+   "leer": "\"Te espero para una nota mano a mano en la Casa Rosada”: Milei aceptó el desafío de Pedro Rosemblat y le dará una entrevista. Desde Estados Unidos, el Presidente respondió a unas declaraciones en las que el periodista lo invitó a su programa. El comunicador se enteró en vivo de la novedad: \"Le tomamos la palabra\".",
+   "fuente": "clarin.com",
+   "t": 1797537714000
+  },
+  {
+   "tema": "espectáculos",
+   "titulo": "Qué hacer en Buenos Aires este fin de semana: más de 50 planes para disfrutar del viernes 18 al domingo 20, con recitales, teatro, cine, streaming, muestras y gratis",
+   "bajada": "Desde teatros y estadios hasta el sillón de casa: planes para todos este finde en la ciudad. Este viernes, sábado, domingo, lunes y martes hay una gran oferta de espectáculos. Para salir o ver desde el sillón.",
+   "leer": "Qué hacer en Buenos Aires este fin de semana: más de 50 planes para disfrutar del viernes 18 al domingo 20, con recitales, teatro, cine, streaming, muestras y gratis. Desde teatros y estadios hasta el sillón de casa: planes para todos este finde en la ciudad. Este viernes, sábado, domingo, lunes y martes hay una gran oferta de espectáculos. Para salir o ver desde el sillón.",
+   "fuente": "clarin.com",
+   "t": 1797537649000
+  },
+  {
+   "tema": "economía",
+   "titulo": "Cuenta remunerada o plazo fijo: qué conviene hacer con los pesos y cuál paga más",
+   "bajada": "Con la posibilidad de generar intereses diarios desde el celular, cada vez más argentinos dejan sus ahorros en billeteras virtuales.",
+   "leer": "Cuenta remunerada o plazo fijo: qué conviene hacer con los pesos y cuál paga más. Con la posibilidad de generar intereses diarios desde el celular, cada vez más argentinos dejan sus ahorros en billeteras virtuales.",
+   "fuente": "ambito.com",
+   "t": 1797537600000
+  },
+  {
+   "tema": "política",
+   "titulo": "UATRE: la Justicia declaró la incompetencia del Juzgado Federal de Tucumán",
+   "bajada": "La causa quedó a cargo del juzgado de Sebastián Casanello, ahora subrogado por Sebastián Ramos. No quedó descartada la intervención, pero tras las elecciones quedó revitalizado el secretario general José Voytenco.",
+   "leer": "UATRE: la Justicia declaró la incompetencia del Juzgado Federal de Tucumán. La causa quedó a cargo del juzgado de Sebastián Casanello, ahora subrogado por Sebastián Ramos. No quedó descartada la intervención, pero tras las elecciones quedó revitalizado el secretario general José Voytenco.",
+   "fuente": "clarin.com",
+   "t": 1797536659000
+  },
+  {
+   "tema": "clima",
+   "titulo": "Alerta meteorológica por tormentas de hasta 90 mm: qué se espera para Navidad",
+   "bajada": "",
+   "leer": "Alerta meteorológica por tormentas de hasta 90 mm: qué se espera para Navidad.",
+   "fuente": "AgroLatam",
+   "t": 1797536357000
+  },
+  {
+   "tema": "sociedad",
+   "titulo": "Identifican un vínculo entre los dolores de cabeza y el rejuvenecimiento de las células que puede servir de tratamiento",
+   "bajada": "Es una molécula que está en los nervios que dan señales de dolor, presente en las migrañas. Ahora comprobaron que puede restaurar funciones de las células madre envejecidas. Los experimentos fueron exitosos en ratones y también en células humanas.",
+   "leer": "Identifican un vínculo entre los dolores de cabeza y el rejuvenecimiento de las células que puede servir de tratamiento. Es una molécula que está en los nervios que dan señales de dolor, presente en las migrañas. Ahora comprobaron que puede restaurar funciones de las células madre envejecidas. Los experimentos fueron exitosos en ratones y también en células humanas.",
+   "fuente": "clarin.com",
+   "t": 1797536174000
+  },
+  {
+   "tema": "economía",
+   "titulo": "La inflación mayorista, el índice que mira Milei, dio 0% en noviembre",
+   "bajada": "Lo informó el INDEC. Hubo una baja importante del petróleo y el gas. La minorista había dado 1,5% ese mes.",
+   "leer": "La inflación mayorista, el índice que mira Milei, dio 0% en noviembre. Lo informó el INDEC. Hubo una baja importante del petróleo y el gas. La minorista había dado 1,5% ese mes.",
+   "fuente": "clarin.com",
+   "t": 1797534829000
+  },
+  {
+   "tema": "música",
+   "titulo": "El gran año de Serú Girán por Lebón y Aznar",
+   "bajada": "",
+   "leer": "El gran año de Serú Girán por Lebón y Aznar.",
+   "fuente": "FM Rock & Pop 95.9",
+   "t": 1797534725000
+  },
+  {
+   "tema": "el mundo",
+   "titulo": "El Congreso de EE.UU. anuló el veto de Donald Trump a la ley que obligaba a publicar nuevos archivos sobre Epstein",
+   "bajada": "Desconoció la decisión del mandatario con el respaldo de legisladores de su propio partido. La iniciativa que exige divulgar archivos del Departamento de Justicia pasa a la Cámara alta para su tratamiento definitivo.",
+   "leer": "El Congreso de EE.UU. anuló el veto de Donald Trump a la ley que obligaba a publicar nuevos archivos sobre Epstein. Desconoció la decisión del mandatario con el respaldo de legisladores de su propio partido. La iniciativa que exige divulgar archivos del Departamento de Justicia pasa a la Cámara alta para su tratamiento definitivo.",
+   "fuente": "clarin.com",
+   "t": 1797534610000
+  },
+  {
+   "tema": "deportes",
+   "titulo": "River y Belgrano definen el año en el Kempes: el plan de seguridad para evitar repetir los desbordes en los accesos como en La Plata",
+   "bajada": "Tras los graves incidentes con los hinchas del \"Millonario\", el Gobierno cordobés diagramó un dispositivo con 1.600 personas abocadas al control para el duelo decisivo del sábado.",
+   "leer": "River y Belgrano definen el año en el Kempes: el plan de seguridad para evitar repetir los desbordes en los accesos como en La Plata. Tras los graves incidentes con los hinchas del \"Millonario\", el Gobierno cordobés diagramó un dispositivo con 1.600 personas abocadas al control para el duelo decisivo del sábado.",
+   "fuente": "clarin.com",
+   "t": 1797533994000
+  },
+  {
+   "tema": "deportes",
+   "titulo": "La ATP eligió una remontada de Tomy Etcheverry entre las cinco mejores del 2026: un partido épico para lograr su primer título",
+   "bajada": "Se trata de una victoria ante el chileno Alejandro Tabilo en la final de Río de Janeiro. Estaba un set y un quiebre abajo, venía de disputar una semifinal de más de dos horas y terminó conquistando el primer título de su carrera.",
+   "leer": "La ATP eligió una remontada de Tomy Etcheverry entre las cinco mejores del 2026: un partido épico para lograr su primer título. Se trata de una victoria ante el chileno Alejandro Tabilo en la final de Río de Janeiro. Estaba un set y un quiebre abajo, venía de disputar una semifinal de más de dos horas y terminó conquistando el primer título de su carrera.",
+   "fuente": "clarin.com",
+   "t": 1797533991000
+  },
+  {
+   "tema": "fútbol",
+   "titulo": "Conmebol publicó el ranking: en qué puesto está San Lorenzo",
+   "bajada": "",
+   "leer": "Conmebol publicó el ranking: en qué puesto está San Lorenzo.",
+   "fuente": "Mundo Azulgrana",
+   "t": 1797533688000
+  },
+  {
+   "tema": "recitales",
+   "titulo": "Luis Miguel en Buenos Aires 2027: nueva fecha en Vélez, precios de las entradas y cuándo comienza la preventa",
+   "bajada": "",
+   "leer": "Luis Miguel en Buenos Aires 2027: nueva fecha en Vélez, precios de las entradas y cuándo comienza la preventa.",
+   "fuente": "La Nación",
+   "t": 1797532500000
+  },
+  {
+   "tema": "fútbol",
+   "titulo": "River y Belgrano disputarán el Trofeo de Campeones 2026: fecha, sede y cuándo se juega",
+   "bajada": "",
+   "leer": "River y Belgrano disputarán el Trofeo de Campeones 2026: fecha, sede y cuándo se juega.",
+   "fuente": "TyC Sports",
+   "t": 1797531979000
+  },
+  {
+   "tema": "deportes",
+   "titulo": "Bélgica no olvida el caso Balogun del Mundial 2026 y analiza acciones legales contra la FIFA",
+   "bajada": "La Federación belga cuestionó el silencio de la entidad que preside Gianni Infantino y anunció que buscará asesoramiento jurídico para evaluar posibles medidas.",
+   "leer": "Bélgica no olvida el caso Balogun del Mundial 2026 y analiza acciones legales contra la FIFA. La Federación belga cuestionó el silencio de la entidad que preside Gianni Infantino y anunció que buscará asesoramiento jurídico para evaluar posibles medidas.",
+   "fuente": "clarin.com",
+   "t": 1797530860000
+  },
+  {
+   "tema": "el mundo",
+   "titulo": "Alerta en Italia: la tasa de natalidad tocó su nivel más bajo, la población sigue envejeciendo y cae la cantidad de habitantes",
+   "bajada": "La tasa de fecundidad cayó a 1,14 hijos por mujer y los nacimientos descendieron un 3,8% respecto del año anterior. Con 653.950 muertes y un saldo natural negativo de 298.000 personas, el total de habitantes residentes disminuyó a 58,9 millones.",
+   "leer": "Alerta en Italia: la tasa de natalidad tocó su nivel más bajo, la población sigue envejeciendo y cae la cantidad de habitantes. La tasa de fecundidad cayó a 1,14 hijos por mujer y los nacimientos descendieron un 3,8% respecto del año anterior. Con 653.950 muertes y un saldo natural negativo de 298.000 personas, el total de habitantes residentes disminuyó a 58,9 millones.",
+   "fuente": "clarin.com",
+   "t": 1797530488000
+  },
+  {
+   "tema": "sociedad",
+   "titulo": "Espera eterna, calor y un sistema absurdo: el calvario de las personas con discapacidad para canjear un pasaje de ómnibus en Retiro",
+   "bajada": "El sistema online de la CNRT para obtener los pasajes gratis por ley con el CUD está fuera de servicio desde fines de noviembre. La única manera es ir personalmente a la terminal, en un espacio colapsado y sin aire.",
+   "leer": "Espera eterna, calor y un sistema absurdo: el calvario de las personas con discapacidad para canjear un pasaje de ómnibus en Retiro. El sistema online de la CNRT para obtener los pasajes gratis por ley con el CUD está fuera de servicio desde fines de noviembre. La única manera es ir personalmente a la terminal, en un espacio colapsado y sin aire.",
+   "fuente": "clarin.com",
+   "t": 1797529814000
+  },
+  {
+   "tema": "economía",
+   "titulo": "Con los bonos en alza, el riesgo país baja otro escalón y retrocede a los 842 puntos",
+   "bajada": "Las acciones de empresas argentinas en Wall Street rebotan más de 5%. El dólar se mantuvo $1.645 para el ahorrista en el Banco Nación.",
+   "leer": "Con los bonos en alza, el riesgo país baja otro escalón y retrocede a los 842 puntos. Las acciones de empresas argentinas en Wall Street rebotan más de 5%. El dólar se mantuvo $1.645 para el ahorrista en el Banco Nación.",
+   "fuente": "clarin.com",
+   "t": 1797528074000
+  },
+  {
+   "tema": "fútbol",
+   "titulo": "Se complicó la llegada de Pellegrini a Racing: se iría al exterior",
+   "bajada": "",
+   "leer": "Se complicó la llegada de Pellegrini a Racing: se iría al exterior.",
+   "fuente": "TyC Sports",
+   "t": 1797525641000
+  },
+  {
+   "tema": "fútbol",
+   "titulo": "Reglas de Tu Lugar en el Monumental 2027",
+   "bajada": "",
+   "leer": "Reglas de Tu Lugar en el Monumental 2027.",
+   "fuente": "www.riverplate.com",
+   "t": 1797524736000
   },
   {
    "tema": "fútbol",
@@ -42,140 +306,12 @@
    "t": 1797524520000
   },
   {
-   "tema": "actualidad",
-   "titulo": "Estados Unidos registra por primera vez en décadas más salidas que llegadas de migrantes",
-   "bajada": "Por primera vez en décadas, EE.UU. experimenta una pérdida neta de migrantes, con una salida de 28.344 personas en el último año. El crecimiento poblacional del país se desacelera notablemente al 0,15 %, comparado con el 0,52 % del periodo anterior.",
-   "leer": "Estados Unidos registra por primera vez en décadas más salidas que llegadas de migrantes. Por primera vez en décadas, EE.UU. experimenta una pérdida neta de migrantes, con una salida de 28.344 personas en el último año. El crecimiento poblacional del país se desacelera notablemente al 0,15 %, comparado con el 0,52 % del periodo anterior.",
-   "fuente": "clarin.com",
-   "t": 1797524408000
-  },
-  {
-   "tema": "actualidad",
-   "titulo": "La nueva ministra principal de Gibraltar defenderá la soberanía con firmeza",
-   "bajada": "Gibraltar, 17 dic (EFE).- La nueva ministra principal de Gibraltar, Gemma Arias-Vasquez, ha prometido defender con firmeza la soberanía del Peñón en el discurso de toma de posesión de su cargo, en el que la dirigente del Partido Socialista Laborista de Gibraltar (GSLP) sucede a Fabian Picardo, que.",
-   "leer": "La nueva ministra principal de Gibraltar defenderá la soberanía con firmeza. Gibraltar, 17 dic (EFE).- La nueva ministra principal de Gibraltar, Gemma Arias-Vasquez, ha prometido defender con firmeza la soberanía del Peñón en el discurso de toma de posesión de su cargo, en el que la dirigente del Partido Socialista Laborista de Gibraltar (GSLP) sucede a Fabian Picardo, que.",
-   "fuente": "infobae.com",
-   "t": 1797524361000
-  },
-  {
-   "tema": "actualidad",
-   "titulo": "Caso Surtifruver: absuelven a exesposa y exsocio del empresario Alonso Orjuela, asesinado en 2016",
-   "bajada": "El juzgado sostuvo que las pruebas presentadas no permitieron establecer su responsabilidad como determinadores del hecho.",
-   "leer": "Caso Surtifruver: absuelven a exesposa y exsocio del empresario Alonso Orjuela, asesinado en 2016. El juzgado sostuvo que las pruebas presentadas no permitieron establecer su responsabilidad como determinadores del hecho.",
-   "fuente": "infobae.com",
-   "t": 1797524351000
-  },
-  {
-   "tema": "actualidad",
-   "titulo": "Ingresa en prisión el joven detenido por la muerte de un joven en Ciudad Rodrigo",
-   "bajada": "Salamanca, 17 dic (EFE).- El Tribunal de Instancia de Ciudad Rodrigo (Salamanca) ha ordenado este jueves la prisión provisional comunicada sin fianza del detenido este martes por la muerte del joven de 20 años Álvaro Pérez Ortega, hallado sin vida en una finca de esta localidad salmantina el 24 de enero de 2025.",
-   "leer": "Ingresa en prisión el joven detenido por la muerte de un joven en Ciudad Rodrigo. Salamanca, 17 dic (EFE).- El Tribunal de Instancia de Ciudad Rodrigo (Salamanca) ha ordenado este jueves la prisión provisional comunicada sin fianza del detenido este martes por la muerte del joven de 20 años Álvaro Pérez Ortega, hallado sin vida en una finca de esta localidad salmantina el 24 de enero de 2025.",
-   "fuente": "infobae.com",
-   "t": 1797524344000
-  },
-  {
-   "tema": "actualidad",
-   "titulo": "Crimen de Ramiro Sosa en San Fernando: 18 disparos, dos tiradores detenidos y otro prófugo",
-   "bajada": "El adolescente de 15 años que se entregó en la madrugada de este jueves se negó a declarar. Buscan a un joven con antecedentes por venta de drogas y tenencia de armas.",
-   "leer": "Crimen de Ramiro Sosa en San Fernando: 18 disparos, dos tiradores detenidos y otro prófugo. El adolescente de 15 años que se entregó en la madrugada de este jueves se negó a declarar. Buscan a un joven con antecedentes por venta de drogas y tenencia de armas.",
-   "fuente": "clarin.com",
-   "t": 1797524293000
-  },
-  {
-   "tema": "política",
-   "titulo": "El Senado aprobó nuevos pliegos judiciales y el Gobierno completa casilleros claves en la Justicia Electoral",
-   "bajada": "Se aprobaron los pliegos de los jueces federales con competencia electoral de San Juan y Corrientes. Los juzgados electorales de Santa Fe y Córdoba aún siguen pendiente de resolución.",
-   "leer": "El Senado aprobó nuevos pliegos judiciales y el Gobierno completa casilleros claves en la Justicia Electoral. Se aprobaron los pliegos de los jueces federales con competencia electoral de San Juan y Corrientes. Los juzgados electorales de Santa Fe y Córdoba aún siguen pendiente de resolución.",
-   "fuente": "clarin.com",
-   "t": 1797524256000
-  },
-  {
-   "tema": "deportes",
-   "titulo": "El auto de Cross Car diseñado y fabricado en Argentina que recibió un reconocimiento de la FIA",
-   "bajada": "La Federación Internacional del Automóvil homologó por primera vez un modelo Cross Car de diseño y fabricación nacional desarrollado con pautas del ACA. En paralelo, la entidad recibió una distinción global por el Desafío ECO, la iniciativa formativa que convoca a estudiantes secundarios a construir autos eléctricos.",
-   "leer": "El auto de Cross Car diseñado y fabricado en Argentina que recibió un reconocimiento de la FIA. La Federación Internacional del Automóvil homologó por primera vez un modelo Cross Car de diseño y fabricación nacional desarrollado con pautas del ACA. En paralelo, la entidad recibió una distinción global por el Desafío ECO, la iniciativa formativa que convoca a estudiantes secundarios a construir autos eléctricos.",
-   "fuente": "clarin.com",
-   "t": 1797524135000
-  },
-  {
-   "tema": "fútbol",
-   "titulo": "Benedetto y su sueño de retirarse en Boca: \"Me muero de ganas, no me importa la plata\"",
-   "bajada": "Tras festejar en Barcelona de Guayaquil y dejar atrás una racha sin tantos, el ex 9 Xeneize busca colgar los botines en Brandsen 805 con seis títulos ganados en el club.",
-   "leer": "Benedetto y su sueño de retirarse en Boca: \"Me muero de ganas, no me importa la plata\". Tras festejar en Barcelona de Guayaquil y dejar atrás una racha sin tantos, el ex 9 Xeneize busca colgar los botines en Brandsen 805 con seis títulos ganados en el club.",
-   "fuente": "ole.com.ar",
-   "t": 1797523453000
-  },
-  {
-   "tema": "política",
-   "titulo": "Buscan que la Corte Suprema intervenga en el caso $LIBRA para evitar que se cierre la investigación por el criptoescándalo",
-   "bajada": "El fiscal de Casación Penal, Javier De Luca, presentó un recurso contra la decisión de la Sala II que quitó a la jueza Ángela Ledesma. Ledesma había dejado abierta una puerta para que los damnificados puedan apelar el sobreseimiento de Milei.",
-   "leer": "Buscan que la Corte Suprema intervenga en el caso $LIBRA para evitar que se cierre la investigación por el criptoescándalo. El fiscal de Casación Penal, Javier De Luca, presentó un recurso contra la decisión de la Sala II que quitó a la jueza Ángela Ledesma. Ledesma había dejado abierta una puerta para que los damnificados puedan apelar el sobreseimiento de Milei.",
-   "fuente": "clarin.com",
-   "t": 1797523403000
-  },
-  {
-   "tema": "fútbol",
-   "titulo": "Conmebol publicó el ranking: en qué puesto está San Lorenzo",
-   "bajada": "",
-   "leer": "Conmebol publicó el ranking: en qué puesto está San Lorenzo.",
-   "fuente": "Mundo Azulgrana",
-   "t": 1797522715000
-  },
-  {
-   "tema": "el mundo",
-   "titulo": "La red de trata rusa en América Latina: cómo usan a México de puente para reclutar soldados para Ucrania",
-   "bajada": "Según la investigación internacional, el país funciona como un nodo estratégico para concentrar y redirigir pasajeros de América Latina hacia escalas en Europa, África o Medio Oriente.",
-   "leer": "La red de trata rusa en América Latina: cómo usan a México de puente para reclutar soldados para Ucrania. Según la investigación internacional, el país funciona como un nodo estratégico para concentrar y redirigir pasajeros de América Latina hacia escalas en Europa, África o Medio Oriente.",
-   "fuente": "clarin.com",
-   "t": 1797522530000
-  },
-  {
-   "tema": "política",
-   "titulo": "Paro del lunes 21: ATE marchará a Aeroparque y amenaza con bloquear aeropuertos internacionales",
-   "bajada": "Lo anunció el secretario general Rodolfo Aguiar en sus redes sociales. Además confirmó un cronograma de protestas en los aeropuertos a partir del martes, que afectará el 25% de los servicios tras el reclamo del gobierno de que garantice parte del servicio.",
-   "leer": "Paro del lunes 21: ATE marchará a Aeroparque y amenaza con bloquear aeropuertos internacionales. Lo anunció el secretario general Rodolfo Aguiar en sus redes sociales. Además confirmó un cronograma de protestas en los aeropuertos a partir del martes, que afectará el 25% de los servicios tras el reclamo del gobierno de que garantice parte del servicio.",
-   "fuente": "clarin.com",
-   "t": 1797522505000
-  },
-  {
-   "tema": "deportes",
-   "titulo": "Sorteo de la Copa Libertadores: Independiente Rivadavia tiene un rival complicado para la fase preliminar 2027",
-   "bajada": "La Conmebol definió los cruces que clasificarán a cuatro equipos a la fase de grupos. La \"Lepra\" mendocina es el único representante argentino en esta instancia.",
-   "leer": "Sorteo de la Copa Libertadores: Independiente Rivadavia tiene un rival complicado para la fase preliminar 2027. La Conmebol definió los cruces que clasificarán a cuatro equipos a la fase de grupos. La \"Lepra\" mendocina es el único representante argentino en esta instancia.",
-   "fuente": "clarin.com",
-   "t": 1797522279000
-  },
-  {
-   "tema": "fútbol",
-   "titulo": "Independiente Rivadavia enfrentará a The Strongest en la Fase 2 de la Libertadores y el Santos de Neymar irá contra Everton",
-   "bajada": "La Lepra Mendocina se las verá con el equipo boliviano y el Peixe de Ney frente al club chileno.",
-   "leer": "Independiente Rivadavia enfrentará a The Strongest en la Fase 2 de la Libertadores y el Santos de Neymar irá contra Everton. La Lepra Mendocina se las verá con el equipo boliviano y el Peixe de Ney frente al club chileno.",
-   "fuente": "ole.com.ar",
-   "t": 1797521937000
-  },
-  {
    "tema": "música",
    "titulo": "Corral siempre estuvo cerca: Reversiones del Rock Nacional cierra su gira homenaje a Fito Páez en Corral de Bustos",
    "bajada": "",
    "leer": "Corral siempre estuvo cerca: Reversiones del Rock Nacional cierra su gira homenaje a Fito Páez en Corral de Bustos.",
    "fuente": "El Correo de Firmat",
    "t": 1797521502000
-  },
-  {
-   "tema": "fútbol",
-   "titulo": "McTominay pidió disculpas tras su brutal pelea con Viery en la Copa Italia",
-   "bajada": "El mediocampista escocés publicó un descargo en sus redes sociales luego del incidente que protagonizó durante la eliminación del Napoli frente a la Fiorentina.",
-   "leer": "McTominay pidió disculpas tras su brutal pelea con Viery en la Copa Italia. El mediocampista escocés publicó un descargo en sus redes sociales luego del incidente que protagonizó durante la eliminación del Napoli frente a la Fiorentina.",
-   "fuente": "ole.com.ar",
-   "t": 1797521500000
-  },
-  {
-   "tema": "economía",
-   "titulo": "Concluye la privatización de Aysa: el Tesoro recibe u$s340 millones y los usará para pagar vencimientos de deuda",
-   "bajada": "El Estado se retira de la compañía que presta el servicio en la Ciudad y 26 distritos del conurbano. El grupo ganador deberá cumplir metas de cobertura y un plan de obras hasta 2031.",
-   "leer": "Concluye la privatización de Aysa: el Tesoro recibe u$s340 millones y los usará para pagar vencimientos de deuda. El Estado se retira de la compañía que presta el servicio en la Ciudad y 26 distritos del conurbano. El grupo ganador deberá cumplir metas de cobertura y un plan de obras hasta 2031.",
-   "fuente": "ambito.com",
-   "t": 1797521220000
   },
   {
    "tema": "clima",
@@ -187,35 +323,11 @@
   },
   {
    "tema": "fútbol",
-   "titulo": "Fue campeón con Racing e Independiente y se quedó sin club tras una temporada en la Primera C",
-   "bajada": "",
-   "leer": "Fue campeón con Racing e Independiente y se quedó sin club tras una temporada en la Primera C.",
-   "fuente": "El Intransigente",
-   "t": 1797520927000
-  },
-  {
-   "tema": "el mundo",
-   "titulo": "Alice Huang, la amante del CEO de Nvidia y supuesta espía, será acusada \"muy pronto\", según el secretario de Comercio de EE.UU",
-   "bajada": "Howard Lutnick compareció ante el Congreso para dar explicaciones por el escándalo que llegó hasta la Casa Blanca. Negó haber sido \"blando\" en temas de seguridad nacional. Y apuntó contra Alice Huang, a quien acusan de enviar información a China.",
-   "leer": "Alice Huang, la amante del CEO de Nvidia y supuesta espía, será acusada \"muy pronto\", según el secretario de Comercio de EE.UU. Howard Lutnick compareció ante el Congreso para dar explicaciones por el escándalo que llegó hasta la Casa Blanca. Negó haber sido \"blando\" en temas de seguridad nacional. Y apuntó contra Alice Huang, a quien acusan de enviar información a China.",
-   "fuente": "clarin.com",
-   "t": 1797520755000
-  },
-  {
-   "tema": "fútbol",
    "titulo": "Riquelme ya tiene la lista para el mercado de Boca: cuántos refuerzos le pidió el Vasco",
    "bajada": "",
    "leer": "Riquelme ya tiene la lista para el mercado de Boca: cuántos refuerzos le pidió el Vasco.",
    "fuente": "Olé",
    "t": 1797520655000
-  },
-  {
-   "tema": "fútbol",
-   "titulo": "Galarza viene de marcarle a Boca con la camiseta de Talleres",
-   "bajada": "",
-   "leer": "Galarza viene de marcarle a Boca con la camiseta de Talleres.",
-   "fuente": "TyC Sports",
-   "t": 1797520342000
   },
   {
    "tema": "recitales",
@@ -226,84 +338,12 @@
    "t": 1797520132000
   },
   {
-   "tema": "economía",
-   "titulo": "\"Trabajadores fragmentados\": tres de cada diez argentinos tienen más de un empleo para sumar más ingresos",
-   "bajada": "Un informe de la plataforma de búsqueda de trabajo Bumeran relevó que el 33% de los trabajadores en el país cuenta con una fuente de ingresos adicional. La mayoría lo hace porque no llega a fin de mes y casi nueve de cada diez preferiría concentrarse en una sola actividad si pudiera conservar sus ingresos.",
-   "leer": "\"Trabajadores fragmentados\": tres de cada diez argentinos tienen más de un empleo para sumar más ingresos. Un informe de la plataforma de búsqueda de trabajo Bumeran relevó que el 33% de los trabajadores en el país cuenta con una fuente de ingresos adicional. La mayoría lo hace porque no llega a fin de mes y casi nueve de cada diez preferiría concentrarse en una sola actividad si pudiera conservar sus ingresos.",
-   "fuente": "clarin.com",
-   "t": 1797519846000
-  },
-  {
-   "tema": "economía",
-   "titulo": "Compras de Navidad y Año Nuevo: los bancos y billeteras ofrecen hasta 40% de descuento y 24 cuotas sin interés",
-   "bajada": "Las principales entidades financieras lanzaron paquetes especiales para diciembre con reintegros, compras sin tope y financiación en hasta 24 cuotas sin interés.",
-   "leer": "Compras de Navidad y Año Nuevo: los bancos y billeteras ofrecen hasta 40% de descuento y 24 cuotas sin interés. Las principales entidades financieras lanzaron paquetes especiales para diciembre con reintegros, compras sin tope y financiación en hasta 24 cuotas sin interés.",
-   "fuente": "ambito.com",
-   "t": 1797519300000
-  },
-  {
-   "tema": "deportes",
-   "titulo": "San Lorenzo le pagó la deuda a Facundo Farías y evitó que regrese a Estudiantes",
-   "bajada": "La dirigencia de San Lorenzo canceló la deuda salarial cercana a los 100 mil dólares para evitar que el atacante quede libre y regrese a Estudiantes de La Plata. La continuidad del ex Colón representa un alivio para Ruben Darío Insúa en un contexto de inhibiciones que le impiden sumar refuerzos para 2027.",
-   "leer": "San Lorenzo le pagó la deuda a Facundo Farías y evitó que regrese a Estudiantes. La dirigencia de San Lorenzo canceló la deuda salarial cercana a los 100 mil dólares para evitar que el atacante quede libre y regrese a Estudiantes de La Plata. La continuidad del ex Colón representa un alivio para Ruben Darío Insúa en un contexto de inhibiciones que le impiden sumar refuerzos para 2027.",
-   "fuente": "clarin.com",
-   "t": 1797519037000
-  },
-  {
-   "tema": "economía",
-   "titulo": "Un fallo judicial en Mar del Plata ordenó actualizarle casi 50% los haberes a un jubilado",
-   "bajada": "Es por actualizaciones insuficientes por movilidad jubilatoria desde el 2020. Fue un fallo de segunda instancia. En casos anteriores la Anses apeló ante la Corte Suprema.",
-   "leer": "Un fallo judicial en Mar del Plata ordenó actualizarle casi 50% los haberes a un jubilado. Es por actualizaciones insuficientes por movilidad jubilatoria desde el 2020. Fue un fallo de segunda instancia. En casos anteriores la Anses apeló ante la Corte Suprema.",
-   "fuente": "clarin.com",
-   "t": 1797516576000
-  },
-  {
    "tema": "fútbol",
-   "titulo": "Así volvió Racing a las prácticas a la espera de Guillermo Barros Schelotto",
+   "titulo": "Tevez recomendó a un refuerzo clave para Boca: \"Una calidad impresionante\"",
    "bajada": "",
-   "leer": "Así volvió Racing a las prácticas a la espera de Guillermo Barros Schelotto.",
-   "fuente": "TyC Sports",
-   "t": 1797515803000
-  },
-  {
-   "tema": "economía",
-   "titulo": "AySA pasará el martes a manos privadas y los nuevos dueños pagarán al Gobierno US$ 340 millones",
-   "bajada": "Vuelve al sector privado después de 20 años. La semana que viene se concretará la traspaso y el pago al Estado. Habrá inversiones obligatorias por casi US$ 2.000 millones en 5 años. Se espera un aumento de tarifas para financiar a los usuarios más vulnerables.",
-   "leer": "AySA pasará el martes a manos privadas y los nuevos dueños pagarán al Gobierno US$ 340 millones. Vuelve al sector privado después de 20 años. La semana que viene se concretará la traspaso y el pago al Estado. Habrá inversiones obligatorias por casi US$ 2.000 millones en 5 años. Se espera un aumento de tarifas para financiar a los usuarios más vulnerables.",
-   "fuente": "clarin.com",
-   "t": 1797515315000
-  },
-  {
-   "tema": "recitales",
-   "titulo": "Luis Miguel anuncia una nueva fecha en Vélez tras el éxito de su primer show",
-   "bajada": "",
-   "leer": "Luis Miguel anuncia una nueva fecha en Vélez tras el éxito de su primer show.",
-   "fuente": "Los Andes",
-   "t": 1797515100000
-  },
-  {
-   "tema": "fútbol",
-   "titulo": "INDEPENDIENTE (SDE) vs SAN ISIDRO | La Liga Argentina de Básquetbol",
-   "bajada": "",
-   "leer": "INDEPENDIENTE (SDE) vs SAN ISIDRO | La Liga Argentina de Básquetbol.",
-   "fuente": "Liga Nacional de Básquet",
-   "t": 1797514321000
-  },
-  {
-   "tema": "fútbol",
-   "titulo": "Benedetto y las confesiones de la final 2018 ante River: \"Hoy lo digo, dormimos nosotros''",
-   "bajada": "",
-   "leer": "Benedetto y las confesiones de la final 2018 ante River: \"Hoy lo digo, dormimos nosotros''.",
-   "fuente": "Olé",
-   "t": 1797513852000
-  },
-  {
-   "tema": "fútbol",
-   "titulo": "River y Belgrano disputarán el Trofeo de Campeones 2026: fecha, sede y cuándo se juega",
-   "bajada": "",
-   "leer": "River y Belgrano disputarán el Trofeo de Campeones 2026: fecha, sede y cuándo se juega.",
-   "fuente": "TyC Sports",
-   "t": 1797511114000
+   "leer": "Tevez recomendó a un refuerzo clave para Boca: \"Una calidad impresionante\".",
+   "fuente": "Planeta Boca Juniors",
+   "t": 1797515619000
   },
   {
    "tema": "espectáculos",
@@ -314,22 +354,6 @@
    "t": 1797510086000
   },
   {
-   "tema": "música",
-   "titulo": "La Filarmónica acompaña dos encuentros corales en Viedma y Bariloche",
-   "bajada": "",
-   "leer": "La Filarmónica acompaña dos encuentros corales en Viedma y Bariloche.",
-   "fuente": "Gobierno de Río Negro",
-   "t": 1797509996000
-  },
-  {
-   "tema": "clima",
-   "titulo": "Tormentas severas y fuertes vientos: las provincias bajo alerta meteorológica este jueves",
-   "bajada": "",
-   "leer": "Tormentas severas y fuertes vientos: las provincias bajo alerta meteorológica este jueves.",
-   "fuente": "El Litoral",
-   "t": 1797509961000
-  },
-  {
    "tema": "fútbol",
    "titulo": "Argentino no pudo con San Lorenzo de Almagro",
    "bajada": "",
@@ -338,36 +362,12 @@
    "t": 1797507901000
   },
   {
-   "tema": "sociedad",
-   "titulo": "Súper Niño en Argentina, EN VIVO: cuándo vuelven las tormentas a Buenos Aires y cómo estará el tiempo el fin de semana",
-   "bajada": "El Servicio Meteorológico emitió una alerta amarilla para la Ciudad de Buenos Aires por lluvias y tormentas de variada intensidad, algunas localmente fuertes, para este jueves a la noche. Cómo sigue la situación en las zonas inundadas.",
-   "leer": "El Servicio Meteorológico emitió una alerta amarilla para la Ciudad de Buenos Aires por lluvias y tormentas de variada intensidad, algunas localmente fuertes, para este jueves a la noche. Cómo sigue la situación en las zonas inundadas.",
-   "fuente": "clarin.com",
-   "t": 1797506352000
-  },
-  {
-   "tema": "sociedad",
-   "titulo": "Un micro con turistas argentinos que viajaba de Misiones a Camboriú chocó contra un camión en Brasil: hay dos muertos y varios heridos",
-   "bajada": "El trágico accidente se produjo durante la madrugada de este jueves. Habían salido de Posadas.",
-   "leer": "Un micro con turistas argentinos que viajaba de Misiones a Camboriú chocó contra un camión en Brasil: hay dos muertos y varios heridos. El trágico accidente se produjo durante la madrugada de este jueves. Habían salido de Posadas.",
-   "fuente": "clarin.com",
-   "t": 1797505898000
-  },
-  {
    "tema": "espectáculos",
    "titulo": "La Pottermanía copó Buenos Aires esperando la nueva serie: del andén 9¾ en Retiro a una Snitch Dorada en el Obelisco",
    "bajada": "Miles de fanáticos ya disfrutaron de una experiencia inmersiva en Belgrano y hasta Lionel Messi se sumó al fenómeno. Un listado de las intervenciones temáticas que habrá en la Ciudad.",
    "leer": "La Pottermanía copó Buenos Aires esperando la nueva serie: del andén 9¾ en Retiro a una Snitch Dorada en el Obelisco. Miles de fanáticos ya disfrutaron de una experiencia inmersiva en Belgrano y hasta Lionel Messi se sumó al fenómeno. Un listado de las intervenciones temáticas que habrá en la Ciudad.",
    "fuente": "clarin.com",
    "t": 1797505285000
-  },
-  {
-   "tema": "espectáculos",
-   "titulo": "Diego Castro, el actor que conquistó el streaming como “La Castro” gracias a Momi Giardina y ahora llega al teatro",
-   "bajada": "En la previa de su debut en Querido Evan, repasó en una charla con Clarín sus 30 años de trayectoria artística. Además, contó cómo reconstruyó el vínculo con la mamá de su hija Julieta, tras separarse hace dos décadas.",
-   "leer": "Diego Castro, el actor que conquistó el streaming como “La Castro” gracias a Momi Giardina y ahora llega al teatro. En la previa de su debut en Querido Evan, repasó en una charla con Clarín sus 30 años de trayectoria artística. Además, contó cómo reconstruyó el vínculo con la mamá de su hija Julieta, tras separarse hace dos décadas.",
-   "fuente": "clarin.com",
-   "t": 1797498081000
   },
   {
    "tema": "tecnología",
