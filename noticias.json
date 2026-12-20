@@ -1,88 +1,200 @@
 {
- "t": 1797718220354,
+ "t": 1797728340906,
  "items": [
   {
-   "tema": "actualidad",
-   "titulo": "EN VIVO | Seguridad, crimen y narcotráfico en México hoy sábado 19 de diciembre: dictan prisión preventiva a alcaldesa de Donato Guerra, Edomex, por peculado",
-   "bajada": "Sigue en Infobae México las noticias más importantes sobre los acontecimientos violentos del país en timpo real.",
-   "leer": "Sigue en Infobae México las noticias más importantes sobre los acontecimientos violentos del país en timpo real.",
-   "fuente": "infobae.com",
-   "t": 1797718147000
-  },
-  {
-   "tema": "actualidad",
-   "titulo": "Deportivo Madryn vence a Colón en la final por el segundo ascenso a Primera División",
-   "bajada": "El Aurinegro y el Sabalero se ven las caras tras el 1-1 en la ida. Transmite LPF Play.",
-   "leer": "Deportivo Madryn vence a Colón en la final por el segundo ascenso a Primera División. El Aurinegro y el Sabalero se ven las caras tras el 1-1 en la ida. Transmite LPF Play.",
-   "fuente": "infobae.com",
-   "t": 1797718098000
-  },
-  {
-   "tema": "actualidad",
-   "titulo": "Condenaron al joven argentino que propagaba ideas de odio tras ser reclutado por el Estado Islámico",
-   "bajada": "David Nazareno Ávila alentaba con sus mensajes la preparación de atentados y anticipaba que era capaz de cometer una masacre en la Argentina.",
-   "leer": "Condenaron al joven argentino que propagaba ideas de odio tras ser reclutado por el Estado Islámico. David Nazareno Ávila alentaba con sus mensajes la preparación de atentados y anticipaba que era capaz de cometer una masacre en la Argentina.",
-   "fuente": "lanacion.com.ar",
-   "t": 1797718095000
-  },
-  {
-   "tema": "actualidad",
-   "titulo": "Fallece Juan Guillermo Medellín, director del Cereso de Mexicali, tras accidente automovilístico",
-   "bajada": "La gobernadora Marina del Pilar lamentó la pérdida del funcionario, ocurrida en un choque frontal registrado la noche del viernes en la carretera Tecate-Ensenada.",
-   "leer": "Fallece Juan Guillermo Medellín, director del Cereso de Mexicali, tras accidente automovilístico. La gobernadora Marina del Pilar lamentó la pérdida del funcionario, ocurrida en un choque frontal registrado la noche del viernes en la carretera Tecate-Ensenada.",
-   "fuente": "infobae.com",
-   "t": 1797718081000
-  },
-  {
-   "tema": "actualidad",
-   "titulo": "El impactante doble noqueo en una velada de boxeo en Inglaterra: “No sé muy bien qué pasó”",
-   "bajada": "Ashley Small venció a Tim Healy luego de que ambos cayeran a la lona tras recibir un golpe de puño en sus caras.",
-   "leer": "El impactante doble noqueo en una velada de boxeo en Inglaterra: “No sé muy bien qué pasó”. Ashley Small venció a Tim Healy luego de que ambos cayeran a la lona tras recibir un golpe de puño en sus caras.",
-   "fuente": "lanacion.com.ar",
-   "t": 1797718021000
-  },
-  {
-   "tema": "actualidad",
-   "titulo": "Qué hizo Cami Homs a horas del casamiento de su ex, Rodrigo de Paul, con Tini Stoessel",
-   "bajada": "La modelo mostró días de playa y una salida nocturna en José Ignacio mientras en Buenos Aires se lleva a cabo la fiesta que reúne a más de 300 invitados y cuenta con la presencia de sus dos hijos mayores.",
-   "leer": "Qué hizo Cami Homs a horas del casamiento de su ex, Rodrigo de Paul, con Tini Stoessel. La modelo mostró días de playa y una salida nocturna en José Ignacio mientras en Buenos Aires se lleva a cabo la fiesta que reúne a más de 300 invitados y cuenta con la presencia de sus dos hijos mayores.",
-   "fuente": "lanacion.com.ar",
-   "t": 1797717745000
-  },
-  {
    "tema": "fútbol",
-   "titulo": "El golazo de Kolo Muani ante la Roma de los argentinos",
-   "bajada": "Justo a cuatro años de la final de Qatar, el delantero francés abrió el marcador para Juventus en la victoria por 3-0 ante el conjunto romano.",
-   "leer": "El golazo de Kolo Muani ante la Roma de los argentinos. Justo a cuatro años de la final de Qatar, el delantero francés abrió el marcador para Juventus en la victoria por 3-0 ante el conjunto romano.",
-   "fuente": "ole.com.ar",
-   "t": 1797716787000
-  },
-  {
-   "tema": "fútbol",
-   "titulo": "Lucas Beltrán se tapó la nariz frente a los hinchas de Belgrano",
-   "bajada": "El delantero cordobés de River protagonizó un llamativo gesto al pasar frente a la hinchada del Pirata durante el ingreso del plantel al Kempes.",
-   "leer": "Lucas Beltrán se tapó la nariz frente a los hinchas de Belgrano. El delantero cordobés de River protagonizó un llamativo gesto al pasar frente a la hinchada del Pirata durante el ingreso del plantel al Kempes.",
-   "fuente": "ole.com.ar",
-   "t": 1797716674000
-  },
-  {
-   "tema": "fútbol",
-   "titulo": "Matías Caruzzo confirmó: \"Voy a ser el manager de San Lorenzo\"",
-   "bajada": "A falta de la firma, el ex defensor confirmó que llegará al Ciclón. \"Es lindo el desafío\", dijo.",
-   "leer": "Matías Caruzzo confirmó: \"Voy a ser el manager de San Lorenzo\". A falta de la firma, el ex defensor confirmó que llegará al Ciclón. \"Es lindo el desafío\", dijo.",
-   "fuente": "ole.com.ar",
-   "t": 1797716521000
-  },
-  {
-   "tema": "fútbol",
-   "titulo": "A tres meses de su salida de River Plate, el Chacho Coudet fue presentado como nuevo entrenador de un club de España",
+   "titulo": "Nakis venció a Gaudio y es el nuevo presidente de Independiente: \"Cumplí el sueño de mi vida\"",
    "bajada": "",
-   "leer": "A tres meses de su salida de River Plate, el Chacho Coudet fue presentado como nuevo entrenador de un club de España.",
-   "fuente": "Infobae",
-   "t": 1797715680000
+   "leer": "Nakis venció a Gaudio y es el nuevo presidente de Independiente: \"Cumplí el sueño de mi vida\".",
+   "fuente": "Olé",
+   "t": 1797728137000
   },
   {
    "tema": "actualidad",
+   "titulo": "La inolvidable actuación de Ángel Correa para liderar la goleada 4-0 de River Plate sobre Belgrano en el Trofeo de Campeones",
+   "bajada": "El delantero argentino participó en los primeros tres goles además de marcar el cuarto tanto en la victoria del equipo dirigido por Leonardo Ponzio en el Trofeo de Campeones.",
+   "leer": "La inolvidable actuación de Ángel Correa para liderar la goleada 4-0 de River Plate sobre Belgrano en el Trofeo de Campeones. El delantero argentino participó en los primeros tres goles además de marcar el cuarto tanto en la victoria del equipo dirigido por Leonardo Ponzio en el Trofeo de Campeones.",
+   "fuente": "infobae.com",
+   "t": 1797728023000
+  },
+  {
+   "tema": "actualidad",
+   "titulo": "River dio una exhibición de fútbol, goleó 4-0 a Belgrano y conquistó el Trofeo de Campeones",
+   "bajada": "El equipo de Leonardo Ponzio se impuso en el Kempes con goles de Driussi, Almada, Montiel y Correa; levantó su segundo título en una semana y quedó a tres de Boca en el ranking histórico.",
+   "leer": "River dio una exhibición de fútbol, goleó 4-0 a Belgrano y conquistó el Trofeo de Campeones. El equipo de Leonardo Ponzio se impuso en el Kempes con goles de Driussi, Almada, Montiel y Correa; levantó su segundo título en una semana y quedó a tres de Boca en el ranking histórico.",
+   "fuente": "lanacion.com.ar",
+   "t": 1797728013000
+  },
+  {
+   "tema": "actualidad",
+   "titulo": "Centroamérica y el Caribe: puertos, cocaína y lavado de dinero de las mafias italianas",
+   "bajada": "Las organizaciones criminales italianas operan con bajo perfil, compran servicios logísticos a grupos locales y reducen la exposición de sus líderes.",
+   "leer": "Centroamérica y el Caribe: puertos, cocaína y lavado de dinero de las mafias italianas. Las organizaciones criminales italianas operan con bajo perfil, compran servicios logísticos a grupos locales y reducen la exposición de sus líderes.",
+   "fuente": "infobae.com",
+   "t": 1797728004000
+  },
+  {
+   "tema": "actualidad",
+   "titulo": "Los mensajes de los famosos tras la muerte de Luis Landriscina: la emoción de sus colegas y amigos en las redes sociales",
+   "bajada": "El humorista falleció este sábado, el mismo día en que cumplía 91 años. Sus allegados y varias figuras del ambiente artístico lo despidieron con palabras de admiración.",
+   "leer": "Los mensajes de los famosos tras la muerte de Luis Landriscina: la emoción de sus colegas y amigos en las redes sociales. El humorista falleció este sábado, el mismo día en que cumplía 91 años. Sus allegados y varias figuras del ambiente artístico lo despidieron con palabras de admiración.",
+   "fuente": "infobae.com",
+   "t": 1797727998000
+  },
+  {
+   "tema": "actualidad",
+   "titulo": "Los goles de River a Belgrano por el Trofeo de Campeones: la pinchada, el concierto de toques y la carambola",
+   "bajada": "El equipo millonario venció por 4-0 en el Kempes y cerró la temporada con su segundo festejo en una semana.",
+   "leer": "Los goles de River a Belgrano por el Trofeo de Campeones: la pinchada, el concierto de toques y la carambola. El equipo millonario venció por 4-0 en el Kempes y cerró la temporada con su segundo festejo en una semana.",
+   "fuente": "lanacion.com.ar",
+   "t": 1797727861000
+  },
+  {
+   "tema": "actualidad",
+   "titulo": "Gustavo Saposnik, neurólogo:“Para que una persona modifique una conducta, no alcanza con mostrarle que existe una alternativa mejor”",
+   "bajada": "La neurociencia permite comprender los mecanismos que intervienen cuando elegimos; por qué postergamos decisiones que pueden mejorar nuestra salud, cómo influye la incertidumbre y qué desafíos plantea la inteligencia artificial.",
+   "leer": "Gustavo Saposnik, neurólogo:“Para que una persona modifique una conducta, no alcanza con mostrarle que existe una alternativa mejor”. La neurociencia permite comprender los mecanismos que intervienen cuando elegimos; por qué postergamos decisiones que pueden mejorar nuestra salud, cómo influye la incertidumbre y qué desafíos plantea la inteligencia artificial.",
+   "fuente": "lanacion.com.ar",
+   "t": 1797727740000
+  },
+  {
+   "tema": "fútbol",
+   "titulo": "El Ángel de River: Correa brilló en otra noche de gloria",
+   "bajada": "Con un golazo, una asistencia y otra actuación descomunal, Angelito fue la gran figura de River en la goleada ante Belgrano y cerró el año a puro brillo.",
+   "leer": "El Ángel de River: Correa brilló en otra noche de gloria. Con un golazo, una asistencia y otra actuación descomunal, Angelito fue la gran figura de River en la goleada ante Belgrano y cerró el año a puro brillo.",
+   "fuente": "ole.com.ar",
+   "t": 1797727649000
+  },
+  {
+   "tema": "fútbol",
+   "titulo": "\"Este es el famoso River\": la camiseta con la que el Millonario festejó el Trofeo de Campeones",
+   "bajada": "Como la semana pasada, con el título en el Clausura, el equipo de Ponzio dio la vuelta olímpica con una casaca especial.",
+   "leer": "\"Este es el famoso River\": la camiseta con la que el Millonario festejó el Trofeo de Campeones. Como la semana pasada, con el título en el Clausura, el equipo de Ponzio dio la vuelta olímpica con una casaca especial.",
+   "fuente": "ole.com.ar",
+   "t": 1797727386000
+  },
+  {
+   "tema": "fútbol",
+   "titulo": "El uno por uno de River campeón ante Belgrano",
+   "bajada": "El equipo de Ponzio aplastó al Pirata en Córdoba y tuvo muchos puntos altos para levantar el Trofeo de Campeones. Mirá los puntajes de Olé .",
+   "leer": "El uno por uno de River campeón ante Belgrano. El equipo de Ponzio aplastó al Pirata en Córdoba y tuvo muchos puntos altos para levantar el Trofeo de Campeones. Mirá los puntajes de Olé .",
+   "fuente": "ole.com.ar",
+   "t": 1797727318000
+  },
+  {
+   "tema": "fútbol",
+   "titulo": "Los dos títulos que River Plate y Boca Juniors definirán en sendas finales en 2027",
+   "bajada": "",
+   "leer": "Los dos títulos que River Plate y Boca Juniors definirán en sendas finales en 2027.",
+   "fuente": "Infobae",
+   "t": 1797726900000
+  },
+  {
+   "tema": "fútbol",
+   "titulo": "Boca vs. River, por la Supercopa Internacional: cuándo se juega y fecha",
+   "bajada": "",
+   "leer": "Boca vs. River, por la Supercopa Internacional: cuándo se juega y fecha.",
+   "fuente": "TyC Sports",
+   "t": 1797726039000
+  },
+  {
+   "tema": "actualidad",
+   "titulo": "Una tortuga que había sido atropellada por un vehículo regresó a la naturaleza tras casi dos meses de rehabilitación: \"Una vez que se encontraba lista, pudimos devolverla al lugar de donde provenía\"",
+   "bajada": "El reptil silvestre fue liberado en su hábitat natural luego de recibir atención veterinaria en un centro especializado. El caso sucedió en Maryland, Estados Unidos.",
+   "leer": "Una tortuga que había sido atropellada por un vehículo regresó a la naturaleza tras casi dos meses de rehabilitación: \"Una vez que se encontraba lista, pudimos devolverla al lugar de donde provenía\". El reptil silvestre fue liberado en su hábitat natural luego de recibir atención veterinaria en un centro especializado. El caso sucedió en Maryland, Estados Unidos.",
+   "fuente": "clarin.com",
+   "t": 1797725557000
+  },
+  {
+   "tema": "actualidad",
+   "titulo": "El Trofeo de Campeones y un momento de alta tensión: piñas, tumulto y cuatro expulsados entre River y Belgrano",
+   "bajada": "Una discusión entre Ricardo Zielinski y Gonzalo Montiel, tras el tercer gol del Millonario, desató el escándalo. Marcos Acuña se sumó al cruce que involucró a jugadores y cuerpos técnicos de ambos equipos y dejó a los dos entrenadores expulsados.",
+   "leer": "El Trofeo de Campeones y un momento de alta tensión: piñas, tumulto y cuatro expulsados entre River y Belgrano. Una discusión entre Ricardo Zielinski y Gonzalo Montiel, tras el tercer gol del Millonario, desató el escándalo. Marcos Acuña se sumó al cruce que involucró a jugadores y cuerpos técnicos de ambos equipos y dejó a los dos entrenadores expulsados.",
+   "fuente": "clarin.com",
+   "t": 1797725530000
+  },
+  {
+   "tema": "actualidad",
+   "titulo": "Insólito doble nocaut en Inglaterra: los dos boxeadores cayeron al mismo tiempo y solo uno pudo seguir",
+   "bajada": "Ashley Small y Tim Healy se derribaron mutuamente con sendos zurdazos en el segundo round. El árbitro decretó la victoria de Small por nocaut técnico y el video de la pelea dejó una secuencia impactante.",
+   "leer": "Insólito doble nocaut en Inglaterra: los dos boxeadores cayeron al mismo tiempo y solo uno pudo seguir. Ashley Small y Tim Healy se derribaron mutuamente con sendos zurdazos en el segundo round. El árbitro decretó la victoria de Small por nocaut técnico y el video de la pelea dejó una secuencia impactante.",
+   "fuente": "clarin.com",
+   "t": 1797725403000
+  },
+  {
+   "tema": "economía",
+   "titulo": "El impacto de la Inteligencia Artificial en el empleo: la mayoría de las empresas no piensa en despedir, sino en aumentar productividad",
+   "bajada": "Una encuesta realizada en los EEUU además registró que el principal uso actual es para crear contenidos para redes sociales.",
+   "leer": "El impacto de la Inteligencia Artificial en el empleo: la mayoría de las empresas no piensa en despedir, sino en aumentar productividad. Una encuesta realizada en los EEUU además registró que el principal uso actual es para crear contenidos para redes sociales.",
+   "fuente": "ambito.com",
+   "t": 1797722760000
+  },
+  {
+   "tema": "fútbol",
+   "titulo": "Racing venció a Boca en una definición infartante en los penales, ganó el Trofeo de Campeones y jugará la Libertadores de 2027",
+   "bajada": "",
+   "leer": "Racing venció a Boca en una definición infartante en los penales, ganó el Trofeo de Campeones y jugará la Libertadores de 2027.",
+   "fuente": "Olé",
+   "t": 1797722687000
+  },
+  {
+   "tema": "fútbol",
+   "titulo": "Racing vs Boca, Trofeo de Campeonas 2026",
+   "bajada": "",
+   "leer": "Racing vs Boca, Trofeo de Campeonas 2026.",
+   "fuente": "Racing Club - Sitio Oficial",
+   "t": 1797721994000
+  },
+  {
+   "tema": "fútbol",
+   "titulo": "Gran jugada colectiva y golazo de River ante Belgrano",
+   "bajada": "",
+   "leer": "Gran jugada colectiva y golazo de River ante Belgrano.",
+   "fuente": "TyC Sports",
+   "t": 1797721948000
+  },
+  {
+   "tema": "fútbol",
+   "titulo": "Qué canal de TV transmite Belgrano vs. River, por el Trofeo de Campeones",
+   "bajada": "",
+   "leer": "Qué canal de TV transmite Belgrano vs. River, por el Trofeo de Campeones.",
+   "fuente": "Olé",
+   "t": 1797721398000
+  },
+  {
+   "tema": "economía",
+   "titulo": "Plazo fijo a 30 días: qué bancos pagan tasas por encima de la inflación de noviembre",
+   "bajada": "El último dato del INDEC cambió las cuentas para los ahorristas. Cuánto dinero deja cada entidad si invertís un millón en pesos durante un mes.",
+   "leer": "Plazo fijo a 30 días: qué bancos pagan tasas por encima de la inflación de noviembre. El último dato del INDEC cambió las cuentas para los ahorristas. Cuánto dinero deja cada entidad si invertís un millón en pesos durante un mes.",
+   "fuente": "ambito.com",
+   "t": 1797721200000
+  },
+  {
+   "tema": "sociedad",
+   "titulo": "Operativo Sol: cómo se distribuirán los más de 30 mil policías en la Costa, las sierras y los ríos bonaerenses",
+   "bajada": "El Ministerio de Seguridad provincial puso en marcha el dispositivo estival que abarcará 55 municipios con playas, sierras, ríos y lagunas. El traslado del personal se organizará en dos tandas, con una primera etapa hasta fin de año y otra desde el 1° de enero.",
+   "leer": "Operativo Sol: cómo se distribuirán los más de 30 mil policías en la Costa, las sierras y los ríos bonaerenses. El Ministerio de Seguridad provincial puso en marcha el dispositivo estival que abarcará 55 municipios con playas, sierras, ríos y lagunas. El traslado del personal se organizará en dos tandas, con una primera etapa hasta fin de año y otra desde el 1° de enero.",
+   "fuente": "clarin.com",
+   "t": 1797718720000
+  },
+  {
+   "tema": "política",
+   "titulo": "Mapa de las PASO: qué gobernadores las eliminan y cuáles aún dudan",
+   "bajada": "Tras la aprobación de la reforma electoral en el Diputados esta semana, las provincias deben resolver cómo elegirán a sus candidatos en 2027. Qué distritos mantendrán el sistema y dónde sigue abierta la discusión.",
+   "leer": "Mapa de las PASO: qué gobernadores las eliminan y cuáles aún dudan. Tras la aprobación de la reforma electoral en el Diputados esta semana, las provincias deben resolver cómo elegirán a sus candidatos en 2027. Qué distritos mantendrán el sistema y dónde sigue abierta la discusión.",
+   "fuente": "clarin.com",
+   "t": 1797717413000
+  },
+  {
+   "tema": "deportes",
+   "titulo": "De Buffon a Del Potro y un show del Chaqueño Palavecino: el exclusivo asado que organizó Carlos Tevez antes de su gran fiesta en Boca",
+   "bajada": "El ídolo de Boca reunió a unos 150 invitados en Los Cardales, en la previa del partido de este domingo en la Bombonera. Asistieron estrellas de la Juventus y del Manchester United junto con otros atletas, y hubo camisetas de regalo, música y un discurso con lágrimas.",
+   "leer": "De Buffon a Del Potro y un show del Chaqueño Palavecino: el exclusivo asado que organizó Carlos Tevez antes de su gran fiesta en Boca. El ídolo de Boca reunió a unos 150 invitados en Los Cardales, en la previa del partido de este domingo en la Bombonera. Asistieron estrellas de la Juventus y del Manchester United junto con otros atletas, y hubo camisetas de regalo, música y un discurso con lágrimas.",
+   "fuente": "clarin.com",
+   "t": 1797716267000
+  },
+  {
+   "tema": "el mundo",
    "titulo": "¿Estados Unidos prepara una operación militar contra Cuba? Crecen las especulaciones y las dudas",
    "bajada": "La CNN cita fuentes que afirman que el tema se ha discutido en el máximo nivel. Pero sería parte de la presión. No hay aún despliegue naval en el área.",
    "leer": "La CNN cita fuentes que afirman que el tema se ha discutido en el máximo nivel. Pero sería parte de la presión. No hay aún despliegue naval en el área.",
@@ -90,36 +202,68 @@
    "t": 1797715289000
   },
   {
-   "tema": "actualidad",
-   "titulo": "Comando Sur de EEUU reporta 3 sobrevivientes tras un ataque a presunta embarcación de narcotráfico",
-   "bajada": "El Ejército de EE.UU. atacó una embarcación en el Pacífico, dejando tres sobrevivientes en una campaña contra el narcotráfico latinoamericano. Críticos cuestionan la legalidad de estos ataques, alegando ejecuciones extrajudiciales y su efectividad en reducir el tráfico de drogas.",
-   "leer": "Comando Sur de EEUU reporta 3 sobrevivientes tras un ataque a presunta embarcación de narcotráfico. El Ejército de EE.UU. atacó una embarcación en el Pacífico, dejando tres sobrevivientes en una campaña contra el narcotráfico latinoamericano. Críticos cuestionan la legalidad de estos ataques, alegando ejecuciones extrajudiciales y su efectividad en reducir el tráfico de drogas.",
-   "fuente": "clarin.com",
-   "t": 1797715206000
-  },
-  {
-   "tema": "actualidad",
+   "tema": "el mundo",
    "titulo": "Alerta sanitaria en Santiago de Chile: 340 litros por segundo de metales disueltos cayeron hacia el río Mapocho",
-   "bajada": "La falla ocurrió en la mina Los Bronces de Anglo American, en la comuna Lo Bernechea. La justicia ordenó la suspensión de las actividades de la empresa por 10 días.",
-   "leer": "Alerta sanitaria en Santiago de Chile: 340 litros por segundo de metales disueltos cayeron hacia el río Mapocho. La falla ocurrió en la mina Los Bronces de Anglo American, en la comuna Lo Bernechea. La justicia ordenó la suspensión de las actividades de la empresa por 10 días.",
+   "bajada": "La falla ocurrió en la mina Los Bronces de Anglo American, en la comuna Lo Barnechea. La justicia ordenó la suspensión de las actividades de la empresa por 10 días.",
+   "leer": "Alerta sanitaria en Santiago de Chile: 340 litros por segundo de metales disueltos cayeron hacia el río Mapocho. La falla ocurrió en la mina Los Bronces de Anglo American, en la comuna Lo Barnechea. La justicia ordenó la suspensión de las actividades de la empresa por 10 días.",
    "fuente": "clarin.com",
    "t": 1797715023000
   },
   {
-   "tema": "fútbol",
-   "titulo": "Gustavo Álvarez, el entrenador elegido por la nueva conducción de Independiente",
-   "bajada": "",
-   "leer": "Gustavo Álvarez, el entrenador elegido por la nueva conducción de Independiente.",
-   "fuente": "La Nación",
-   "t": 1797712980000
+   "tema": "deportes",
+   "titulo": "La final entre Deportivo Madryn y Colón tardó apenas 37 segundos en quedar envuelta en una polémica con el VAR",
+   "bajada": "Nazareno Solís abrió el marcador para el equipo patagónico tras un discutido contacto de Leonardo Marinucci sobre Facundo Castet. El árbitro Nazareno Arasa convalidó el gol y desde la cabina de Ezeiza no lo convocaron para revisar la jugada.",
+   "leer": "La final entre Deportivo Madryn y Colón tardó apenas 37 segundos en quedar envuelta en una polémica con el VAR. Nazareno Solís abrió el marcador para el equipo patagónico tras un discutido contacto de Leonardo Marinucci sobre Facundo Castet. El árbitro Nazareno Arasa convalidó el gol y desde la cabina de Ezeiza no lo convocaron para revisar la jugada.",
+   "fuente": "clarin.com",
+   "t": 1797714362000
   },
   {
-   "tema": "fútbol",
-   "titulo": "La probable formación de River vs. Belgrano de Córdoba por el Trofeo de Campeones 2026",
-   "bajada": "",
-   "leer": "La probable formación de River vs. Belgrano de Córdoba por el Trofeo de Campeones 2026.",
-   "fuente": "La Página Millonaria",
-   "t": 1797712739000
+   "tema": "política",
+   "titulo": "El fallo de la Cámara Federal decidirá si se investiga a todo el holding de Toviggino o si se amputa a la causa una parte sustancial",
+   "bajada": "La decisión determinará si Daniel Rafecas se focaliza en la mansión de Pilar y otros bienes en Buenos Aires o si extiende su causa al holding empresario del Tesorero de la AFA en Santiago del Estero.",
+   "leer": "El fallo de la Cámara Federal decidirá si se investiga a todo el holding de Toviggino o si se amputa a la causa una parte sustancial. La decisión determinará si Daniel Rafecas se focaliza en la mansión de Pilar y otros bienes en Buenos Aires o si extiende su causa al holding empresario del Tesorero de la AFA en Santiago del Estero.",
+   "fuente": "clarin.com",
+   "t": 1797714292000
+  },
+  {
+   "tema": "espectáculos",
+   "titulo": "Felicidades: qué le aporta Alex de la Iglesia en Netflix a la obra con Adrián Suar y Griselda Siciliani",
+   "bajada": "Más de 135.000 espectadores la vieron en su paso por el teatro en Buenos Aires. Ahora hay más personajes, humor negro y disparates varios.",
+   "leer": "Felicidades: qué le aporta Alex de la Iglesia en Netflix a la obra con Adrián Suar y Griselda Siciliani. Más de 135.000 espectadores la vieron en su paso por el teatro en Buenos Aires. Ahora hay más personajes, humor negro y disparates varios.",
+   "fuente": "clarin.com",
+   "t": 1797714001000
+  },
+  {
+   "tema": "política",
+   "titulo": "Polémica en Santa Cruz: Vialidad Nacional ordenó trasladar una estatua de Néstor Kirchner y estalló el rechazo de los gremios",
+   "bajada": "La orden de trasladar la escultura del exmandatario peronista desató un fuerte reclamo conjunto de gremios como ATE, Luz y Fuerza y La Fraternidad. El jefe del Distrito 23 del organismo vial, Giovany Albea Dobernack, contestó en redes sociales con ironía al celebrar el repudio de la dirigencia sindical.",
+   "leer": "Polémica en Santa Cruz: Vialidad Nacional ordenó trasladar una estatua de Néstor Kirchner y estalló el rechazo de los gremios. La orden de trasladar la escultura del exmandatario peronista desató un fuerte reclamo conjunto de gremios como ATE, Luz y Fuerza y La Fraternidad. El jefe del Distrito 23 del organismo vial, Giovany Albea Dobernack, contestó en redes sociales con ironía al celebrar el repudio de la dirigencia sindical.",
+   "fuente": "clarin.com",
+   "t": 1797712703000
+  },
+  {
+   "tema": "espectáculos",
+   "titulo": "Murió Luis Landriscina: el conmovedor mensaje de su familia y dónde será el velorio",
+   "bajada": "El capo cómico chaqueño falleció a sus 91 años. Sus seres queridos confirmaron la noticia en redes y comunicaron los detalles del último adiós.",
+   "leer": "Murió Luis Landriscina: el conmovedor mensaje de su familia y dónde será el velorio. El capo cómico chaqueño falleció a sus 91 años. Sus seres queridos confirmaron la noticia en redes y comunicaron los detalles del último adiós.",
+   "fuente": "clarin.com",
+   "t": 1797712139000
+  },
+  {
+   "tema": "deportes",
+   "titulo": "Independiente tiene un acuerdo de palabra con Gustavo Álvarez, quien renunció a Liga de Quito para volver al fútbol argentino",
+   "bajada": "El exentrenador de San Lorenzo es el elegido por la nueva dirigencia encabezada por Luciano Nakis. Firmaría un contrato por un año y tiene una historia familiar que lo vincula con el club de Avellaneda.",
+   "leer": "Independiente tiene un acuerdo de palabra con Gustavo Álvarez, quien renunció a Liga de Quito para volver al fútbol argentino. El exentrenador de San Lorenzo es el elegido por la nueva dirigencia encabezada por Luciano Nakis. Firmaría un contrato por un año y tiene una historia familiar que lo vincula con el club de Avellaneda.",
+   "fuente": "clarin.com",
+   "t": 1797712077000
+  },
+  {
+   "tema": "sociedad",
+   "titulo": "La información también es una herramienta para mejorar la educación",
+   "bajada": "La directora ejecutiva de IDEA destaca la necesidad de consolidar un esquema nacional de datos abiertos. Asegura que, bien diseñado, lejos de estigmatizar va a contribuir a diseñar políticas públicas y a que las comunidades controlen la acción del Estado.",
+   "leer": "La información también es una herramienta para mejorar la educación. La directora ejecutiva de IDEA destaca la necesidad de consolidar un esquema nacional de datos abiertos. Asegura que, bien diseñado, lejos de estigmatizar va a contribuir a diseñar políticas públicas y a que las comunidades controlen la acción del Estado.",
+   "fuente": "clarin.com",
+   "t": 1797711734000
   },
   {
    "tema": "recitales",
@@ -130,6 +274,14 @@
    "t": 1797711707000
   },
   {
+   "tema": "espectáculos",
+   "titulo": "Dolor por la muerte de Luis Landriscina: los mensajes de despedida de los famosos",
+   "bajada": "El humorista chaqueño murió a los 91 años, el mismo día de su cumpleaños. Tras conocerse la noticia, distintas figuras comenzaron a recordarlo con mensajes de afecto en las redes sociales.",
+   "leer": "Dolor por la muerte de Luis Landriscina: los mensajes de despedida de los famosos. El humorista chaqueño murió a los 91 años, el mismo día de su cumpleaños. Tras conocerse la noticia, distintas figuras comenzaron a recordarlo con mensajes de afecto en las redes sociales.",
+   "fuente": "clarin.com",
+   "t": 1797711546000
+  },
+  {
    "tema": "recitales",
    "titulo": "Milo J agotó River Plate en menos de tres días y se convirtió en el argentino más joven en lograrlo",
    "bajada": "",
@@ -138,12 +290,12 @@
    "t": 1797711224000
   },
   {
-   "tema": "fútbol",
-   "titulo": "El invitado a la despedida de Tevez que paseó por La Boca en bicicleta",
-   "bajada": "",
-   "leer": "El invitado a la despedida de Tevez que paseó por La Boca en bicicleta.",
-   "fuente": "TyC Sports",
-   "t": 1797711180000
+   "tema": "economía",
+   "titulo": "El Gobierno de Milei abre el juego a privados para construir un nuevo reactor nuclear",
+   "bajada": "Nucleoeléctrica Argentina aprobó el llamado a licitación para avanzar con la obra que será realizada en el predio contiguo a Atucha.",
+   "leer": "El Gobierno de Milei abre el juego a privados para construir un nuevo reactor nuclear. Nucleoeléctrica Argentina aprobó el llamado a licitación para avanzar con la obra que será realizada en el predio contiguo a Atucha.",
+   "fuente": "clarin.com",
+   "t": 1797710690000
   },
   {
    "tema": "fútbol",
@@ -154,34 +306,10 @@
    "t": 1797710258000
   },
   {
-   "tema": "el mundo",
-   "titulo": "El presidente de Cuba promete \"el infierno en la tierra\" a un eventual agresor tras las amenazas de Donald Trump",
-   "bajada": "Miguel Díaz-Canel respondió así al jefe de la Casa Blanca, que el viernes dijo que algo \"muy dramático y positivo\" ocurrirá en la isla. En los últimos días crecieron las especulaciones sobre una posible operación militar de Washington en la isla.",
-   "leer": "El presidente de Cuba promete \"el infierno en la tierra\" a un eventual agresor tras las amenazas de Donald Trump. Miguel Díaz-Canel respondió así al jefe de la Casa Blanca, que el viernes dijo que algo \"muy dramático y positivo\" ocurrirá en la isla. En los últimos días crecieron las especulaciones sobre una posible operación militar de Washington en la isla.",
-   "fuente": "clarin.com",
-   "t": 1797708174000
-  },
-  {
    "tema": "fútbol",
-   "titulo": "Mateo Sánchez: la historia de vida del nuevo crack de Boca Juniors",
+   "titulo": "Insua quiere a estos tres delanteros para reforzar a San Lorenzo",
    "bajada": "",
-   "leer": "Mateo Sánchez: la historia de vida del nuevo crack de Boca Juniors.",
-   "fuente": "Los Andes",
-   "t": 1797708000000
-  },
-  {
-   "tema": "política",
-   "titulo": "En el arranque del año electoral, Javier Milei autoriza cambios en la gestión y en la política del Gobierno",
-   "bajada": "Tras los éxitos en el Congreso, el Presidente ajusta la comunicación y el frente financiero sin perder identidad. También revisan los armados territoriales en las provincias.",
-   "leer": "En el arranque del año electoral, Javier Milei autoriza cambios en la gestión y en la política del Gobierno. Tras los éxitos en el Congreso, el Presidente ajusta la comunicación y el frente financiero sin perder identidad. También revisan los armados territoriales en las provincias.",
-   "fuente": "clarin.com",
-   "t": 1797707993000
-  },
-  {
-   "tema": "fútbol",
-   "titulo": "Insua pone los ojos en tres delanteros para reforzar a San Lorenzo",
-   "bajada": "",
-   "leer": "Insua pone los ojos en tres delanteros para reforzar a San Lorenzo.",
+   "leer": "Insua quiere a estos tres delanteros para reforzar a San Lorenzo.",
    "fuente": "Mundo Azulgrana",
    "t": 1797707593000
   },
@@ -191,23 +319,7 @@
    "bajada": "",
    "leer": "El Chivo Rock será el gran cierre musical de la Fiesta Nacional del Chivo 2027 – Sitio oficial.",
    "fuente": "Municipalidad de Malargüe",
-   "t": 1797705746000
-  },
-  {
-   "tema": "política",
-   "titulo": "Con la mira en 2027: los intendentes del conurbano aceleran la creación de policías municipales y patrullas con armas no letales",
-   "bajada": "Esta semana se lanzaron dos policías municipales. Son modelos de fuerzas de cercanía con agentes que llevan armas no letales Están cada vez más extendidos en todo el conurbano.",
-   "leer": "Con la mira en 2027: los intendentes del conurbano aceleran la creación de policías municipales y patrullas con armas no letales. Esta semana se lanzaron dos policías municipales. Son modelos de fuerzas de cercanía con agentes que llevan armas no letales Están cada vez más extendidos en todo el conurbano.",
-   "fuente": "clarin.com",
-   "t": 1797704932000
-  },
-  {
-   "tema": "el mundo",
-   "titulo": "Alarma en Europa: Rumania acusa a Rusia de ataques a tres buques mercantes en el mar Negro",
-   "bajada": "Dos oleadas de drones impactaron contra los barcos frente al puerto rumano de Sulina, cerca de la frontera con Ucrania. \"No hay absolutamente ninguna duda: se trata de una agresión rusa\", dijo el presidente rumano.",
-   "leer": "Alarma en Europa: Rumania acusa a Rusia de ataques a tres buques mercantes en el mar Negro. Dos oleadas de drones impactaron contra los barcos frente al puerto rumano de Sulina, cerca de la frontera con Ucrania. \"No hay absolutamente ninguna duda: se trata de una agresión rusa\", dijo el presidente rumano.",
-   "fuente": "clarin.com",
-   "t": 1797704911000
+   "t": 1797707533000
   },
   {
    "tema": "economía",
@@ -218,36 +330,12 @@
    "t": 1797703537000
   },
   {
-   "tema": "espectáculos",
-   "titulo": "Adiós a Luis Landriscina: el maestro del humor costumbrista que convirtió el relato en arte",
-   "bajada": "Murió este sábado, justo el día en que cumplió 91 años. Criado en Villa Ángela, transformó las historias que escuchaba de peones y jornaleros en la materia prima de su repertorio.",
-   "leer": "Adiós a Luis Landriscina: el maestro del humor costumbrista que convirtió el relato en arte. Murió este sábado, justo el día en que cumplió 91 años. Criado en Villa Ángela, transformó las historias que escuchaba de peones y jornaleros en la materia prima de su repertorio.",
-   "fuente": "clarin.com",
-   "t": 1797702913000
-  },
-  {
-   "tema": "deportes",
-   "titulo": "La sociedad entre Enzo Fernández y Haaland funciona a pleno: victoria del Manchester City a pesar del blooper de Donnarumma",
-   "bajada": "El delantero noruego firmó un doblete con una asistencia del mediocampista argentino para encaminar el triunfo en el Etihad Stadium. Pese a un blooper de Gianluigi Donnarumma que permitió el descuento de Ilyas Ansah, los dirigidos por Enzo Maresca quedaron a tres unidades de la cima.",
-   "leer": "La sociedad entre Enzo Fernández y Haaland funciona a pleno: victoria del Manchester City a pesar del blooper de Donnarumma. El delantero noruego firmó un doblete con una asistencia del mediocampista argentino para encaminar el triunfo en el Etihad Stadium. Pese a un blooper de Gianluigi Donnarumma que permitió el descuento de Ilyas Ansah, los dirigidos por Enzo Maresca quedaron a tres unidades de la cima.",
-   "fuente": "clarin.com",
-   "t": 1797702787000
-  },
-  {
-   "tema": "espectáculos",
-   "titulo": "A 25 años del corralito: las películas y series que llevaron la crisis argentina a la pantalla",
-   "bajada": "A través de la ficción y el documental, cinco producciones argentinas reconstruyeron una época marcada por la incertidumbre, los ahorros perdidos y una sociedad que salió a golpear las cacerolas.",
-   "leer": "A 25 años del corralito: las películas y series que llevaron la crisis argentina a la pantalla. A través de la ficción y el documental, cinco producciones argentinas reconstruyeron una época marcada por la incertidumbre, los ahorros perdidos y una sociedad que salió a golpear las cacerolas.",
-   "fuente": "clarin.com",
-   "t": 1797701947000
-  },
-  {
-   "tema": "espectáculos",
-   "titulo": "Murió Luis Landriscina, el narrador que convirtió el relato costumbrista en un arte argentino: hoy cumplía 91 años",
-   "bajada": "El capocómico chaqueño falleció este sábado. Sus restos serán despedidos el domingo en el ACA del barrio de Palermo.",
-   "leer": "Murió Luis Landriscina, el narrador que convirtió el relato costumbrista en un arte argentino: hoy cumplía 91 años. El capocómico chaqueño falleció este sábado. Sus restos serán despedidos el domingo en el ACA del barrio de Palermo.",
-   "fuente": "clarin.com",
-   "t": 1797701714000
+   "tema": "clima",
+   "titulo": "Lluvia en el AMBA y alertas meteorológicas en 9 provincias: cómo estará el tiempo el fin de semana",
+   "bajada": "",
+   "leer": "Lluvia en el AMBA y alertas meteorológicas en 9 provincias: cómo estará el tiempo el fin de semana.",
+   "fuente": "Infobae",
+   "t": 1797702718000
   },
   {
    "tema": "clima",
@@ -274,14 +362,6 @@
    "t": 1797699620000
   },
   {
-   "tema": "economía",
-   "titulo": "Las tres grandes secuelas que dejó la crisis de 2001 en la economía y que aún persisten 25 años después",
-   "bajada": "El estallido de diciembre de 2001 dejó profundas huellas en la macroeconomía, el mercado laboral y la forma en que los argentinos resguardan sus ahorros. La desconfianza en el peso, las dificultades para acceder al crédito y la precarización del empleo son parte de esa herencia.",
-   "leer": "Las tres grandes secuelas que dejó la crisis de 2001 en la economía y que aún persisten 25 años después. El estallido de diciembre de 2001 dejó profundas huellas en la macroeconomía, el mercado laboral y la forma en que los argentinos resguardan sus ahorros. La desconfianza en el peso, las dificultades para acceder al crédito y la precarización del empleo son parte de esa herencia.",
-   "fuente": "ambito.com",
-   "t": 1797699600000
-  },
-  {
    "tema": "tecnología",
    "titulo": "\"Un Chernobyl de la IA\": la dura advertencia de un investigador de Google que renunció a su cargo",
    "bajada": "Neel Nanda se desempeñaba en el área de interpretabilidad del megabuscador, que investiga cómo funciona el razonamiento de los modelos de inteligencia artificial. \"Toda la industria está haciendo algo muy arriesgado\", alertó.",
@@ -290,92 +370,12 @@
    "t": 1797697099000
   },
   {
-   "tema": "política",
-   "titulo": "Revisarán los sobreseimientos de familiares y allegados de Pablo Toviggino dictados por un juez amigo de la AFA en una causa por lavado de dinero",
-   "bajada": "La Sala I de la Cámara Federal fijó audiencias para febrero y deberá resolver si confirma o revoca la decisión del juez González Charvay. La resolución había beneficiado a 13 familiares y allegados del tesorero de la AFA y a seis empresas.",
-   "leer": "Revisarán los sobreseimientos de familiares y allegados de Pablo Toviggino dictados por un juez amigo de la AFA en una causa por lavado de dinero. La Sala I de la Cámara Federal fijó audiencias para febrero y deberá resolver si confirma o revoca la decisión del juez González Charvay. La resolución había beneficiado a 13 familiares y allegados del tesorero de la AFA y a seis empresas.",
-   "fuente": "clarin.com",
-   "t": 1797696992000
-  },
-  {
-   "tema": "deportes",
-   "titulo": "Párense de manos: así fue el brutal nocaut del empresario \"Maurito\" al streamer \"Momo Benavides\" en apenas 45 segundos",
-   "bajada": "Mauro Stendel se impuso por nocaut técnico en el primer asalto tras conectar golpes certeros y provocarle un corte en el pómulo a su rival. Benavides publicó un mensaje en redes donde reconoció la superioridad de su contrincante y agradeció el apoyo del público.",
-   "leer": "Párense de manos: así fue el brutal nocaut del empresario \"Maurito\" al streamer \"Momo Benavides\" en apenas 45 segundos. Mauro Stendel se impuso por nocaut técnico en el primer asalto tras conectar golpes certeros y provocarle un corte en el pómulo a su rival. Benavides publicó un mensaje en redes donde reconoció la superioridad de su contrincante y agradeció el apoyo del público.",
-   "fuente": "clarin.com",
-   "t": 1797696518000
-  },
-  {
-   "tema": "economía",
-   "titulo": "Aguinaldo 2026: ¿conviene comprar dólares o hacer un plazo fijo y qué diferencia hay?",
-   "bajada": "El ingreso extra de diciembre abre la posibilidad de ahorrar, pero elegir dónde dejar la plata depende de los gastos previstos y del tiempo que se quiera guardar.",
-   "leer": "El ingreso extra de diciembre abre la posibilidad de ahorrar, pero elegir dónde dejar la plata depende de los gastos previstos y del tiempo que se quiera guardar.",
-   "fuente": "ambito.com",
-   "t": 1797696000000
-  },
-  {
-   "tema": "fútbol",
-   "titulo": "Racing de Chivilcoy reaccionó a tiempo y venció a San Lorenzo",
-   "bajada": "",
-   "leer": "Racing de Chivilcoy reaccionó a tiempo y venció a San Lorenzo.",
-   "fuente": "TyC Sports",
-   "t": 1797694532000
-  },
-  {
    "tema": "música",
    "titulo": "Creó una banda histórica del rock argentino, dejó los escenarios y eligió vivir cerca de Mar del Plata",
    "bajada": "",
    "leer": "Creó una banda histórica del rock argentino, dejó los escenarios y eligió vivir cerca de Mar del Plata.",
    "fuente": "0223.com.ar",
    "t": 1797694320000
-  },
-  {
-   "tema": "fútbol",
-   "titulo": "Contundente goleada de Sevilla ante Racing Club",
-   "bajada": "",
-   "leer": "Contundente goleada de Sevilla ante Racing Club.",
-   "fuente": "ESPN México",
-   "t": 1797692896000
-  },
-  {
-   "tema": "deportes",
-   "titulo": "Thierry Henry reveló los secretos de su impresionante físico a meses de cumplir 50 años y a 14 de su retiro: \"El dolor no debería ser un obstáculo\"",
-   "bajada": "El francés posó en la portada de la revista Men's Health y mostró un físico completamente renovado.",
-   "leer": "Thierry Henry reveló los secretos de su impresionante físico a meses de cumplir 50 años y a 14 de su retiro: \"El dolor no debería ser un obstáculo\". El francés posó en la portada de la revista Men's Health y mostró un físico completamente renovado.",
-   "fuente": "clarin.com",
-   "t": 1797690413000
-  },
-  {
-   "tema": "sociedad",
-   "titulo": "Barrio Norte: hay 17 heridos por un violento choque entre un colectivo y un camión",
-   "bajada": "El accidente ocurrió sobre la esquina de Avenida Santa Fe y la calle Paraná. Del total de lesionados, 15 personas debieron ser trasladadas por móviles del SAME.",
-   "leer": "Barrio Norte: hay 17 heridos por un violento choque entre un colectivo y un camión. El accidente ocurrió sobre la esquina de Avenida Santa Fe y la calle Paraná. Del total de lesionados, 15 personas debieron ser trasladadas por móviles del SAME.",
-   "fuente": "clarin.com",
-   "t": 1797684452000
-  },
-  {
-   "tema": "economía",
-   "titulo": "Los otros impactos del RIGI, más allá de la promesa de inversión",
-   "bajada": "El Régimen de Incentivos para las Grandes Inversiones está provocando fusiones en las áreas de servicios profesionales. El caso de los abogados. A su vez el RIGI vence en junio próximo y se prevé otro aluvión hasta entonces. Los negocios de Techint en Estados Unidos, entre los secretos empresarios.",
-   "leer": "Los otros impactos del RIGI, más allá de la promesa de inversión. El Régimen de Incentivos para las Grandes Inversiones está provocando fusiones en las áreas de servicios profesionales. El caso de los abogados. A su vez el RIGI vence en junio próximo y se prevé otro aluvión hasta entonces. Los negocios de Techint en Estados Unidos, entre los secretos empresarios.",
-   "fuente": "clarin.com",
-   "t": 1797682240000
-  },
-  {
-   "tema": "sociedad",
-   "titulo": "Súper Niño en Argentina, EN VIVO: prevén más crecidas de los ríos, inundaciones y evacuaciones en el Litoral",
-   "bajada": "Las proyecciones del Instituto Nacional del Agua advierten sobre cotas críticas en el Paraná y el Uruguay, mientras la región ya registra evacuados y alertas.",
-   "leer": "Las proyecciones del Instituto Nacional del Agua advierten sobre cotas críticas en el Paraná y el Uruguay, mientras la región ya registra evacuados y alertas.",
-   "fuente": "clarin.com",
-   "t": 1797678086000
-  },
-  {
-   "tema": "clima",
-   "titulo": "Confirman una alerta amarilla por tormentas, granizo y ráfagas de hasta 90 km/h en Buenos Aires",
-   "bajada": "",
-   "leer": "Confirman una alerta amarilla por tormentas, granizo y ráfagas de hasta 90 km/h en Buenos Aires.",
-   "fuente": "Crónica",
-   "t": 1797678000000
   },
   {
    "tema": "tecnología",
