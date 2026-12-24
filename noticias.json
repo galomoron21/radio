@@ -1,133 +1,269 @@
 {
- "t": 1798134321379,
+ "t": 1798152967477,
  "items": [
   {
    "tema": "actualidad",
-   "titulo": "Miraflores en alerta: socavón de gran magnitud amenaza con colapsar en la bajada de Armendáriz",
-   "bajada": "La Contraloría General de la República pidió medidas urgentes a Sedapal tras identificar daños en el terreno cercano a una ruta de alto tránsito vehicular de la Costa Verde.",
-   "leer": "Miraflores en alerta: socavón de gran magnitud amenaza con colapsar en la bajada de Armendáriz. La Contraloría General de la República pidió medidas urgentes a Sedapal tras identificar daños en el terreno cercano a una ruta de alto tránsito vehicular de la Costa Verde.",
+   "titulo": "Turismo en Colombia enfrenta un cierre de año desigual: bajan las tarifas de alojamiento y la ocupación",
+   "bajada": "Aunque destinos como Cali y Barranquilla muestran señales de recuperación, otros mercados turísticos registran retrocesos. Las cifras de 2026 reflejan las dificultades de los alojamientos para mejorar sus resultados, pese al movimiento de viajeros durante la temporada de fin de año.",
+   "leer": "Turismo en Colombia enfrenta un cierre de año desigual: bajan las tarifas de alojamiento y la ocupación. Aunque destinos como Cali y Barranquilla muestran señales de recuperación, otros mercados turísticos registran retrocesos. Las cifras de 2026 reflejan las dificultades de los alojamientos para mejorar sus resultados, pese al movimiento de viajeros durante la temporada de fin de año.",
    "fuente": "infobae.com",
-   "t": 1798134006000
+   "t": 1798152475000
   },
   {
    "tema": "actualidad",
-   "titulo": "Osinergmin intensifica la fiscalización eléctrica en Lima y alerta que la demanda creció hasta 24% por el Fenómeno El Niño",
-   "bajada": "El regulador atribuye los cortes focalizados en Lima y el Callao a un alza de hasta 24% en la demanda, derivada de las altas temperaturas y el uso masivo de aire acondicionado.",
-   "leer": "Osinergmin intensifica la fiscalización eléctrica en Lima y alerta que la demanda creció hasta 24% por el Fenómeno El Niño. El regulador atribuye los cortes focalizados en Lima y el Callao a un alza de hasta 24% en la demanda, derivada de las altas temperaturas y el uso masivo de aire acondicionado.",
+   "titulo": "Perú impide producir 140 toneladas de cocaína al destruir 15.000 hectáreas de coca en 2026",
+   "bajada": "Lima, 24 dic (EFE).- Un total de 15.426 hectáreas de cultivos ilegales de hoja de coca, materia prima para elaborar cocaína, fueron destruidas en Perú, el segundo productor mundial de cocaína, en el transcurso de 2026, según anunció este jueves el Ministerio del Interior al detallar que de esta.",
+   "leer": "Perú impide producir 140 toneladas de cocaína al destruir 15.000 hectáreas de coca en 2026. Lima, 24 dic (EFE).- Un total de 15.426 hectáreas de cultivos ilegales de hoja de coca, materia prima para elaborar cocaína, fueron destruidas en Perú, el segundo productor mundial de cocaína, en el transcurso de 2026, según anunció este jueves el Ministerio del Interior al detallar que de esta.",
    "fuente": "infobae.com",
-   "t": 1798134004000
+   "t": 1798152389000
   },
   {
    "tema": "actualidad",
-   "titulo": "Una explosión en la cocina de un restaurante dejó cuatro heridos, en la vía entre Cali y Yumbo: esto se sabe",
-   "bajada": "El estallido se produjo en un horno de gas junto a una estación de servicio, según confirmaron los equipos de socorro que atendieron la emergencia.",
-   "leer": "Una explosión en la cocina de un restaurante dejó cuatro heridos, en la vía entre Cali y Yumbo: esto se sabe. El estallido se produjo en un horno de gas junto a una estación de servicio, según confirmaron los equipos de socorro que atendieron la emergencia.",
+   "titulo": "Terremoto del 10 de agosto: 596 familias damnificadas podrán acceder a vivienda de interés social, conozca el listado de beneficiarios",
+   "bajada": "La primera fase del programa incluye hogares de Risaralda y Valle del Cauca, mientras la cartera revisa postulaciones pendientes y amplía la oferta de proyectos VIS y VIP.",
+   "leer": "Terremoto del 10 de agosto: 596 familias damnificadas podrán acceder a vivienda de interés social, conozca el listado de beneficiarios. La primera fase del programa incluye hogares de Risaralda y Valle del Cauca, mientras la cartera revisa postulaciones pendientes y amplía la oferta de proyectos VIS y VIP.",
    "fuente": "infobae.com",
-   "t": 1798133996000
+   "t": 1798152386000
+  },
+  {
+   "tema": "actualidad",
+   "titulo": "Faustino Oro rompió el silencio tras la rectificación de los premios Olimpia: qué hará con su distinción",
+   "bajada": "El ajedrecista de 13 años publicó un comunicado; su reflexión sobre lo sucedido y el mensaje al deporte argentino.",
+   "leer": "Faustino Oro rompió el silencio tras la rectificación de los premios Olimpia: qué hará con su distinción. El ajedrecista de 13 años publicó un comunicado; su reflexión sobre lo sucedido y el mensaje al deporte argentino.",
+   "fuente": "lanacion.com.ar",
+   "t": 1798152127000
   },
   {
    "tema": "fútbol",
-   "titulo": "Por qué a Robinho le permitieron salir de la cárcel en Brasil",
-   "bajada": "El ex delantero brasileño accedió a su primera salida temporal tras dos años y nueve meses detenido.",
-   "leer": "Por qué a Robinho le permitieron salir de la cárcel en Brasil. El ex delantero brasileño accedió a su primera salida temporal tras dos años y nueve meses detenido.",
+   "titulo": "Faustino Oro dona su Olimpia de Oro: el descargo",
+   "bajada": "El joven ajedrecista, luego de la polémica alrededor de los premios al deporte, hizo un anuncio concreto. \"Valoro el reconocimiento de mis pares\", dijo.",
+   "leer": "Faustino Oro dona su Olimpia de Oro: el descargo. El joven ajedrecista, luego de la polémica alrededor de los premios al deporte, hizo un anuncio concreto. \"Valoro el reconocimiento de mis pares\", dijo.",
    "fuente": "ole.com.ar",
-   "t": 1798133757000
-  },
-  {
-   "tema": "actualidad",
-   "titulo": "El mensaje de Meloni a los italianos para esta Navidad: “Valorar lo que realmente importa”",
-   "bajada": "La primera ministra italiana envió un mensaje a la nación a través de sus redes sociales para estas fiestas.",
-   "leer": "El mensaje de Meloni a los italianos para esta Navidad: “Valorar lo que realmente importa”. La primera ministra italiana envió un mensaje a la nación a través de sus redes sociales para estas fiestas.",
-   "fuente": "lanacion.com.ar",
-   "t": 1798133400000
+   "t": 1798151024000
   },
   {
    "tema": "fútbol",
-   "titulo": "El tierno momento de Santi Beltrán con un hincha en la playa: lindo dibujo y una foto",
-   "bajada": "El arquero de River no pasa desapercibido en la Costa argentina: un fanático se le acercó y le regaló algo que le había hecho a mano. Después, se sacaron una foto.",
-   "leer": "El tierno momento de Santi Beltrán con un hincha en la playa: lindo dibujo y una foto. El arquero de River no pasa desapercibido en la Costa argentina: un fanático se le acercó y le regaló algo que le había hecho a mano. Después, se sacaron una foto.",
+   "titulo": "Los hinchas votaron: quién fue el MVP de River en el año",
+   "bajada": "Con más de 14 mil votos, los fanáticos eligieron en Olé al jugador más destacado de 2026. ¿Una pista? Arrasó con los clics...",
+   "leer": "Los hinchas votaron: quién fue el MVP de River en el año. Con más de 14 mil votos, los fanáticos eligieron en Olé al jugador más destacado de 2026. ¿Una pista? Arrasó con los clics...",
    "fuente": "ole.com.ar",
-   "t": 1798133292000
+   "t": 1798150666000
   },
   {
    "tema": "actualidad",
-   "titulo": "Elsa Pataky, referente fitness: “A los 50 ganás en madurez, pero perdés en vitalidad”",
-   "bajada": "Nacida en España, la actriz y referencia del mundo de la bienestar expresó cómo es vivir en Australia y de qué manera encara la longevidad.",
-   "leer": "Elsa Pataky, referente fitness: “A los 50 ganás en madurez, pero perdés en vitalidad”. Nacida en España, la actriz y referencia del mundo de la bienestar expresó cómo es vivir en Australia y de qué manera encara la longevidad.",
+   "titulo": "Frank Darío Kudelka volvió a Talleres tras ocho años, en medio de la polémica por la salida de Omar De Felippe",
+   "bajada": "El entrenador de 65 años, que llevó al conjunto cordobés del Federal A a Primera División, fue oficializado este jueves.",
+   "leer": "Frank Darío Kudelka volvió a Talleres tras ocho años, en medio de la polémica por la salida de Omar De Felippe. El entrenador de 65 años, que llevó al conjunto cordobés del Federal A a Primera División, fue oficializado este jueves.",
    "fuente": "lanacion.com.ar",
-   "t": 1798133218000
+   "t": 1798150436000
+  },
+  {
+   "tema": "fútbol",
+   "titulo": "Mundial: Paredes, entre los 100 mejores del planeta y el único de Argentina",
+   "bajada": "The Guardian publicó su ranking de 2026 y el capitán de Boca quedó en el puesto 74. Como si fuera poco, es el futbolista mejor ubicado que juega en Sudamérica. Mirá...",
+   "leer": "Mundial: Paredes, entre los 100 mejores del planeta y el único de Argentina. The Guardian publicó su ranking de 2026 y el capitán de Boca quedó en el puesto 74. Como si fuera poco, es el futbolista mejor ubicado que juega en Sudamérica. Mirá...",
+   "fuente": "ole.com.ar",
+   "t": 1798150201000
+  },
+  {
+   "tema": "clima",
+   "titulo": "Navidad bajo alerta amarilla en San Nicolás por tormentas",
+   "bajada": "",
+   "leer": "Navidad bajo alerta amarilla en San Nicolás por tormentas.",
+   "fuente": "Opinando San Nicolás",
+   "t": 1798149960000
   },
   {
    "tema": "actualidad",
-   "titulo": "Dueña de un food truck desde hace 12 años, sobre las redadas del ICE en California: “Trabajando aquí nunca había visto un diciembre tan pobre”",
-   "bajada": "Las redadas del ICE en Modesto coinciden con ventas hasta 90% menores en Crows Landing Road, según comerciantes. La ciudad y el condado aprobaron límites.",
-   "leer": "Dueña de un food truck desde hace 12 años, sobre las redadas del ICE en California: “Trabajando aquí nunca había visto un diciembre tan pobre”. Las redadas del ICE en Modesto coinciden con ventas hasta 90% menores en Crows Landing Road, según comerciantes. La ciudad y el condado aprobaron límites.",
+   "titulo": "Las condiciones de la ley federal que impulsa María Elvira Salazar para regularizar a inmigrantes de larga data en EE.UU",
+   "bajada": "La Ley Dignidad (H.R. 4393) de María Elvira Salazar daría estatus legal a indocumentados de larga data: quién podría acceder, qué ofrece y su estado.",
+   "leer": "Las condiciones de la ley federal que impulsa María Elvira Salazar para regularizar a inmigrantes de larga data en EE.UU. La Ley Dignidad (H.R. 4393) de María Elvira Salazar daría estatus legal a indocumentados de larga data: quién podría acceder, qué ofrece y su estado.",
    "fuente": "lanacion.com.ar",
-   "t": 1798133206000
+   "t": 1798149600000
+  },
+  {
+   "tema": "fútbol",
+   "titulo": "La Conmebol dio a conocer la impactante suma de dinero que obtuvo Boca Juniors por ganar la Copa Sudamericana",
+   "bajada": "",
+   "leer": "La Conmebol dio a conocer la impactante suma de dinero que obtuvo Boca Juniors por ganar la Copa Sudamericana.",
+   "fuente": "Infobae",
+   "t": 1798148760000
+  },
+  {
+   "tema": "actualidad",
+   "titulo": "Cerró una empresa textil que abastecía a reconocidas marcas y despidió a todos sus empleados",
+   "bajada": "La mayoría de los operarios que se quedaron sin trabajo cuentan con más de 20 años de antigüedad en la fábrica. ﻿Desde la Asociación Obrera Textil señalaron que la firma venía en caída libre y atribuyeron el cierre a la crisis del sector y a la apertura de importaciones.",
+   "leer": "Cerró una empresa textil que abastecía a reconocidas marcas y despidió a todos sus empleados. La mayoría de los operarios que se quedaron sin trabajo cuentan con más de 20 años de antigüedad en la fábrica. ﻿Desde la Asociación Obrera Textil señalaron que la firma venía en caída libre y atribuyeron el cierre a la crisis del sector y a la apertura de importaciones.",
+   "fuente": "clarin.com",
+   "t": 1798147689000
+  },
+  {
+   "tema": "actualidad",
+   "titulo": "Un cisne rehabilitado que había sufrido problemas de salud a causa de un anzuelo regresó a la naturaleza y se reencontró con su familia: \"Un desenlace maravilloso\"",
+   "bajada": "El ave silvestre volvió a su hábitat natural tras recuperarse en un hospital veterinario. Ocurrió en Australia.",
+   "leer": "Un cisne rehabilitado que había sufrido problemas de salud a causa de un anzuelo regresó a la naturaleza y se reencontró con su familia: \"Un desenlace maravilloso\". El ave silvestre volvió a su hábitat natural tras recuperarse en un hospital veterinario. Ocurrió en Australia.",
+   "fuente": "clarin.com",
+   "t": 1798147512000
+  },
+  {
+   "tema": "recitales",
+   "titulo": "Lebón y Aznar anunciaron nueva presentación de Serú Girán para marzo",
+   "bajada": "",
+   "leer": "Lebón y Aznar anunciaron nueva presentación de Serú Girán para marzo.",
+   "fuente": "BHInfo",
+   "t": 1798147476000
+  },
+  {
+   "tema": "actualidad",
+   "titulo": "Faustino Oro no se quedará con el Olimpia de Oro y lo donará después del destrato recibido: \"Quizás algún día pueda escuchar el aplauso de los deportistas\"",
+   "bajada": "El gran maestro de ajedrez le dará el premio a Torre Blanca, donde comenzó su formación. No lo premiaron el lunes en la ceremonia y recién anunciaron el miércoles que también había sido elegido. El papelón revolucionó el clima en el deporte argentino.",
+   "leer": "Faustino Oro no se quedará con el Olimpia de Oro y lo donará después del destrato recibido: \"Quizás algún día pueda escuchar el aplauso de los deportistas\". El gran maestro de ajedrez le dará el premio a Torre Blanca, donde comenzó su formación. No lo premiaron el lunes en la ceremonia y recién anunciaron el miércoles que también había sido elegido. El papelón revolucionó el clima en el deporte argentino.",
+   "fuente": "clarin.com",
+   "t": 1798147293000
   },
   {
    "tema": "economía",
-   "titulo": "Canasta navideña 2026: subió 21%, cuánto cuesta y qué productos bajaron de precio",
-   "bajada": "Preparar la mesa de las fiestas será más caro que el año pasado, aunque algunos alimentos y bebidas pueden dar una sorpresa al momento de comprar.",
-   "leer": "Canasta navideña 2026: subió 21%, cuánto cuesta y qué productos bajaron de precio. Preparar la mesa de las fiestas será más caro que el año pasado, aunque algunos alimentos y bebidas pueden dar una sorpresa al momento de comprar.",
+   "titulo": "Industria: solo una rama logró crecer en los tres años de la gestión Milei, ¿cuál es el desafío de cara a 2027?",
+   "bajada": "Un informe privado marcó las distintas velocidades que muestran los distintos sectores de la economía y la necesidad de ampliar el crecimiento más allá de los rubros traccionados por las exportaciones.",
+   "leer": "Un informe privado marcó las distintas velocidades que muestran los distintos sectores de la economía y la necesidad de ampliar el crecimiento más allá de los rubros traccionados por las exportaciones.",
    "fuente": "ambito.com",
-   "t": 1798133100000
+   "t": 1798146360000
   },
   {
    "tema": "fútbol",
-   "titulo": "Boca, por Tiago Palacios: ¿para qué lo quiere el Vasco si ya tiene a Aranda y a Velasco?",
-   "bajada": "El Xeneize ya ofertó por el 10 de Estudiantes, pero su posible llegada también abre un interrogante futbolístico, que tiene una explicación.",
-   "leer": "El Xeneize ya ofertó por el 10 de Estudiantes, pero su posible llegada también abre un interrogante futbolístico, que tiene una explicación.",
-   "fuente": "ole.com.ar",
-   "t": 1798132559000
-  },
-  {
-   "tema": "fútbol",
-   "titulo": "Gustavo Álvarez habló por primera vez como DT de Independiente y fijó objetivos: \"Voy a...\"",
+   "titulo": "Crece la ilusión por la vuelta de Tagliafico a Independiente: \"Estamos avanzando...\"",
    "bajada": "",
-   "leer": "Gustavo Álvarez habló por primera vez como DT de Independiente y fijó objetivos: \"Voy a...\".",
+   "leer": "Crece la ilusión por la vuelta de Tagliafico a Independiente: \"Estamos avanzando...\".",
+   "fuente": "Olé",
+   "t": 1798144748000
+  },
+  {
+   "tema": "el mundo",
+   "titulo": "La crisis por el costo de vida se agrava en Irán, un año después de las protestas y en medio de la guerra",
+   "bajada": "La profunda depreciación del rial y una inflación cercana al 80% pulverizaron el poder adquisitivo de millones de ciudadanos en la República Islámica. Con alimentos esenciales que duplicaron o triplicaron sus valores, los ingresos básicos cayeron al equivalente de 70 dólares mensuales pese a los ajustes oficiales.",
+   "leer": "La crisis por el costo de vida se agrava en Irán, un año después de las protestas y en medio de la guerra. La profunda depreciación del rial y una inflación cercana al 80% pulverizaron el poder adquisitivo de millones de ciudadanos en la República Islámica. Con alimentos esenciales que duplicaron o triplicaron sus valores, los ingresos básicos cayeron al equivalente de 70 dólares mensuales pese a los ajustes oficiales.",
+   "fuente": "clarin.com",
+   "t": 1798142413000
+  },
+  {
+   "tema": "economía",
+   "titulo": "Plazo fijo en diciembre: qué banco paga hasta 24,15% TNA y cómo quedan los grandes",
+   "bajada": "Las tasas de interés presentan diferencias importantes entre las entidades financieras. Comparar las ofertas puede ayudar a conseguir una mayor ganancia con los ahorros.",
+   "leer": "Plazo fijo en diciembre: qué banco paga hasta 24,15% TNA y cómo quedan los grandes. Las tasas de interés presentan diferencias importantes entre las entidades financieras. Comparar las ofertas puede ayudar a conseguir una mayor ganancia con los ahorros.",
+   "fuente": "ambito.com",
+   "t": 1798142400000
+  },
+  {
+   "tema": "fútbol",
+   "titulo": "Los refuerzos que ya estaban en Racing y Guillermo los tendrá para 2027",
+   "bajada": "",
+   "leer": "Los refuerzos que ya estaban en Racing y Guillermo los tendrá para 2027.",
    "fuente": "TyC Sports",
-   "t": 1798132174000
+   "t": 1798142200000
   },
   {
-   "tema": "economía",
-   "titulo": "Salarios: Aceiteros acordó en paritaria un sueldo mínimo de $2,9 millones",
-   "bajada": "El gremio selló las paritarias del 2027. El haber inicial (peón) será de $2.854.992 en enero de 2027 y de $2.936.563 en marzo de 2027. En abril se efectuará una revisión del acuerdo.",
-   "leer": "Salarios: Aceiteros acordó en paritaria un sueldo mínimo de $2,9 millones. El gremio selló las paritarias del 2027. El haber inicial (peón) será de $2.854.992 en enero de 2027 y de $2.936.563 en marzo de 2027. En abril se efectuará una revisión del acuerdo.",
-   "fuente": "ambito.com",
-   "t": 1798132020000
+   "tema": "política",
+   "titulo": "Dos provincias denunciaron a Nación por los reiterados cortes de luz: \"Pedimos una auditoría\"",
+   "bajada": "El gobernador de Jujuy posteó en sus redes sociales un mensaje en el que anunció el reclamo en conjunto con el mandatario de Salta, tras un nuevo apagón en el NOA. Además de esas provincias, los ciudadanos de Tucumán, Catamarca y Santiago del Estero también sufrieron cortes.",
+   "leer": "Dos provincias denunciaron a Nación por los reiterados cortes de luz: \"Pedimos una auditoría\". El gobernador de Jujuy posteó en sus redes sociales un mensaje en el que anunció el reclamo en conjunto con el mandatario de Salta, tras un nuevo apagón en el NOA. Además de esas provincias, los ciudadanos de Tucumán, Catamarca y Santiago del Estero también sufrieron cortes.",
+   "fuente": "clarin.com",
+   "t": 1798141867000
+  },
+  {
+   "tema": "deportes",
+   "titulo": "Gustavo Álvarez fue presentado en Independiente: firmó hasta diciembre de 2027 y anticipó cómo quiere armar el plantel",
+   "bajada": "Acompañado por el presidente Luciano Nakis, el director técnico fue presentado formalmente en el estadio Libertadores de América-Ricardo Enrique Bochini. Durante el acto, remarcó que su prioridad consistirá en enfocarse partido a partido y promover juveniles de las divisiones inferiores.",
+   "leer": "Gustavo Álvarez fue presentado en Independiente: firmó hasta diciembre de 2027 y anticipó cómo quiere armar el plantel. Acompañado por el presidente Luciano Nakis, el director técnico fue presentado formalmente en el estadio Libertadores de América-Ricardo Enrique Bochini. Durante el acto, remarcó que su prioridad consistirá en enfocarse partido a partido y promover juveniles de las divisiones inferiores.",
+   "fuente": "clarin.com",
+   "t": 1798141503000
   },
   {
    "tema": "fútbol",
-   "titulo": "River Plate recibió dos suspensiones por las expulsiones ante Belgrano",
+   "titulo": "De debatirse entre Estudiantes y Racing a iniciar negociaciones con un equipo europeo",
    "bajada": "",
-   "leer": "River Plate recibió dos suspensiones por las expulsiones ante Belgrano.",
-   "fuente": "LA17",
-   "t": 1798131600000
+   "leer": "De debatirse entre Estudiantes y Racing a iniciar negociaciones con un equipo europeo.",
+   "fuente": "Infocielo",
+   "t": 1798141057000
   },
   {
-   "tema": "actualidad",
-   "titulo": "Lubrax factura 517 millones de dólares gracias a alianzas con montadoras en Latinoamérica",
-   "bajada": "La marca de lubricantes tuvo un 14,5% más de ingresos que en 2025. Fue clave el volumen comercializado a las automotrices.",
-   "leer": "Lubrax factura 517 millones de dólares gracias a alianzas con montadoras en Latinoamérica. La marca de lubricantes tuvo un 14,5% más de ingresos que en 2025. Fue clave el volumen comercializado a las automotrices.",
+   "tema": "el mundo",
+   "titulo": "Un estudio estimó el estremecedor número de muertos que dejó el doble terremoto de junio en Venezuela",
+   "bajada": "La cifra es cinco veces más alta que la reportada por el gobierno de Delcy Rodríguez. Los sismos consecutivos de magnitud 7,2 y 7,5 azotaron el norte del país.",
+   "leer": "Un estudio estimó el estremecedor número de muertos que dejó el doble terremoto de junio en Venezuela. La cifra es cinco veces más alta que la reportada por el gobierno de Delcy Rodríguez. Los sismos consecutivos de magnitud 7,2 y 7,5 azotaron el norte del país.",
    "fuente": "clarin.com",
-   "t": 1798131026000
+   "t": 1798139875000
   },
   {
-   "tema": "actualidad",
-   "titulo": "Insólito accidente en Palermo: una pileta cayó desde un tercer piso de un edificio e hirió en la cabeza a un vecino",
-   "bajada": "La estructura de fibra de vidrio se desprendió de un sistema de sogas y roldanas mientras la bajaban en Costa Rica y Dorrego. La víctima, de 60 años, recibió el impacto directo en la cabeza desde más de seis metros de altura y el SAME la atendió.",
-   "leer": "Insólito accidente en Palermo: una pileta cayó desde un tercer piso de un edificio e hirió en la cabeza a un vecino. La estructura de fibra de vidrio se desprendió de un sistema de sogas y roldanas mientras la bajaban en Costa Rica y Dorrego. La víctima, de 60 años, recibió el impacto directo en la cabeza desde más de seis metros de altura y el SAME la atendió.",
-   "fuente": "clarin.com",
-   "t": 1798130886000
+   "tema": "fútbol",
+   "titulo": "Avellaneda, renovada: Racing e Independiente encienden su ilusión con Barros Schelotto y Álvarez",
+   "bajada": "",
+   "leer": "Avellaneda, renovada: Racing e Independiente encienden su ilusión con Barros Schelotto y Álvarez.",
+   "fuente": "Cadena 3 Argentina",
+   "t": 1798139250000
   },
   {
-   "tema": "actualidad",
-   "titulo": "La psicología dice que las personas que se sienten incómodas al abrir regalos delante de otros a menudo aprendieron desde temprana edad que sus reacciones estaban siendo observadas",
-   "bajada": "La psicología explica por qué algunas personas se sienten incómodas al abrir regalos delante de los demás.",
-   "leer": "La psicología dice que las personas que se sienten incómodas al abrir regalos delante de otros a menudo aprendieron desde temprana edad que sus reacciones estaban siendo observadas. La psicología explica por qué algunas personas se sienten incómodas al abrir regalos delante de los demás.",
+   "tema": "fútbol",
+   "titulo": "Marcelo Culotta: “Estoy fuerte para poder seguir en San Lorenzo pero…”",
+   "bajada": "",
+   "leer": "Marcelo Culotta: “Estoy fuerte para poder seguir en San Lorenzo pero…”.",
+   "fuente": "Mundo Azulgrana",
+   "t": 1798138817000
+  },
+  {
+   "tema": "política",
+   "titulo": "En un mensaje de Navidad, Andy Burnham reivindicó la autodeterminación de los isleños en Malvinas: “Sus islas seguirán siendo británicas el tiempo que ustedes quieran”",
+   "bajada": "El primer ministro británico grabó desde Londres un video que replicó la administración de las Islas Malvinas en la víspera de Nochebuena. Dijo que fue un año difícil y prometió nueva infraestructura para el archipiélago y \"un puerto nuevo en Puerto Argentino\".",
+   "leer": "En un mensaje de Navidad, Andy Burnham reivindicó la autodeterminación de los isleños en Malvinas: “Sus islas seguirán siendo británicas el tiempo que ustedes quieran”. El primer ministro británico grabó desde Londres un video que replicó la administración de las Islas Malvinas en la víspera de Nochebuena. Dijo que fue un año difícil y prometió nueva infraestructura para el archipiélago y \"un puerto nuevo en Puerto Argentino\".",
    "fuente": "clarin.com",
-   "t": 1798130155000
+   "t": 1798137430000
+  },
+  {
+   "tema": "deportes",
+   "titulo": "Christian Horner a Ferrari: los detalles de la negociación y la condición innegociable del exjefe de Red Bull",
+   "bajada": "El británico negocia su llegada a Maranello con la condición de tener autonomía total para reestructurar el área técnica y las decisiones estratégicas. La resolución se postergaría para enero, mientras la conducción analiza también alternativas como Massimo Rivola o Antonello Coletta.",
+   "leer": "Christian Horner a Ferrari: los detalles de la negociación y la condición innegociable del exjefe de Red Bull. El británico negocia su llegada a Maranello con la condición de tener autonomía total para reestructurar el área técnica y las decisiones estratégicas. La resolución se postergaría para enero, mientras la conducción analiza también alternativas como Massimo Rivola o Antonello Coletta.",
+   "fuente": "clarin.com",
+   "t": 1798136936000
+  },
+  {
+   "tema": "deportes",
+   "titulo": "El mal trago de Mastantuono en Italia: disconformidad con sus minutos y una posible salida anticipada de Fiorentina",
+   "bajada": "La dirigencia de la institución italiana se comunicará con Real Madrid para evaluar una posible interrupción anticipada de la cesión. El ex River de 19 años manifestó su disconformidad por la pérdida de minutos y el rol táctico que ocupa en el equipo.",
+   "leer": "El mal trago de Mastantuono en Italia: disconformidad con sus minutos y una posible salida anticipada de Fiorentina. La dirigencia de la institución italiana se comunicará con Real Madrid para evaluar una posible interrupción anticipada de la cesión. El ex River de 19 años manifestó su disconformidad por la pérdida de minutos y el rol táctico que ocupa en el equipo.",
+   "fuente": "clarin.com",
+   "t": 1798136429000
+  },
+  {
+   "tema": "política",
+   "titulo": "Chile envió una nota diplomática a la Argentina por los ejercicios de Gendarmería en Campos de Hielo Sur",
+   "bajada": "Una incursión sin previo aviso de la fuerza federal en una zona sin delimitar causó malestar en el país vecino. La Cancillería chilena manifestó formalmente su posición y se movilizaron fuerzas de seguridad cerca del área.",
+   "leer": "Chile envió una nota diplomática a la Argentina por los ejercicios de Gendarmería en Campos de Hielo Sur. Una incursión sin previo aviso de la fuerza federal en una zona sin delimitar causó malestar en el país vecino. La Cancillería chilena manifestó formalmente su posición y se movilizaron fuerzas de seguridad cerca del área.",
+   "fuente": "clarin.com",
+   "t": 1798134742000
+  },
+  {
+   "tema": "fútbol",
+   "titulo": "Las cuatro piezas de River que Matías Biscay se lleva a Huracán",
+   "bajada": "",
+   "leer": "Las cuatro piezas de River que Matías Biscay se lleva a Huracán.",
+   "fuente": "TyC Sports",
+   "t": 1798134331000
+  },
+  {
+   "tema": "economía",
+   "titulo": "Por pagos al FMI y a bonistas, el Gobierno usará el equivalente al 10% de las reservas brutas",
+   "bajada": "Hoy se pagaron US$ 330 millones al Fondo Monetario Internacional. Y el 9 de enero habrá que pagar bonos por US$ 4.400 millones. El Tesoro dijo que comprará US$ 1.800 millones al BCRA.",
+   "leer": "Por pagos al FMI y a bonistas, el Gobierno usará el equivalente al 10% de las reservas brutas. Hoy se pagaron US$ 330 millones al Fondo Monetario Internacional. Y el 9 de enero habrá que pagar bonos por US$ 4.400 millones. El Tesoro dijo que comprará US$ 1.800 millones al BCRA.",
+   "fuente": "clarin.com",
+   "t": 1798131625000
+  },
+  {
+   "tema": "música",
+   "titulo": "Lalo Mir y José Palazzo estrenaron “Camino al Cosquín Rock 2027”",
+   "bajada": "",
+   "leer": "Lalo Mir y José Palazzo estrenaron “Camino al Cosquín Rock 2027”.",
+   "fuente": "ANDigital",
+   "t": 1798130007000
   },
   {
    "tema": "fútbol",
@@ -154,14 +290,6 @@
    "t": 1798128540000
   },
   {
-   "tema": "fútbol",
-   "titulo": "Los refuerzos que ya estaban en Racing y Guillermo los tendrá para 2027",
-   "bajada": "",
-   "leer": "Los refuerzos que ya estaban en Racing y Guillermo los tendrá para 2027.",
-   "fuente": "TyC Sports",
-   "t": 1798128263000
-  },
-  {
    "tema": "música",
    "titulo": "Los imperdibles para celebrar las fiestas en la Ciudad más linda del mundo",
    "bajada": "",
@@ -170,60 +298,36 @@
    "t": 1798126918000
   },
   {
-   "tema": "el mundo",
-   "titulo": "El grupo terrorista Hamas acusó al presidente Milei de \"decadencia moral\" por llamar \"neonazis\" a los palestinos",
-   "bajada": "El movimiento islamista repudió los dichos del mandatario argentino, a quien acusó de una decadencia moral tras calificar a la población palestina de neonazi. El portavoz Hazem Qasem consideró que tales expresiones configuran una retórica racista orientada a justificar crímenes atroces y persecución.",
-   "leer": "El grupo terrorista Hamas acusó al presidente Milei de \"decadencia moral\" por llamar \"neonazis\" a los palestinos. El movimiento islamista repudió los dichos del mandatario argentino, a quien acusó de una decadencia moral tras calificar a la población palestina de neonazi. El portavoz Hazem Qasem consideró que tales expresiones configuran una retórica racista orientada a justificar crímenes atroces y persecución.",
+   "tema": "sociedad",
+   "titulo": "El río Paraguay superó un récord histórico en Clorinda: el esfuerzo de la gente para reforzar las barreras y frenar las filtraciones",
+   "bajada": "La crecida batió la marca de 1983. Las otras ciudades que siguen en alerta por las crecidas de los ríos.",
+   "leer": "El río Paraguay superó un récord histórico en Clorinda: el esfuerzo de la gente para reforzar las barreras y frenar las filtraciones. La crecida batió la marca de 1983. Las otras ciudades que siguen en alerta por las crecidas de los ríos.",
    "fuente": "clarin.com",
-   "t": 1798124372000
+   "t": 1798126903000
   },
   {
-   "tema": "fútbol",
-   "titulo": "Crece la ilusión por la vuelta de Tagliafico a Independiente: \"Estamos avanzando...\"",
-   "bajada": "",
-   "leer": "Crece la ilusión por la vuelta de Tagliafico a Independiente: \"Estamos avanzando...\".",
-   "fuente": "Olé",
-   "t": 1798123686000
-  },
-  {
-   "tema": "recitales",
-   "titulo": "Boy With Apple llega por primera vez a Argentina en 2027",
-   "bajada": "",
-   "leer": "Boy With Apple llega por primera vez a Argentina en 2027.",
-   "fuente": "No Son Horas",
-   "t": 1798123479000
-  },
-  {
-   "tema": "fútbol",
-   "titulo": "Guillermo Barros Schelotto asumió como nuevo técnico de Racing de Avellaneda",
-   "bajada": "",
-   "leer": "Guillermo Barros Schelotto asumió como nuevo técnico de Racing de Avellaneda.",
-   "fuente": "Diario Democracia",
-   "t": 1798121033000
-  },
-  {
-   "tema": "el mundo",
-   "titulo": "Transición en España: \"Remigrar\", el término que Vox puso de moda",
-   "bajada": "El concepto extremista surgido en Europa busca instalarse en la agenda política española como una exigencia central del partido de ultraderecha para apoyar la investidura de Alberto Núñez Feijóo.",
-   "leer": "Transición en España: \"Remigrar\", el término que Vox puso de moda. El concepto extremista surgido en Europa busca instalarse en la agenda política española como una exigencia central del partido de ultraderecha para apoyar la investidura de Alberto Núñez Feijóo.",
+   "tema": "economía",
+   "titulo": "Por la caída de la actividad, los gobernadores reforzaron los ingresos por el impuesto inmobiliario para mantener sus cuentas",
+   "bajada": "Las provincias recaudaron menos este año por Ingresos Brutos, un impuesto ligado a la marcha de la economía. Para compensar, ganaron peso los tributos que gravan el patrimonio. Hubo menos aportes de Nación a las arcas provinciales.",
+   "leer": "Por la caída de la actividad, los gobernadores reforzaron los ingresos por el impuesto inmobiliario para mantener sus cuentas. Las provincias recaudaron menos este año por Ingresos Brutos, un impuesto ligado a la marcha de la economía. Para compensar, ganaron peso los tributos que gravan el patrimonio. Hubo menos aportes de Nación a las arcas provinciales.",
    "fuente": "clarin.com",
-   "t": 1798120809000
+   "t": 1798126017000
   },
   {
-   "tema": "política",
-   "titulo": "El costo de la política municipal: casi $ 30 millones por mes por concejal y diferencias de hasta 56 veces entre ciudades",
-   "bajada": "Un informe de la Fundación Libertad relevó los presupuestos de los concejos deliberantes de 73 municipios del país, que en 2026 destinaron partidas por más de $449.000 millones a sus legislaturas. Río Gallegos, Formosa y Ushuaia encabezan el ranking de costo.",
-   "leer": "El costo de la política municipal: casi $ 30 millones por mes por concejal y diferencias de hasta 56 veces entre ciudades. Un informe de la Fundación Libertad relevó los presupuestos de los concejos deliberantes de 73 municipios del país, que en 2026 destinaron partidas por más de $449.000 millones a sus legislaturas. Río Gallegos, Formosa y Ushuaia encabezan el ranking de costo.",
+   "tema": "espectáculos",
+   "titulo": "En YouTube, Milei y Rosemblat tuvieron más convocatoria que la despedida de Messi, pero no pudieron con Nico Occhiato",
+   "bajada": "La entrevista en Gelatina se ubicó entre las transmisiones más vistas del streaming argentino en 2026 y quedó en el segundo puesto del ranking anual. El mano a mano desde la Casa Rosada duró más de dos horas y tuvo cruces por la economía, la política y Lali Espósito.",
+   "leer": "En YouTube, Milei y Rosemblat tuvieron más convocatoria que la despedida de Messi, pero no pudieron con Nico Occhiato. La entrevista en Gelatina se ubicó entre las transmisiones más vistas del streaming argentino en 2026 y quedó en el segundo puesto del ranking anual. El mano a mano desde la Casa Rosada duró más de dos horas y tuvo cruces por la economía, la política y Lali Espósito.",
    "fuente": "clarin.com",
-   "t": 1798120495000
+   "t": 1798123385000
   },
   {
-   "tema": "política",
-   "titulo": "Una nueva encuesta midió a 20 políticos top: seis terminaron con récord de imagen negativa",
-   "bajada": "Es el último estudio nacional de la Universidad de San Andrés. Evaluó a siete dirigentes del oficialismo y 13 de la oposición. Quién fue la única con un rechazo menor al 50%.",
-   "leer": "Una nueva encuesta midió a 20 políticos top: seis terminaron con récord de imagen negativa. Es el último estudio nacional de la Universidad de San Andrés. Evaluó a siete dirigentes del oficialismo y 13 de la oposición. Quién fue la única con un rechazo menor al 50%.",
+   "tema": "economía",
+   "titulo": "Después de un reclamo del gremio, el BCRA dio asueto para el 31 de diciembre y no abrirán los bancos",
+   "bajada": "Este jueves las sucursales tienen atención al público con horarios reducidos. El próximo jueves no habrá actividad. El directorio del organismo oficializó la disposición mediante una comunicación formal dirigida a todo el sistema financiero y cambiario.",
+   "leer": "Después de un reclamo del gremio, el BCRA dio asueto para el 31 de diciembre y no abrirán los bancos. Este jueves las sucursales tienen atención al público con horarios reducidos. El próximo jueves no habrá actividad. El directorio del organismo oficializó la disposición mediante una comunicación formal dirigida a todo el sistema financiero y cambiario.",
    "fuente": "clarin.com",
-   "t": 1798118890000
+   "t": 1798121273000
   },
   {
    "tema": "fútbol",
@@ -242,52 +346,12 @@
    "t": 1798117832000
   },
   {
-   "tema": "deportes",
-   "titulo": "Dolor en el deporte argentino: murió a los 27 años Georgina Melatini, referente del surf adaptado",
-   "bajada": "Compitió al más alto nivel internacional y cosechó podios en dos Mundiales. Impulsó espacios formativos como el proyecto Santa Surf y la primera academia municipal del país en Santa Clara del Mar.",
-   "leer": "Dolor en el deporte argentino: murió a los 27 años Georgina Melatini, referente del surf adaptado. Compitió al más alto nivel internacional y cosechó podios en dos Mundiales. Impulsó espacios formativos como el proyecto Santa Surf y la primera academia municipal del país en Santa Clara del Mar.",
-   "fuente": "clarin.com",
-   "t": 1798117565000
-  },
-  {
-   "tema": "sociedad",
-   "titulo": "Científicos celebran que la inyección experimental ARO-MAPT bajó 73% la tau en voluntarios sanos y ya se prueba en Alzheimer",
-   "bajada": "ARO-MAPT (también conocido como ARO-MAPT-SC) es un tratamiento experimental de administración subcutánea, desarrollado por Arrowhead Pharmaceuticals, que emplea tecnología de silenciamiento génico para reducir los niveles de proteína tau en el cerebro.",
-   "leer": "Científicos celebran que la inyección experimental ARO-MAPT bajó 73% la tau en voluntarios sanos y ya se prueba en Alzheimer. ARO-MAPT (también conocido como ARO-MAPT-SC) es un tratamiento experimental de administración subcutánea, desarrollado por Arrowhead Pharmaceuticals, que emplea tecnología de silenciamiento génico para reducir los niveles de proteína tau en el cerebro.",
-   "fuente": "clarin.com",
-   "t": 1798117080000
-  },
-  {
-   "tema": "fútbol",
-   "titulo": "El semáforo del mercado de pases de Boca",
-   "bajada": "",
-   "leer": "El semáforo del mercado de pases de Boca.",
-   "fuente": "TyC Sports",
-   "t": 1798117062000
-  },
-  {
-   "tema": "política",
-   "titulo": "Las extrañas conexiones en el intento de robo al auto del juez Rosatti: la Cámara del Crimen rechazó excarcelar a los sospechosos",
-   "bajada": "El vehículo en el que se movían los detenidos estaba a nombre de un hombre vinculado a una causa narco de Santa Fe y los sospechosos se alojaron en el mismo lugar que el hombre que ya había tratado de abrir el vehículo del titular de la Corte Suprema.",
-   "leer": "Las extrañas conexiones en el intento de robo al auto del juez Rosatti: la Cámara del Crimen rechazó excarcelar a los sospechosos. El vehículo en el que se movían los detenidos estaba a nombre de un hombre vinculado a una causa narco de Santa Fe y los sospechosos se alojaron en el mismo lugar que el hombre que ya había tratado de abrir el vehículo del titular de la Corte Suprema.",
-   "fuente": "clarin.com",
-   "t": 1798116748000
-  },
-  {
    "tema": "tecnología",
    "titulo": "¿Se cayó Spotify hoy? La plataforma confirmó fallas este 24 de diciembre y las canciones se cortan",
    "bajada": "Spotify confirmó fallas este 24 de diciembre tras cortes de audio a los 8 segundos. Qué dicen los reportes oficiales y qué conviene hacer.",
    "leer": "Spotify confirmó fallas este 24 de diciembre tras cortes de audio a los 8 segundos. Qué dicen los reportes oficiales y qué conviene hacer.",
    "fuente": "clarin.com",
    "t": 1798115049000
-  },
-  {
-   "tema": "clima",
-   "titulo": "Dónde habrá tregua y dónde alerta por tormentas",
-   "bajada": "",
-   "leer": "Dónde habrá tregua y dónde alerta por tormentas.",
-   "fuente": "La Arena",
-   "t": 1798113741000
   },
   {
    "tema": "espectáculos",
@@ -298,60 +362,12 @@
    "t": 1798112943000
   },
   {
-   "tema": "economía",
-   "titulo": "Estados Unidos amplía sus exportaciones de harina de soja y aumenta la competencia para Argentina",
-   "bajada": "Estados Unidos alcanzó un récord, con 18,4 millones de toneladas, y proyecta elevar los embarques a 20,6 millones en el próximo ciclo. La expansión de la capacidad industrial y logística fortalece su presencia en mercados clave.",
-   "leer": "Estados Unidos amplía sus exportaciones de harina de soja y aumenta la competencia para Argentina. Estados Unidos alcanzó un récord, con 18,4 millones de toneladas, y proyecta elevar los embarques a 20,6 millones en el próximo ciclo. La expansión de la capacidad industrial y logística fortalece su presencia en mercados clave.",
-   "fuente": "clarin.com",
-   "t": 1798112387000
-  },
-  {
-   "tema": "economía",
-   "titulo": "Paritarias: la agroindustria y el gremio aceitero acordaron actualización salarial para 2027",
-   "bajada": "En principio se otorgará un 10% hasta junio en forma cuotificada. Y luego seguirá una revisión salarial que respete la inflación esperada.",
-   "leer": "Paritarias: la agroindustria y el gremio aceitero acordaron actualización salarial para 2027. En principio se otorgará un 10% hasta junio en forma cuotificada. Y luego seguirá una revisión salarial que respete la inflación esperada.",
-   "fuente": "clarin.com",
-   "t": 1798111809000
-  },
-  {
    "tema": "recitales",
    "titulo": "Alejandro Lerner celebra los 30 años de “Volver a empezar” con un show en el Arena Maipú",
    "bajada": "",
    "leer": "Alejandro Lerner celebra los 30 años de “Volver a empezar” con un show en el Arena Maipú.",
    "fuente": "MendoVoz",
    "t": 1798111045000
-  },
-  {
-   "tema": "economía",
-   "titulo": "\"El 2026 fue muy duro\": el precio que recibe el productor por la leche es el más bajo en 10 años",
-   "bajada": "El valor percibido fue de $550 por litro en noviembre, que, medido en precios constantes, se ubica como el más bajo desde 2017. Cuáles son las previsiones de los productores para 2027.",
-   "leer": "\"El 2026 fue muy duro\": el precio que recibe el productor por la leche es el más bajo en 10 años. El valor percibido fue de $550 por litro en noviembre, que, medido en precios constantes, se ubica como el más bajo desde 2017. Cuáles son las previsiones de los productores para 2027.",
-   "fuente": "clarin.com",
-   "t": 1798110910000
-  },
-  {
-   "tema": "fútbol",
-   "titulo": "San Lorenzo quiere vender el porcentaje de Giay, pero Palmeiras no acepta",
-   "bajada": "",
-   "leer": "San Lorenzo quiere vender el porcentaje de Giay, pero Palmeiras no acepta.",
-   "fuente": "Mundo Azulgrana",
-   "t": 1798105427000
-  },
-  {
-   "tema": "deportes",
-   "titulo": "El peor año de Julián Alvarez: los números que encienden las alarmas en Atlético de Madrid y el pedido navideño de Diego Simeone",
-   "bajada": "El delantero cordobés cerró su temporada con el registro goleador más bajo en Europa, tras sumar apenas 13 tantos en 44 partidos. El \"Cholo\" necesita su mejor versión para liderar al equipo hacia la final de la Champions League en el estadio Metropolitano.",
-   "leer": "El peor año de Julián Alvarez: los números que encienden las alarmas en Atlético de Madrid y el pedido navideño de Diego Simeone. El delantero cordobés cerró su temporada con el registro goleador más bajo en Europa, tras sumar apenas 13 tantos en 44 partidos. El \"Cholo\" necesita su mejor versión para liderar al equipo hacia la final de la Champions League en el estadio Metropolitano.",
-   "fuente": "clarin.com",
-   "t": 1798102810000
-  },
-  {
-   "tema": "deportes",
-   "titulo": "La picadora de los DT del fútbol argentino: en 2026 tampoco se salvaron los pesos pesados",
-   "bajada": "Ninguno de los cinco grandes logró sostener al mismo entrenador durante toda la temporada y San Lorenzo tuvo cuatro. De Marcelo Gallardo a Gustavo Costas, pasando por Eduardo Coudet y Jorge Sampaoli, los nombres que no pudieron escaparles a las exigencias de los resultados.",
-   "leer": "La picadora de los DT del fútbol argentino: en 2026 tampoco se salvaron los pesos pesados. Ninguno de los cinco grandes logró sostener al mismo entrenador durante toda la temporada y San Lorenzo tuvo cuatro. De Marcelo Gallardo a Gustavo Costas, pasando por Eduardo Coudet y Jorge Sampaoli, los nombres que no pudieron escaparles a las exigencias de los resultados.",
-   "fuente": "clarin.com",
-   "t": 1798102809000
   },
   {
    "tema": "espectáculos",
@@ -362,28 +378,12 @@
    "t": 1798102808000
   },
   {
-   "tema": "espectáculos",
-   "titulo": "Aprendió a bailar en lengua de señas con sus padres sordos y hoy brilla en el Teatro Colón: la historia de Christian González Costa",
-   "bajada": "Tiene casi veinte años de trayectoria y comparte en Instagram videos en los que interpreta canciones con señas y baile. Su historia familiar sigue presente en cada escenario. Ahora en el Teatro Colón.",
-   "leer": "Aprendió a bailar en lengua de señas con sus padres sordos y hoy brilla en el Teatro Colón: la historia de Christian González Costa. Tiene casi veinte años de trayectoria y comparte en Instagram videos en los que interpreta canciones con señas y baile. Su historia familiar sigue presente en cada escenario. Ahora en el Teatro Colón.",
-   "fuente": "clarin.com",
-   "t": 1798102804000
-  },
-  {
    "tema": "tecnología",
    "titulo": "Saludos de Navidad: cómo crear tarjetas y videos con IA y enviarlos automáticamente por WhatsApp a medianoche",
    "bajada": "ChatGPT y Gemini permiten diseñar saludos originales a partir de fotos y simples instrucciones de texto. También hay herramientas gratuitas para generar clips animados.",
    "leer": "Saludos de Navidad: cómo crear tarjetas y videos con IA y enviarlos automáticamente por WhatsApp a medianoche. ChatGPT y Gemini permiten diseñar saludos originales a partir de fotos y simples instrucciones de texto. También hay herramientas gratuitas para generar clips animados.",
    "fuente": "clarin.com",
    "t": 1798101964000
-  },
-  {
-   "tema": "música",
-   "titulo": "Rock and Frío: Hernán Gallegos presentó un repaso por los grandes momentos del rock nacional en 2026",
-   "bajada": "",
-   "leer": "Rock and Frío: Hernán Gallegos presentó un repaso por los grandes momentos del rock nacional en 2026.",
-   "fuente": "Diario Nuevo Día",
-   "t": 1798077082000
   }
  ]
 }
