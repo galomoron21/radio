@@ -1,56 +1,168 @@
 {
- "t": 1798254098858,
+ "t": 1798279212415,
  "items": [
   {
    "tema": "actualidad",
-   "titulo": "Papa León XIV: el año en que el sumo pontífice de perfil bajo encontró su propia voz",
-   "bajada": ":root{--nd-box-15: calc(var(--nd-unit) * 1.5);--nd-box-30: calc(var(--nd-unit) * 3);--nd-box-45: calc(var(--nd-unit) * 4.5);--nd-box-60: calc(var(--nd-unit) * 6);--nd-box-75: calc(var(--nd-unit) * 7.5);--nd-box-90: calc(var(--nd-unit) * 9);--nd-box-105: calc(var(--nd-unit) * 10.5);--nd-box-120:.",
-   "leer": "Papa León XIV: el año en que el sumo pontífice de perfil bajo encontró su propia voz. :root{--nd-box-15: calc(var(--nd-unit) * 1.5);--nd-box-30: calc(var(--nd-unit) * 3);--nd-box-45: calc(var(--nd-unit) * 4.5);--nd-box-60: calc(var(--nd-unit) * 6);--nd-box-75: calc(var(--nd-unit) * 7.5);--nd-box-90: calc(var(--nd-unit) * 9);--nd-box-105: calc(var(--nd-unit) * 10.5);--nd-box-120:.",
+   "titulo": "Son estudiantes cordobeses y crearon la app furor para que dividir la cuenta entre amigos o familia no sea tan incómodo",
+   "bajada": "Cinco alumnos de la UTN desarrollaron una herramienta para gestionar deudas grupales; en diálogo con LA NACION, revelaron que el sistema automatiza cobros mediante WhatsApp y evita fricciones en los vínculos personales.",
+   "leer": "Son estudiantes cordobeses y crearon la app furor para que dividir la cuenta entre amigos o familia no sea tan incómodo. Cinco alumnos de la UTN desarrollaron una herramienta para gestionar deudas grupales; en diálogo con LA NACION, revelaron que el sistema automatiza cobros mediante WhatsApp y evita fricciones en los vínculos personales.",
    "fuente": "lanacion.com.ar",
-   "t": 1798253700000
+   "t": 1798279034000
   },
   {
    "tema": "actualidad",
-   "titulo": "Calendario de feriados 2027: estos días de descanso podrían trasladarse al lunes para crear fines de semana largos",
-   "bajada": "El Poder Ejecutivo busca modificar el Decreto Legislativo 713 para dar mayor uniformidad y predictibilidad al régimen de descansos remunerados.",
-   "leer": "Calendario de feriados 2027: estos días de descanso podrían trasladarse al lunes para crear fines de semana largos. El Poder Ejecutivo busca modificar el Decreto Legislativo 713 para dar mayor uniformidad y predictibilidad al régimen de descansos remunerados.",
+   "titulo": "Robert Downey Jr. publica en redes la “lista de Navidad” de Doom con grandes spoilers de ‘Vengadores: Doomsday’ y pistas para ‘Secret Wars’",
+   "bajada": "No es la primera vez que el actor lanza en su perfil un guiño al personaje, y el último se cumplió a la luz de los eventos de la película.",
+   "leer": "Robert Downey Jr. publica en redes la “lista de Navidad” de Doom con grandes spoilers de ‘Vengadores: Doomsday’ y pistas para ‘Secret Wars’. No es la primera vez que el actor lanza en su perfil un guiño al personaje, y el último se cumplió a la luz de los eventos de la película.",
    "fuente": "infobae.com",
-   "t": 1798253605000
+   "t": 1798278573000
   },
   {
    "tema": "actualidad",
-   "titulo": "Huaicos en Perú EN VIVO: Carretera Central, Panamericana Sur y otras vías bloqueadas por intensas lluvias este 25 de diciembre",
-   "bajada": "Las precipitaciones asociadas al fenómeno El Niño provocaron la activación de quebradas, deslizamientos y daños en distintas vías del país. La Carretera Central permanece interrumpida en San Mateo, mientras que en Arequipa los huaicos afectan la Panamericana Sur y dificultan la conexión entre Lima y el sur del Perú.",
-   "leer": "Las precipitaciones asociadas al fenómeno El Niño provocaron la activación de quebradas, deslizamientos y daños en distintas vías del país. La Carretera Central permanece interrumpida en San Mateo, mientras que en Arequipa los huaicos afectan la Panamericana Sur y dificultan la conexión entre Lima y el sur del Perú.",
+   "titulo": "El régimen de Irán afirmó que seis petroleros chocaron contra minas en el estrecho de Ormuz",
+   "bajada": "Las explosiones e incendios a bordo de los buques se produjeron en medio de una escalada de incidentes en el golfo Pérsico, donde Teherán y Washington libran un pulso por el control de esta estratégica vía marítima.",
+   "leer": "El régimen de Irán afirmó que seis petroleros chocaron contra minas en el estrecho de Ormuz. Las explosiones e incendios a bordo de los buques se produjeron en medio de una escalada de incidentes en el golfo Pérsico, donde Teherán y Washington libran un pulso por el control de esta estratégica vía marítima.",
    "fuente": "infobae.com",
-   "t": 1798253603000
+   "t": 1798278458000
   },
   {
    "tema": "actualidad",
-   "titulo": "¿Qué son los GLP-1 y los SGLT2? Los fármacos que la ADA prioriza contra la diabetes y que ayudan a perder peso",
-   "bajada": "Las nuevas recomendaciones para 2027 también consideran la protección del corazón y los riñones. Sin embargo, estos fármacos pueden provocar efectos secundarios que deben evaluarse.",
-   "leer": "Las nuevas recomendaciones para 2027 también consideran la protección del corazón y los riñones. Sin embargo, estos fármacos pueden provocar efectos secundarios que deben evaluarse.",
+   "titulo": "La Magnífica Humanidad: un mensaje navideño",
+   "bajada": "El pesebre y la cruz nos ayudan a ver en cada ser humano un magnífico signo de salvación.",
+   "leer": "La Magnífica Humanidad: un mensaje navideño. El pesebre y la cruz nos ayudan a ver en cada ser humano un magnífico signo de salvación.",
    "fuente": "infobae.com",
-   "t": 1798253587000
+   "t": 1798278430000
   },
   {
    "tema": "actualidad",
-   "titulo": "Las condiciones de la ley federal que impulsa María Elvira Salazar para regularizar a inmigrantes de larga data en EE.UU",
-   "bajada": "La Ley Dignidad (H.R. 4393) de María Elvira Salazar daría estatus legal a indocumentados de larga data: quién podría acceder, qué ofrece y su estado.",
-   "leer": "Las condiciones de la ley federal que impulsa María Elvira Salazar para regularizar a inmigrantes de larga data en EE.UU. La Ley Dignidad (H.R. 4393) de María Elvira Salazar daría estatus legal a indocumentados de larga data: quién podría acceder, qué ofrece y su estado.",
+   "titulo": "Oro rojo: el tesoro que una familia cultiva en una tierra de petróleo y minería",
+   "bajada": "En Caleta Olivia, Santa Cruz, una familia logró adaptar el cultivo de azafrán a las condiciones climáticas de la región; en tres años pasó de 40 a 900 flores.",
+   "leer": "Oro rojo: el tesoro que una familia cultiva en una tierra de petróleo y minería. En Caleta Olivia, Santa Cruz, una familia logró adaptar el cultivo de azafrán a las condiciones climáticas de la región; en tres años pasó de 40 a 900 flores.",
    "fuente": "lanacion.com.ar",
-   "t": 1798252080000
+   "t": 1798276966000
   },
   {
    "tema": "actualidad",
-   "titulo": "Gabriel Rolón, psicoanalista, sobre las pérdidas: “Siempre habrá una herida, una ausencia que se siente a tu lado y te emocione con un recuerdo”",
-   "bajada": "El psicoanalista hizo hincapié en la importancia de momentos vividos en el pasado y la resignificación que la persona puede darle en búsqueda de plenitud personal.",
-   "leer": "Gabriel Rolón, psicoanalista, sobre las pérdidas: “Siempre habrá una herida, una ausencia que se siente a tu lado y te emocione con un recuerdo”. El psicoanalista hizo hincapié en la importancia de momentos vividos en el pasado y la resignificación que la persona puede darle en búsqueda de plenitud personal.",
+   "titulo": "El negocio que crece mientras cae la industria del juguete",
+   "bajada": "En un mercado que se achicó un 22% en diez años, los juegos de mesa ya concentran el 12% de las ventas y atraen a nuevos jugadores locales e internacionales.",
+   "leer": "El negocio que crece mientras cae la industria del juguete. En un mercado que se achicó un 22% en diez años, los juegos de mesa ya concentran el 12% de las ventas y atraen a nuevos jugadores locales e internacionales.",
    "fuente": "lanacion.com.ar",
-   "t": 1798251420000
+   "t": 1798276200000
   },
   {
    "tema": "actualidad",
+   "titulo": "La bioingeniería redescubre el valor de las células sintéticas",
+   "bajada": "El mundo necesita aumentar más de 70 por ciento la producción de alimentos en los próximos 20 años. El recurso esencial, ineludible, es la tecnología, que es el conocimiento aplicado.",
+   "leer": "La bioingeniería redescubre el valor de las células sintéticas. El mundo necesita aumentar más de 70 por ciento la producción de alimentos en los próximos 20 años. El recurso esencial, ineludible, es la tecnología, que es el conocimiento aplicado.",
+   "fuente": "clarin.com",
+   "t": 1798274554000
+  },
+  {
+   "tema": "actualidad",
+   "titulo": "ICE bajo la lupa: los reveladores datos sobre los mexicanos detenidos y sus antecedentes penales",
+   "bajada": "El gobierno de Estados Unidos detuvo a más de 50.000 ciudadanos mexicanos en un año y medio. La mayoría de ellos carece de una condena penal previa.",
+   "leer": "ICE bajo la lupa: los reveladores datos sobre los mexicanos detenidos y sus antecedentes penales. El gobierno de Estados Unidos detuvo a más de 50.000 ciudadanos mexicanos en un año y medio. La mayoría de ellos carece de una condena penal previa.",
+   "fuente": "clarin.com",
+   "t": 1798274314000
+  },
+  {
+   "tema": "actualidad",
+   "titulo": "Buen cierre del año; tareas pendientes",
+   "bajada": "Cerramos el año con buenas noticias: hay una mayor comprensión de la sociedad sobre potencial de la Vaca Viva.",
+   "leer": "Buen cierre del año; tareas pendientes. Cerramos el año con buenas noticias: hay una mayor comprensión de la sociedad sobre potencial de la Vaca Viva.",
+   "fuente": "clarin.com",
+   "t": 1798274073000
+  },
+  {
+   "tema": "fútbol",
+   "titulo": "Los detalles de las negociaciones que abrió Boca Juniors para sumar a dos refuerzos y el jugador que está a un paso de irse",
+   "bajada": "",
+   "leer": "Los detalles de las negociaciones que abrió Boca Juniors para sumar a dos refuerzos y el jugador que está a un paso de irse.",
+   "fuente": "Reconquista Radios",
+   "t": 1798272741000
+  },
+  {
+   "tema": "clima",
+   "titulo": "Fin de semana caluroso en el AMBA y con alertas por tormentas en gran parte del país",
+   "bajada": "",
+   "leer": "Fin de semana caluroso en el AMBA y con alertas por tormentas en gran parte del país.",
+   "fuente": "Infobae",
+   "t": 1798269660000
+  },
+  {
+   "tema": "música",
+   "titulo": "Murió Vitico, histórico bajista de Riff y una figura fundamental del rock pesado argentino que marcó a varias generaciones",
+   "bajada": "",
+   "leer": "Murió Vitico, histórico bajista de Riff y una figura fundamental del rock pesado argentino que marcó a varias generaciones.",
+   "fuente": "https://www.lafolkargentina.com.ar/",
+   "t": 1798269628000
+  },
+  {
+   "tema": "fútbol",
+   "titulo": "Inhibición a San Lorenzo: la sumó otro defensor colombiano",
+   "bajada": "",
+   "leer": "Inhibición a San Lorenzo: la sumó otro defensor colombiano.",
+   "fuente": "Mundo Azulgrana",
+   "t": 1798265088000
+  },
+  {
+   "tema": "fútbol",
+   "titulo": "El novedoso rival que tendrá River en el debut de la Copa Argentina",
+   "bajada": "",
+   "leer": "El novedoso rival que tendrá River en el debut de la Copa Argentina.",
+   "fuente": "Olé",
+   "t": 1798262137000
+  },
+  {
+   "tema": "recitales",
+   "titulo": "Los mejores shows en Argentina de 2026: del regreso de AC/DC al fenómeno de Bad Bunny",
+   "bajada": "",
+   "leer": "Los mejores shows en Argentina de 2026: del regreso de AC/DC al fenómeno de Bad Bunny.",
+   "fuente": "Infobae",
+   "t": 1798261200000
+  },
+  {
+   "tema": "música",
+   "titulo": "Pedro Capó, el hombre detrás de los hits de Ricky Martin que se enamoró del rock argentino: “Fito Páez fue mi inspiración”",
+   "bajada": "",
+   "leer": "Pedro Capó, el hombre detrás de los hits de Ricky Martin que se enamoró del rock argentino: “Fito Páez fue mi inspiración”.",
+   "fuente": "Infobae",
+   "t": 1798261200000
+  },
+  {
+   "tema": "fútbol",
+   "titulo": "Tras varios años, el plantel de River Plate tendrá un nuevo centro de operaciones: dónde está ubicado y cuáles son los motivos del cambio",
+   "bajada": "",
+   "leer": "Tras varios años, el plantel de River Plate tendrá un nuevo centro de operaciones: dónde está ubicado y cuáles son los motivos del cambio.",
+   "fuente": "Infobae",
+   "t": 1798259580000
+  },
+  {
+   "tema": "fútbol",
+   "titulo": "Reporte desde Argentina confirma que Barcelona SC le hizo una oferta formal a Racing Club por un zaguero / lateral",
+   "bajada": "",
+   "leer": "Reporte desde Argentina confirma que Barcelona SC le hizo una oferta formal a Racing Club por un zaguero / lateral.",
+   "fuente": "Yahoo",
+   "t": 1798259580000
+  },
+  {
+   "tema": "economía",
+   "titulo": "El G-20 ha establecido el rumbo de los acontecimientos mundiales",
+   "bajada": "Todo es más cíclico que nunca en el capitalismo contemporáneo, que financia al eje y centro de la nueva revolución tecnológica de la IA. Es parte de una batalla que recién comienza y que estructuralmente se basa en la alianza estratégica establecida por EE.UU. y China, lideradas por Donald Trump y Xi Jinping.",
+   "leer": "El G-20 ha establecido el rumbo de los acontecimientos mundiales. Todo es más cíclico que nunca en el capitalismo contemporáneo, que financia al eje y centro de la nueva revolución tecnológica de la IA. Es parte de una batalla que recién comienza y que estructuralmente se basa en la alianza estratégica establecida por EE.UU. y China, lideradas por Donald Trump y Xi Jinping.",
+   "fuente": "clarin.com",
+   "t": 1798256190000
+  },
+  {
+   "tema": "economía",
+   "titulo": "Las normas de calidad no son patrimonio sólo de las empresas grandes y le abren puertas a las pymes",
+   "bajada": "Son esencialmente acuerdos sobre buenas prácticas y requisitos compartidos.",
+   "leer": "Las normas de calidad no son patrimonio sólo de las empresas grandes y le abren puertas a las pymes. Son esencialmente acuerdos sobre buenas prácticas y requisitos compartidos.",
+   "fuente": "clarin.com",
+   "t": 1798251523000
+  },
+  {
+   "tema": "economía",
    "titulo": "El Gobierno, sus inconsistencias y su dificultad para alinear a los aliados",
    "bajada": "El fracaso para tratar en el Congreso el acuerdo con Estados Unidos mostró que el oficialismo fue abandonado por sus socios PRO y UCR. Y que vio resentida su capacidad de alinear gobernadores, que dudan de los efectos del nuevo tratado.",
    "leer": "El Gobierno, sus inconsistencias y su dificultad para alinear a los aliados. El fracaso para tratar en el Congreso el acuerdo con Estados Unidos mostró que el oficialismo fue abandonado por sus socios PRO y UCR. Y que vio resentida su capacidad de alinear gobernadores, que dudan de los efectos del nuevo tratado.",
@@ -58,7 +170,7 @@
    "t": 1798249028000
   },
   {
-   "tema": "actualidad",
+   "tema": "el mundo",
    "titulo": "Rusia lanzó un ataque con misiles sobre Kiev tras la tregua de Navidad",
    "bajada": "Las primeras explosiones se escucharon en la capital ucraniana cinco minutos después de la medianoche. Hubo una segunda ronda ofensiva de Moscú. Un edificio residencial de cinco pisos fue afectado.",
    "leer": "Rusia lanzó un ataque con misiles sobre Kiev tras la tregua de Navidad. Las primeras explosiones se escucharon en la capital ucraniana cinco minutos después de la medianoche. Hubo una segunda ronda ofensiva de Moscú. Un edificio residencial de cinco pisos fue afectado.",
@@ -66,28 +178,12 @@
    "t": 1798248962000
   },
   {
-   "tema": "actualidad",
-   "titulo": "Plantó un jardín en el patio delantero de su casa como un hobby y terminó creando una comunidad",
-   "bajada": "Kristen Freeland quería disfrutar de más flores frente a su ventana. Las conversaciones con sus vecinos la llevaron a fundar una organización comunitaria en Grand Rapids, Michigan.",
-   "leer": "Plantó un jardín en el patio delantero de su casa como un hobby y terminó creando una comunidad. Kristen Freeland quería disfrutar de más flores frente a su ventana. Las conversaciones con sus vecinos la llevaron a fundar una organización comunitaria en Grand Rapids, Michigan.",
+   "tema": "el mundo",
+   "titulo": "Alquilan la lujosa mansión incautada al expresidente de Paraguay, Santiago Peña: cuánto cuesta y cómo es la propiedad",
+   "bajada": "La propiedad está valuada en unos dos millones de dólares. El expresidente fue destituido en noviembre por mal desempeño de sus funciones en conexión con el caso Ueno Bank.",
+   "leer": "Alquilan la lujosa mansión incautada al expresidente de Paraguay, Santiago Peña: cuánto cuesta y cómo es la propiedad. La propiedad está valuada en unos dos millones de dólares. El expresidente fue destituido en noviembre por mal desempeño de sus funciones en conexión con el caso Ueno Bank.",
    "fuente": "clarin.com",
-   "t": 1798247909000
-  },
-  {
-   "tema": "fútbol",
-   "titulo": "San Lorenzo y Huracán: el clásico que se jugó en Navidad",
-   "bajada": "",
-   "leer": "San Lorenzo y Huracán: el clásico que se jugó en Navidad.",
-   "fuente": "Mundo Azulgrana",
-   "t": 1798246673000
-  },
-  {
-   "tema": "fútbol",
-   "titulo": "La riojana Gabriela Herrera se consagró campeona con Racing",
-   "bajada": "",
-   "leer": "La riojana Gabriela Herrera se consagró campeona con Racing.",
-   "fuente": "Nueva Rioja",
-   "t": 1798246200000
+   "t": 1798246593000
   },
   {
    "tema": "fútbol",
@@ -98,12 +194,12 @@
    "t": 1798246046000
   },
   {
-   "tema": "fútbol",
-   "titulo": "El novedoso rival que tendrá River en el debut de la Copa Argentina",
-   "bajada": "",
-   "leer": "El novedoso rival que tendrá River en el debut de la Copa Argentina.",
-   "fuente": "Olé",
-   "t": 1798246005000
+   "tema": "deportes",
+   "titulo": "LeBron James volvió a Los Angeles como jugador de Philadelphia, le dio una paliza a los Lakers y no perdonó ni a su hijo",
+   "bajada": "El Rey regresó al estadio donde jugó durante ocho temporadas, esta vez con la camiseta de Philadelphia 76ers. Recibió un homenaje, escuchó aplausos y silbidos y volvió a demostrar su vigencia a pocos días de cumplir 42 años.",
+   "leer": "LeBron James volvió a Los Angeles como jugador de Philadelphia, le dio una paliza a los Lakers y no perdonó ni a su hijo. El Rey regresó al estadio donde jugó durante ocho temporadas, esta vez con la camiseta de Philadelphia 76ers. Recibió un homenaje, escuchó aplausos y silbidos y volvió a demostrar su vigencia a pocos días de cumplir 42 años.",
+   "fuente": "clarin.com",
+   "t": 1798246016000
   },
   {
    "tema": "fútbol",
@@ -122,20 +218,12 @@
    "t": 1798242767000
   },
   {
-   "tema": "el mundo",
-   "titulo": "Crisis en la isla: los cubanos cierran uno de los años más difíciles en décadas entre rumores de un ataque militar de Estados Unidos",
-   "bajada": "El bloqueo a la llegada de combustibles provocó cortes de luz de más de 30 horas, escasez del 80% de los medicamentos y la falta de agua para millones de personas. A las dificultades para acceder a la comida básica se suma la inquietud de la población ante los insistentes rumores de una acción armada de Estados Unidos.",
-   "leer": "Crisis en la isla: los cubanos cierran uno de los años más difíciles en décadas entre rumores de un ataque militar de Estados Unidos. El bloqueo a la llegada de combustibles provocó cortes de luz de más de 30 horas, escasez del 80% de los medicamentos y la falta de agua para millones de personas. A las dificultades para acceder a la comida básica se suma la inquietud de la población ante los insistentes rumores de una acción armada de Estados Unidos.",
-   "fuente": "clarin.com",
-   "t": 1798237228000
-  },
-  {
-   "tema": "el mundo",
-   "titulo": "Finlandia denunció otra incursión aérea de Rusia 48 horas después de derribar un misil con explosivos",
-   "bajada": "El gobierno denunció que un avión ruso ingresó en su espacio aéreo a la altura del golfo de Finlandia. El miércoles la fuerza aérea había derribado un misil ruso Kh-101 que contenía explosivos.",
-   "leer": "Finlandia denunció otra incursión aérea de Rusia 48 horas después de derribar un misil con explosivos. El gobierno denunció que un avión ruso ingresó en su espacio aéreo a la altura del golfo de Finlandia. El miércoles la fuerza aérea había derribado un misil ruso Kh-101 que contenía explosivos.",
-   "fuente": "clarin.com",
-   "t": 1798237067000
+   "tema": "clima",
+   "titulo": "Tras el diluvio, el SMN elevó a naranja el alerta por tormentas para el AMBA y otras cinco provincias",
+   "bajada": "",
+   "leer": "Tras el diluvio, el SMN elevó a naranja el alerta por tormentas para el AMBA y otras cinco provincias.",
+   "fuente": "La Nación",
+   "t": 1798236600000
   },
   {
    "tema": "fútbol",
@@ -154,6 +242,22 @@
    "t": 1798235051000
   },
   {
+   "tema": "fútbol",
+   "titulo": "De Lamine Yamal y Vinicius a Gattuso y más: Boca, la obsesión de las estrellas del fútbol mundial",
+   "bajada": "",
+   "leer": "De Lamine Yamal y Vinicius a Gattuso y más: Boca, la obsesión de las estrellas del fútbol mundial.",
+   "fuente": "Olé",
+   "t": 1798234351000
+  },
+  {
+   "tema": "fútbol",
+   "titulo": "AFA: Ronda de técnicos en el fútbol de Primera División",
+   "bajada": "",
+   "leer": "AFA: Ronda de técnicos en el fútbol de Primera División.",
+   "fuente": "Diario de Cuyo",
+   "t": 1798232944000
+  },
+  {
    "tema": "economía",
    "titulo": "Crédito caro en EEUU: la hipoteca a 30 años trepó a 7,21% y profundiza el estancamiento inmobiliario",
    "bajada": "El promedio para préstamos fijos a 15 años avanzó del 6,55% al 6,59%. El encarecimiento del financiamiento golpeó a las ventas de viviendas usadas, que en noviembre marcaron su menor ritmo en más de 16 años.",
@@ -170,28 +274,12 @@
    "t": 1798231998000
   },
   {
-   "tema": "música",
-   "titulo": "Murió Vitico, histórico bajista de Riff y una figura fundamental del rock pesado argentino que marcó a varias generaciones",
-   "bajada": "",
-   "leer": "Murió Vitico, histórico bajista de Riff y una figura fundamental del rock pesado argentino que marcó a varias generaciones.",
-   "fuente": "https://www.lafolkargentina.com.ar/",
-   "t": 1798230928000
-  },
-  {
    "tema": "economía",
    "titulo": "Nación giró $19.500 millones para cinco provincias para reforzar las respuestas por las inundaciones",
    "bajada": "Los destinatarios fueron Formosa, Chaco, Corrientes, Misiones y Córdoba. Más de 10.000 personas permanecen evacuadas.",
    "leer": "Nación giró $19.500 millones para cinco provincias para reforzar las respuestas por las inundaciones. Los destinatarios fueron Formosa, Chaco, Corrientes, Misiones y Córdoba. Más de 10.000 personas permanecen evacuadas.",
    "fuente": "ambito.com",
    "t": 1798230780000
-  },
-  {
-   "tema": "economía",
-   "titulo": "Los apagones masivos en el Norte ya afectaron a al menos 10 provincias y crece el reclamo de gobernadores a Nación",
-   "bajada": "Salta, Jujuy, Tucumán y Catamarca sufrieron dos cortes masivos en menos de una semana. El Gobierno identificó cinco obras urgentes para la región en 2025, pero ninguna figura entre las primeras licitaciones previstas.",
-   "leer": "Los apagones masivos en el Norte ya afectaron a al menos 10 provincias y crece el reclamo de gobernadores a Nación. Salta, Jujuy, Tucumán y Catamarca sufrieron dos cortes masivos en menos de una semana. El Gobierno identificó cinco obras urgentes para la región en 2025, pero ninguna figura entre las primeras licitaciones previstas.",
-   "fuente": "clarin.com",
-   "t": 1798229629000
   },
   {
    "tema": "espectáculos",
@@ -242,14 +330,6 @@
    "t": 1798226164000
   },
   {
-   "tema": "fútbol",
-   "titulo": "La Navidad de las figuras de Boca Juniors y River Plate: la fiesta de Di Lollo, el asado de Otamendi y la foto familiar de Paredes",
-   "bajada": "",
-   "leer": "La Navidad de las figuras de Boca Juniors y River Plate: la fiesta de Di Lollo, el asado de Otamendi y la foto familiar de Paredes.",
-   "fuente": "Infobae",
-   "t": 1798224900000
-  },
-  {
    "tema": "deportes",
    "titulo": "La pesadilla de Zhang: el ex 31 del mundo se perderá el Abierto de Australia porque su manager se olvidó de anotarlo",
    "bajada": "El chino, medallista olímpico en París 2024, buscaba recuperar terreno en el ranking tras una larga ausencia por lesión. El insólito descuido lo dejó sin su última oportunidad de clasificarse para el primer Grand Slam del año.",
@@ -272,46 +352,6 @@
    "leer": "Detuvieron al jefe de la barra brava de Independiente en una causa por robo a horas de la Navidad.",
    "fuente": "TN",
    "t": 1798220259000
-  },
-  {
-   "tema": "deportes",
-   "titulo": "La Navidad de cuento de Nico Paz y su novia Emma Ramírez en Finlandia: nieve, paisajes de ensueño y una romántica declaración",
-   "bajada": "El futbolista de la Selección Argentina aprovechó el receso del fútbol italiano para viajar a Laponia, la tierra de Papá Noel. Su pareja compartió un álbum de fotos y el mediocampista del Como sorprendió con un mensaje que despertó la atención de sus seguidores.",
-   "leer": "La Navidad de cuento de Nico Paz y su novia Emma Ramírez en Finlandia: nieve, paisajes de ensueño y una romántica declaración. El futbolista de la Selección Argentina aprovechó el receso del fútbol italiano para viajar a Laponia, la tierra de Papá Noel. Su pareja compartió un álbum de fotos y el mediocampista del Como sorprendió con un mensaje que despertó la atención de sus seguidores.",
-   "fuente": "clarin.com",
-   "t": 1798219559000
-  },
-  {
-   "tema": "música",
-   "titulo": "Soledad, Migrantes y rock en Malargüe: así será la 40.ª Fiesta Nacional del Chivo",
-   "bajada": "",
-   "leer": "Soledad, Migrantes y rock en Malargüe: así será la 40.ª Fiesta Nacional del Chivo.",
-   "fuente": "MendoVoz",
-   "t": 1798218323000
-  },
-  {
-   "tema": "economía",
-   "titulo": "LATAM lanzará cuatro nuevos vuelos desde Aeroparque hacia Brasil y Paraguay: qué rutas sumará en 2027",
-   "bajada": "La aerolínea proyecta comenzar a volar a la capital paraguaya y a tres destinos en Brasil. La compañía estima que la expansión permitirá ampliar su oferta desde Buenos Aires un 7%.",
-   "leer": "LATAM lanzará cuatro nuevos vuelos desde Aeroparque hacia Brasil y Paraguay: qué rutas sumará en 2027. La aerolínea proyecta comenzar a volar a la capital paraguaya y a tres destinos en Brasil. La compañía estima que la expansión permitirá ampliar su oferta desde Buenos Aires un 7%.",
-   "fuente": "clarin.com",
-   "t": 1798214267000
-  },
-  {
-   "tema": "economía",
-   "titulo": "Regalos de Navidad: cuánto gastaron los argentinos y qué rubros concentraron las compras",
-   "bajada": "Perfumes, ropa, calzado, juguetes y tecnología estuvieron entre las opciones de los compradores. El gasto promedio llegó a $65.173 y la mitad de los rubros relevados vendió menos que en la Navidad de 2025.",
-   "leer": "Regalos de Navidad: cuánto gastaron los argentinos y qué rubros concentraron las compras. Perfumes, ropa, calzado, juguetes y tecnología estuvieron entre las opciones de los compradores. El gasto promedio llegó a $65.173 y la mitad de los rubros relevados vendió menos que en la Navidad de 2025.",
-   "fuente": "clarin.com",
-   "t": 1798213158000
-  },
-  {
-   "tema": "fútbol",
-   "titulo": "Cayó el jefe de la barra de Independiente: qué hizo y cómo quedó el poder en la tribuna",
-   "bajada": "",
-   "leer": "Cayó el jefe de la barra de Independiente: qué hizo y cómo quedó el poder en la tribuna.",
-   "fuente": "TyC Sports",
-   "t": 1798200422000
   }
  ]
 }
