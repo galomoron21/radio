@@ -1,53 +1,149 @@
 {
- "t": 1798685004753,
+ "t": 1798714616664,
  "items": [
   {
    "tema": "actualidad",
+   "titulo": "Intoxicaciones alimentarias en Navidades: los errores más frecuentes al cocinar y al conservar las sobras de la cena",
+   "bajada": "Una cocción insuficiente o el mantenimiento de los productos sin refrigerar durante periodos largos de tiempo pueden provocar intoxicaciones.",
+   "leer": "Intoxicaciones alimentarias en Navidades: los errores más frecuentes al cocinar y al conservar las sobras de la cena. Una cocción insuficiente o el mantenimiento de los productos sin refrigerar durante periodos largos de tiempo pueden provocar intoxicaciones.",
+   "fuente": "infobae.com",
+   "t": 1798714257000
+  },
+  {
+   "tema": "actualidad",
+   "titulo": "Hay alerta amarilla por tormentas y vientos fuertes para este jueves 31 de diciembre: las provincias afectadas",
+   "bajada": "El Servicio Meteorológico advirtió por condiciones adversas en distintas regiones; en la Ciudad, la máxima será de 27°C.",
+   "leer": "Hay alerta amarilla por tormentas y vientos fuertes para este jueves 31 de diciembre: las provincias afectadas. El Servicio Meteorológico advirtió por condiciones adversas en distintas regiones; en la Ciudad, la máxima será de 27°C.",
+   "fuente": "lanacion.com.ar",
+   "t": 1798714228000
+  },
+  {
+   "tema": "actualidad",
+   "titulo": "El pueblo catalán que se ha despoblado después del covid: de las 30 familias nuevas que llegaron en pandemia solo queda una",
+   "bajada": "A los pies del Pedraforca, Gósol vuelve a los 206 habitantes mientras el peso de las segundas residencias impide que nuevas familias puedan asentarse todo el año.",
+   "leer": "El pueblo catalán que se ha despoblado después del covid: de las 30 familias nuevas que llegaron en pandemia solo queda una. A los pies del Pedraforca, Gósol vuelve a los 206 habitantes mientras el peso de las segundas residencias impide que nuevas familias puedan asentarse todo el año.",
+   "fuente": "infobae.com",
+   "t": 1798714221000
+  },
+  {
+   "tema": "actualidad",
+   "titulo": "Irene Rosales y Guillermo dan el paso definitivo en su relación y anuncian ilusionados su gran noticia: “Por fin hemos encontrado nuestro hogar”",
+   "bajada": "La pareja ha compartido con sus seguidores la compra de su primera casa juntos, un proyecto en el que también tendrán un papel protagonista sus respectivos hijos.",
+   "leer": "Irene Rosales y Guillermo dan el paso definitivo en su relación y anuncian ilusionados su gran noticia: “Por fin hemos encontrado nuestro hogar”. La pareja ha compartido con sus seguidores la compra de su primera casa juntos, un proyecto en el que también tendrán un papel protagonista sus respectivos hijos.",
+   "fuente": "infobae.com",
+   "t": 1798714170000
+  },
+  {
+   "tema": "actualidad",
+   "titulo": "La reforma de una antigua casa derivó en un diseño en L, con el jardín y la pileta al frente",
+   "bajada": "Un matrimonio de arquitectos la puso en valor preservando gran parte del edificio existente, al que le sumaron un particular sistema de cerramiento.",
+   "leer": "La reforma de una antigua casa derivó en un diseño en L, con el jardín y la pileta al frente. Un matrimonio de arquitectos la puso en valor preservando gran parte del edificio existente, al que le sumaron un particular sistema de cerramiento.",
+   "fuente": "lanacion.com.ar",
+   "t": 1798713777000
+  },
+  {
+   "tema": "actualidad",
    "titulo": "Las impactantes imágenes de la crecida del Río de la Plata: superó los tres metros y provocó inundaciones",
-   "bajada": "El Servicio de Hidrografía Naval (SHN) emitió una serie de alertas; también afectó a sectores cercanos.",
-   "leer": "Las impactantes imágenes de la crecida del Río de la Plata: superó los tres metros y provocó inundaciones. El Servicio de Hidrografía Naval (SHN) emitió una serie de alertas; también afectó a sectores cercanos.",
+   "bajada": "El Servicio de Hidrografía Naval emitió una serie de alertas; también afectó a sectores cercanos, como Quilmes y Avellaneda.",
+   "leer": "Las impactantes imágenes de la crecida del Río de la Plata: superó los tres metros y provocó inundaciones. El Servicio de Hidrografía Naval emitió una serie de alertas; también afectó a sectores cercanos, como Quilmes y Avellaneda.",
    "fuente": "lanacion.com.ar",
-   "t": 1798684758000
+   "t": 1798713671000
+  },
+  {
+   "tema": "fútbol",
+   "titulo": "Encuesta Olé: así votó la redacción",
+   "bajada": "Boca arrasó en lo más destacado del 2026, River sumó algún ganador y Ronaldo Martínez metió el gol del año. Mirá la elección de cada uno.",
+   "leer": "Encuesta Olé: así votó la redacción. Boca arrasó en lo más destacado del 2026, River sumó algún ganador y Ronaldo Martínez metió el gol del año. Mirá la elección de cada uno.",
+   "fuente": "ole.com.ar",
+   "t": 1798711309000
+  },
+  {
+   "tema": "fútbol",
+   "titulo": "Los elegidos de Olé: Boca arrasó en la votación de la redacción, asomó River, el gol del año y más",
+   "bajada": "Más de 50 personas votaron lo más destacado en distintas categorías de este 2026. Mirá quiénes son los ganadores de cada terna.",
+   "leer": "Los elegidos de Olé: Boca arrasó en la votación de la redacción, asomó River, el gol del año y más. Más de 50 personas votaron lo más destacado en distintas categorías de este 2026. Mirá quiénes son los ganadores de cada terna.",
+   "fuente": "ole.com.ar",
+   "t": 1798711309000
+  },
+  {
+   "tema": "economía",
+   "titulo": "Plazo fijo en pesos: cuánto invertir antes de fin de año para ganar $100.000 en enero de 2027",
+   "bajada": "La capitalización de intereses permite potenciar el rendimiento mensual al renovar el capital acumulado tras el vencimiento de cada plazo fijo en enero.",
+   "leer": "Plazo fijo en pesos: cuánto invertir antes de fin de año para ganar $100.000 en enero de 2027. La capitalización de intereses permite potenciar el rendimiento mensual al renovar el capital acumulado tras el vencimiento de cada plazo fijo en enero.",
+   "fuente": "ambito.com",
+   "t": 1798711200000
   },
   {
    "tema": "actualidad",
-   "titulo": "Por el trágico vuelco: salidas de Buquebus demoradas, quejas y turistas que decidieron irse por ruta para llegar a destino",
-   "bajada": "Hay problemas con los servicios de la empresa tras la muerte de un trabajador durante una maniobra en Colonia pasado el mediodía; confusión y ansiedad a ambos lados del río.",
-   "leer": "Por el trágico vuelco: salidas de Buquebus demoradas, quejas y turistas que decidieron irse por ruta para llegar a destino. Hay problemas con los servicios de la empresa tras la muerte de un trabajador durante una maniobra en Colonia pasado el mediodía; confusión y ansiedad a ambos lados del río.",
-   "fuente": "lanacion.com.ar",
-   "t": 1798684727000
+   "titulo": "Netflix: todos los estrenos de películas y series en enero de 2027",
+   "bajada": "La plataforma confirmó su catálogo con producciones protagonizadas por figuras como Denzel Washington, Robert Pattinson y Millie Bobby Brown. La segunda temporada de El problema de los 3 cuerpos y Ginny y Georgia 4 son algunos de los lanzamientos más destacados.",
+   "leer": "Netflix: todos los estrenos de películas y series en enero de 2027. La plataforma confirmó su catálogo con producciones protagonizadas por figuras como Denzel Washington, Robert Pattinson y Millie Bobby Brown. La segunda temporada de El problema de los 3 cuerpos y Ginny y Georgia 4 son algunos de los lanzamientos más destacados.",
+   "fuente": "clarin.com",
+   "t": 1798709148000
   },
   {
    "tema": "actualidad",
-   "titulo": "La reina Máxima, de paseo por José Ignacio: su look informal en verde oliva",
-   "bajada": "Lejos del protocolo de la Casa Real, la monarca de los Países Bajos eligió una combinación monocromática de manga corta y falda amplia para visitar el parador La Huella durante su estadía en Uruguay.",
-   "leer": "La reina Máxima, de paseo por José Ignacio: su look informal en verde oliva. Lejos del protocolo de la Casa Real, la monarca de los Países Bajos eligió una combinación monocromática de manga corta y falda amplia para visitar el parador La Huella durante su estadía en Uruguay.",
-   "fuente": "infobae.com",
-   "t": 1798684533000
+   "titulo": "De cazar animales bajo tierra a ser reconocidos por su forma de salchicha: así surgieron los perros dachshund",
+   "bajada": "Los primeros perros de este tipo se desarrollaron durante la Edad Media y descienden de antiguos sabuesos. Con el paso del tiempo, fueron dejando su faceta de cazadores y su cuerpo se fue alargando aún más.",
+   "leer": "De cazar animales bajo tierra a ser reconocidos por su forma de salchicha: así surgieron los perros dachshund. Los primeros perros de este tipo se desarrollaron durante la Edad Media y descienden de antiguos sabuesos. Con el paso del tiempo, fueron dejando su faceta de cazadores y su cuerpo se fue alargando aún más.",
+   "fuente": "clarin.com",
+   "t": 1798708548000
   },
   {
    "tema": "actualidad",
-   "titulo": "Colores para la ropa de Año Nuevo: qué tono usar en la noche del 31 de diciembre según lo que se quiera atraer en 2027",
-   "bajada": "Cada tonalidad puede significar una intención distinta en la fiesta, desde buscar prosperidad hasta pedir salud, tranquilidad o nuevas oportunidades.",
-   "leer": "Colores para la ropa de Año Nuevo: qué tono usar en la noche del 31 de diciembre según lo que se quiera atraer en 2027. Cada tonalidad puede significar una intención distinta en la fiesta, desde buscar prosperidad hasta pedir salud, tranquilidad o nuevas oportunidades.",
-   "fuente": "infobae.com",
-   "t": 1798684527000
+   "titulo": "Arte en 2026: las grandes muestras que marcaron el año en la Argentina",
+   "bajada": "Los aniversarios del Malba, el Museo de Arte Moderno, la Fundación Klemm y Fundación PROA marcaron la agenda de las artes visuales en 2026. A lo largo del año, los principales museos y espacios culturales del país presentaron retrospectivas, muestras colectivas y proyectos internacionales.",
+   "leer": "Arte en 2026: las grandes muestras que marcaron el año en la Argentina. Los aniversarios del Malba, el Museo de Arte Moderno, la Fundación Klemm y Fundación PROA marcaron la agenda de las artes visuales en 2026. A lo largo del año, los principales museos y espacios culturales del país presentaron retrospectivas, muestras colectivas y proyectos internacionales.",
+   "fuente": "clarin.com",
+   "t": 1798708428000
   },
   {
-   "tema": "actualidad",
-   "titulo": "Dictan 10 años de prisión al exsubdirector de seguridad del penal de Tepexi de Rodríguez por ordenar torturar reos con perros sin bozal y golpes",
-   "bajada": "La Fiscalía General del Estado de Puebla reveló detalles sobre la condena, que incluye destitución, inhabilitación y privación de derechos civiles y políticos para el exfuncionario.",
-   "leer": "Dictan 10 años de prisión al exsubdirector de seguridad del penal de Tepexi de Rodríguez por ordenar torturar reos con perros sin bozal y golpes. La Fiscalía General del Estado de Puebla reveló detalles sobre la condena, que incluye destitución, inhabilitación y privación de derechos civiles y políticos para el exfuncionario.",
-   "fuente": "infobae.com",
-   "t": 1798684524000
+   "tema": "recitales",
+   "titulo": "Del regreso de AC/DC al encuentro de Lali con Tini en River: los recitales que fueron furor en Argentina en 2026",
+   "bajada": "",
+   "leer": "Del regreso de AC/DC al encuentro de Lali con Tini en River: los recitales que fueron furor en Argentina en 2026.",
+   "fuente": "TN",
+   "t": 1798707360000
   },
   {
-   "tema": "actualidad",
-   "titulo": "La agenda de la TV del jueves: el Mundial 2026 y los especiales en el último día del año",
-   "bajada": "La actividad deportiva en el último día del año, disponible a través de las pantallas.",
-   "leer": "La agenda de la TV del jueves: el Mundial 2026 y los especiales en el último día del año. La actividad deportiva en el último día del año, disponible a través de las pantallas.",
-   "fuente": "lanacion.com.ar",
-   "t": 1798684043000
+   "tema": "tecnología",
+   "titulo": "Anthropic frenó un ciberataque contra sus sistemas un día después de que Google revelara el robo de código",
+   "bajada": "Dario Amodei, director ejecutivo de la empresa creadora de Claude, confirmó que los intentos de intrusión no comprometieron su infraestructura tecnológica y anunció que reforzará la seguridad durante 2027.",
+   "leer": "Anthropic frenó un ciberataque contra sus sistemas un día después de que Google revelara el robo de código. Dario Amodei, director ejecutivo de la empresa creadora de Claude, confirmó que los intentos de intrusión no comprometieron su infraestructura tecnológica y anunció que reforzará la seguridad durante 2027.",
+   "fuente": "clarin.com",
+   "t": 1798701580000
+  },
+  {
+   "tema": "fútbol",
+   "titulo": "Las nueve competencias que disputará Boca Juniors en 2027",
+   "bajada": "",
+   "leer": "Las nueve competencias que disputará Boca Juniors en 2027.",
+   "fuente": "Infobae",
+   "t": 1798694100000
+  },
+  {
+   "tema": "política",
+   "titulo": "\"Le escribo a Santilli y ni me responde\": la mano derecha de Axel Kicillof cruzó al Gobierno de Milei tras los crímenes en Provincia",
+   "bajada": "Carlos Bianco, ministro de Gobierno de Kicillof, calificó de \"hechos desgraciados\" los asesinatos cometidos por motochorros adolescentes en Isidro Casanova y Mar del Plata. Señaló a la Casa Rosada por recortes de fondos. También se refirió a un posible encuentro entre el gobernador de Buenos Aires y Cristina Kirchner.",
+   "leer": "\"Le escribo a Santilli y ni me responde\": la mano derecha de Axel Kicillof cruzó al Gobierno de Milei tras los crímenes en Provincia. Carlos Bianco, ministro de Gobierno de Kicillof, calificó de \"hechos desgraciados\" los asesinatos cometidos por motochorros adolescentes en Isidro Casanova y Mar del Plata. Señaló a la Casa Rosada por recortes de fondos. También se refirió a un posible encuentro entre el gobernador de Buenos Aires y Cristina Kirchner.",
+   "fuente": "clarin.com",
+   "t": 1798688603000
+  },
+  {
+   "tema": "el mundo",
+   "titulo": "Lula da Silva confirmó a los 41 ministros de su cuarto mandato presidencial en Brasil: uno por uno, quiénes son",
+   "bajada": "El presidente de Brasil terminó de armar su equipo de gobierno antes de la asunción del 5 de enero. Marca un récord, entre los 33 ministerios y las 8 estructuras con ese mismo rango.",
+   "leer": "Lula da Silva confirmó a los 41 ministros de su cuarto mandato presidencial en Brasil: uno por uno, quiénes son. El presidente de Brasil terminó de armar su equipo de gobierno antes de la asunción del 5 de enero. Marca un récord, entre los 33 ministerios y las 8 estructuras con ese mismo rango.",
+   "fuente": "clarin.com",
+   "t": 1798686996000
+  },
+  {
+   "tema": "fútbol",
+   "titulo": "Mauro Icardi y River Plate: la reacción del club tras el festejo de Wanda Nara por el rechazo a su ex",
+   "bajada": "",
+   "leer": "Mauro Icardi y River Plate: la reacción del club tras el festejo de Wanda Nara por el rechazo a su ex.",
+   "fuente": "Ciudad Magazine",
+   "t": 1798682040000
   },
   {
    "tema": "fútbol",
@@ -56,22 +152,6 @@
    "leer": "El uno por uno del mercado de pases de River en las últimas horas de 2026. Ponzio espera refuerzos de jerarquía para la Libertadores y el club gestiona fichajes clave, principalmente en la zaga y en el centro del ataque.",
    "fuente": "ole.com.ar",
    "t": 1798680375000
-  },
-  {
-   "tema": "actualidad",
-   "titulo": "Proponen otorgar hasta 50.000 dólares para comprar la primera vivienda en Estados Unidos: quiénes podrían recibir la ayuda",
-   "bajada": "La iniciativa busca ofrecer hasta US$50.000 a compradores jóvenes que cumplan ciertos requisitos. El plan también incluye fondos para construir o rehabilitar viviendas más accesibles.",
-   "leer": "Proponen otorgar hasta 50.000 dólares para comprar la primera vivienda en Estados Unidos: quiénes podrían recibir la ayuda. La iniciativa busca ofrecer hasta US$50.000 a compradores jóvenes que cumplan ciertos requisitos. El plan también incluye fondos para construir o rehabilitar viviendas más accesibles.",
-   "fuente": "clarin.com",
-   "t": 1798680100000
-  },
-  {
-   "tema": "fútbol",
-   "titulo": "Desde River Plate reaccionaron al ofrecimiento de Mauro Icardi: \"Están todos locos\"",
-   "bajada": "",
-   "leer": "Desde River Plate reaccionaron al ofrecimiento de Mauro Icardi: \"Están todos locos\".",
-   "fuente": "Pronto",
-   "t": 1798680010000
   },
   {
    "tema": "economía",
@@ -83,14 +163,6 @@
   },
   {
    "tema": "fútbol",
-   "titulo": "El mensaje de fin de año de Thiago Almada: River, la Selección y más",
-   "bajada": "En sus redes sociales, Thiago escribió un mensaje a modo del balance del 2026 con un repaso de lo que fueron estos 12 meses que finalizó campeón con el Millonario.",
-   "leer": "El mensaje de fin de año de Thiago Almada: River, la Selección y más. En sus redes sociales, Thiago escribió un mensaje a modo del balance del 2026 con un repaso de lo que fueron estos 12 meses que finalizó campeón con el Millonario.",
-   "fuente": "ole.com.ar",
-   "t": 1798678705000
-  },
-  {
-   "tema": "fútbol",
    "titulo": "Se formó en Boca Juniors, brilló en un Superclásico ante River Plate y fue presentado por dos clubes de Europa al mismo tiempo",
    "bajada": "",
    "leer": "Se formó en Boca Juniors, brilló en un Superclásico ante River Plate y fue presentado por dos clubes de Europa al mismo tiempo.",
@@ -98,20 +170,12 @@
    "t": 1798678680000
   },
   {
-   "tema": "fútbol",
-   "titulo": "¿Por qué Diógenes no será velado en Villa Belmiro?",
-   "bajada": "Santos había puesto a disposición su estadio para el velatorio, pero cuestiones burocráticas modificaron los planes. ¿Dónde, cuándo y cómo se efectuará?",
-   "leer": "Santos había puesto a disposición su estadio para el velatorio, pero cuestiones burocráticas modificaron los planes. ¿Dónde, cuándo y cómo se efectuará?",
-   "fuente": "ole.com.ar",
-   "t": 1798678216000
-  },
-  {
-   "tema": "economía",
-   "titulo": "Los patentamientos de motos crecieron 37,3% en 2026",
-   "bajada": "Se registraron 893.173 unidades durante el año, según ACARA. Honda lideró el ranking de marcas y la Wave 110S fue el modelo más vendido.",
-   "leer": "Los patentamientos de motos crecieron 37,3% en 2026. Se registraron 893.173 unidades durante el año, según ACARA. Honda lideró el ranking de marcas y la Wave 110S fue el modelo más vendido.",
-   "fuente": "ambito.com",
-   "t": 1798676040000
+   "tema": "política",
+   "titulo": "Un senador de La Libertad Avanza denunció a Gildo Insfrán por crímenes de lesa humanidad",
+   "bajada": "Francisco Paoltroni acusó al gobierno de Formosa de sostener una \"dictadura de hecho y de derecho\". La presentación es por presuntos delitos de torturas, persecuciones políticas y atentados contra la integridad sexual. Por qué se hizo en la Ciudad de Buenos Aires y cuál fue la respuesta del gobierno de Insfrán.",
+   "leer": "Un senador de La Libertad Avanza denunció a Gildo Insfrán por crímenes de lesa humanidad. Francisco Paoltroni acusó al gobierno de Formosa de sostener una \"dictadura de hecho y de derecho\". La presentación es por presuntos delitos de torturas, persecuciones políticas y atentados contra la integridad sexual. Por qué se hizo en la Ciudad de Buenos Aires y cuál fue la respuesta del gobierno de Insfrán.",
+   "fuente": "clarin.com",
+   "t": 1798677796000
   },
   {
    "tema": "fútbol",
@@ -124,8 +188,8 @@
   {
    "tema": "política",
    "titulo": "Victoria Villarruel habló por primera vez sobre una posible candidatura: \"Hago las críticas que el Ejecutivo no quiere escuchar\"",
-   "bajada": "La vicepresidenta deslizó ese eventual escenario, al responderle a un usuario de X. Nuevo dardo contra Javier Milei y su círculo más cercano.",
-   "leer": "Victoria Villarruel habló por primera vez sobre una posible candidatura: \"Hago las críticas que el Ejecutivo no quiere escuchar\". La vicepresidenta deslizó ese eventual escenario, al responderle a un usuario de X. Nuevo dardo contra Javier Milei y su círculo más cercano.",
+   "bajada": "La vicepresidenta deslizó ese eventual escenario, al responderle a un usuario de X. Nuevos dardos contra Javier Milei y su círculo más cercano.",
+   "leer": "Victoria Villarruel habló por primera vez sobre una posible candidatura: \"Hago las críticas que el Ejecutivo no quiere escuchar\". La vicepresidenta deslizó ese eventual escenario, al responderle a un usuario de X. Nuevos dardos contra Javier Milei y su círculo más cercano.",
    "fuente": "clarin.com",
    "t": 1798674798000
   },
@@ -154,6 +218,14 @@
    "t": 1798672810000
   },
   {
+   "tema": "clima",
+   "titulo": "Una trágica ola de calor extremo en Jujuy provocó la muerte de 34 adultos mayores",
+   "bajada": "",
+   "leer": "Una trágica ola de calor extremo en Jujuy provocó la muerte de 34 adultos mayores.",
+   "fuente": "El Nueve",
+   "t": 1798672810000
+  },
+  {
    "tema": "deportes",
    "titulo": "Con el voto de Franco Colapinto, la F1 eligió a los mejores pilotos del año: quiénes integran el top 10",
    "bajada": "Max Verstappen volvió a consagrarse en lo más alto del ranking tras un cierre de año con diez podios en las últimas once fechas. Kimi Antonelli y Lando Norris completaron las primeras posiciones de una nómina que coincidió plenamente con la mirada de los jefes de equipo.",
@@ -162,28 +234,28 @@
    "t": 1798670524000
   },
   {
-   "tema": "política",
-   "titulo": "Violencia en la UATRE: balazos en el centro porteño y versiones cruzadas sobre el inicio de los incidentes",
-   "bajada": "La sede central de la UATRE, ubicada en Reconquista 630, fue escenario de graves enfrentamientos entre facciones sindicales opuestas.",
-   "leer": "Violencia en la UATRE: balazos en el centro porteño y versiones cruzadas sobre el inicio de los incidentes. La sede central de la UATRE, ubicada en Reconquista 630, fue escenario de graves enfrentamientos entre facciones sindicales opuestas.",
-   "fuente": "clarin.com",
-   "t": 1798670179000
-  },
-  {
    "tema": "el mundo",
    "titulo": "Dramático accidente aéreo en Ecuador: el video del momento en que una avioneta de la Fuerza Aérea se estrella en el aeropuerto de Cuenca",
-   "bajada": "La avioneta chocó contra una pared del aeropuerto de Mariscal La Mar de Cuenca, al sur del país. Personal de bomberos, Policía Nacional y Cruz Roja se encuentra en la zona.",
-   "leer": "Dramático accidente aéreo en Ecuador: el video del momento en que una avioneta de la Fuerza Aérea se estrella en el aeropuerto de Cuenca. La avioneta chocó contra una pared del aeropuerto de Mariscal La Mar de Cuenca, al sur del país. Personal de bomberos, Policía Nacional y Cruz Roja se encuentra en la zona.",
+   "bajada": "La avioneta chocó contra una pared del aeropuerto de Mariscal La Mar de Cuenca, al sur del país. Las autoridades confirmaron que hay dos muertos.",
+   "leer": "Dramático accidente aéreo en Ecuador: el video del momento en que una avioneta de la Fuerza Aérea se estrella en el aeropuerto de Cuenca. La avioneta chocó contra una pared del aeropuerto de Mariscal La Mar de Cuenca, al sur del país. Las autoridades confirmaron que hay dos muertos.",
    "fuente": "clarin.com",
    "t": 1798670030000
   },
   {
-   "tema": "política",
-   "titulo": "Tras el escandalo en el PAMI, el Gobierno quiere bajar al candidato libertario en Santa Cruz para apoyar la reelección de Claudio Vidal",
-   "bajada": "El libertario Jairo Guzmán quedó salpicado por el caso de corrupción en el organismo. El oficialismo quiere replicar el modelo que armó en Neuquén y Chubut para apoyar la reelección del gobernador que también se extenderá a otras provincias.",
-   "leer": "Tras el escandalo en el PAMI, el Gobierno quiere bajar al candidato libertario en Santa Cruz para apoyar la reelección de Claudio Vidal. El libertario Jairo Guzmán quedó salpicado por el caso de corrupción en el organismo. El oficialismo quiere replicar el modelo que armó en Neuquén y Chubut para apoyar la reelección del gobernador que también se extenderá a otras provincias.",
+   "tema": "clima",
+   "titulo": "Alerta amarilla en el AMBA y aviso por tormentas en 7 provincias",
+   "bajada": "",
+   "leer": "Alerta amarilla en el AMBA y aviso por tormentas en 7 provincias.",
+   "fuente": "Diario El Norte - San Nicolás",
+   "t": 1798668566000
+  },
+  {
+   "tema": "economía",
+   "titulo": "TGS consiguió financiamiento por US$ 1.100 millones para industrializar el gas de Vaca Muerta",
+   "bajada": "Le prestarán siete bancos internacionales a 7 años de plazo. La obra cuesta unos US$ 3.000 millones y permitirá fraccionar gases, exportar productos petroquímicos y abastecer de garrafas a Brasil.",
+   "leer": "TGS consiguió financiamiento por US$ 1.100 millones para industrializar el gas de Vaca Muerta. Le prestarán siete bancos internacionales a 7 años de plazo. La obra cuesta unos US$ 3.000 millones y permitirá fraccionar gases, exportar productos petroquímicos y abastecer de garrafas a Brasil.",
    "fuente": "clarin.com",
-   "t": 1798666822000
+   "t": 1798668363000
   },
   {
    "tema": "sociedad",
@@ -192,22 +264,6 @@
    "leer": "Comenzó el éxodo de fin de año a la Costa Atlántica y hay complicaciones por el vuelco de un camión en Ruta 2. El accidente ocurrió en el kilómetro 297 de la autovía, a la altura de Las Armas. Se reportan entre 2 y 3 kilómetros de congestión en sentido a Mar del Plata. AUBASA indicó que el tránsito es intenso hacia la zona costera, en el inicio de las vacaciones.",
    "fuente": "clarin.com",
    "t": 1798666783000
-  },
-  {
-   "tema": "el mundo",
-   "titulo": "Dudas, incertidumbre y versiones encontradas: ¿Qué planes tiene Donald Trump en Cuba?",
-   "bajada": "El presidente de EE.UU. asegura que su canciller Marco Rubio está en diálogo permanente con líderes cubanos. Pero no se conoce ningún detalle. Desde La Habana, el régimen de Díaz-Canel promete resistir. Pero en Washington suenan nombres como posibles sucesores. ¿Especulaciones o realidad?",
-   "leer": "El presidente de EE.UU. asegura que su canciller Marco Rubio está en diálogo permanente con líderes cubanos. Pero no se conoce ningún detalle. Desde La Habana, el régimen de Díaz-Canel promete resistir. Pero en Washington suenan nombres como posibles sucesores. ¿Especulaciones o realidad?",
-   "fuente": "clarin.com",
-   "t": 1798666766000
-  },
-  {
-   "tema": "fútbol",
-   "titulo": "El ex Boca que fue presentado en dos clubes españoles a la vez",
-   "bajada": "",
-   "leer": "El ex Boca que fue presentado en dos clubes españoles a la vez.",
-   "fuente": "Olé",
-   "t": 1798666600000
   },
   {
    "tema": "deportes",
@@ -224,6 +280,14 @@
    "leer": "El rock nacional llega al Carnaval de Los Tekis.",
    "fuente": "Canal 10 Tucumán",
    "t": 1798666200000
+  },
+  {
+   "tema": "economía",
+   "titulo": "Los argentinos compraron más de US$ 4.000 millones en un mes, la cifra más alta desde octubre de 2025",
+   "bajada": "Son datos de noviembre del Banco Central del mercado único y libre de cambios. Fueron en total unas 1,8 millones de personas. El mes anterior habían sido US$ 3.500 millones.",
+   "leer": "Los argentinos compraron más de US$ 4.000 millones en un mes, la cifra más alta desde octubre de 2025. Son datos de noviembre del Banco Central del mercado único y libre de cambios. Fueron en total unas 1,8 millones de personas. El mes anterior habían sido US$ 3.500 millones.",
+   "fuente": "clarin.com",
+   "t": 1798665188000
   },
   {
    "tema": "economía",
@@ -250,28 +314,12 @@
    "t": 1798663747000
   },
   {
-   "tema": "economía",
-   "titulo": "Tarjetas de crédito: el BCRA avanza con un mercado para que los comercios puedan financiarse a tasas más bajas",
-   "bajada": "El organismo creó un registro digital que permitirá transferir y negociar los cupones de las ventas. La herramienta busca ampliar las opciones de financiamiento y transparentar los costos que cobran las empresas procesadoras de pagos.",
-   "leer": "Tarjetas de crédito: el BCRA avanza con un mercado para que los comercios puedan financiarse a tasas más bajas. El organismo creó un registro digital que permitirá transferir y negociar los cupones de las ventas. La herramienta busca ampliar las opciones de financiamiento y transparentar los costos que cobran las empresas procesadoras de pagos.",
-   "fuente": "clarin.com",
-   "t": 1798663166000
-  },
-  {
    "tema": "espectáculos",
    "titulo": "Micrófonos abiertos, caídas e insultos en vivo: los bloopers y momentos más insólitos que dejó la TV argentina en 2026",
    "bajada": "Con el 2027 en la puerta, las escenas que sorprendieron a conductores, periodistas y televidentes en este año que se despide el jueves.",
    "leer": "Con el 2027 en la puerta, las escenas que sorprendieron a conductores, periodistas y televidentes en este año que se despide el jueves.",
    "fuente": "clarin.com",
    "t": 1798662603000
-  },
-  {
-   "tema": "economía",
-   "titulo": "El dólar volvió a pisar el freno en diciembre y cierra el año con un suba de 11,9%, muy atrás de la inflación",
-   "bajada": "En diciembre, el tipo de cambio avanzó 1,2% contra un índice de precios estimado en 1,5%. A nivel mayorista cerró en $ 1.630 y el minorista terminó en $ 1.655.",
-   "leer": "El dólar volvió a pisar el freno en diciembre y cierra el año con un suba de 11,9%, muy atrás de la inflación. En diciembre, el tipo de cambio avanzó 1,2% contra un índice de precios estimado en 1,5%. A nivel mayorista cerró en $ 1.630 y el minorista terminó en $ 1.655.",
-   "fuente": "clarin.com",
-   "t": 1798660610000
   },
   {
    "tema": "fútbol",
@@ -320,54 +368,6 @@
    "leer": "El primer refuerzo de Racing ya se hizo la revisión y será presentado: el llamado de Guillermo que fue clave.",
    "fuente": "TyC Sports",
    "t": 1798649990000
-  },
-  {
-   "tema": "espectáculos",
-   "titulo": "Guido Kaczka e Iván de Pineda, los mejores conductores del 2026 y los que, sin pausa, defenderán el oficio (y la TV tradicional) desde el primer lunes de enero",
-   "bajada": "Uno estuvo al frente de \"Es mi sueño\" (El Trece) y, el otro, de \"Pasapalabra\" (Telefe). Son jóvenes, pero tienen algo de la vieja escuela de la televisión que marca la diferencia: oficio, no buscan ser más que el programa, saben escuchar y se entienden de maravillas con la cámara.",
-   "leer": "Guido Kaczka e Iván de Pineda, los mejores conductores del 2026 y los que, sin pausa, defenderán el oficio (y la TV tradicional) desde el primer lunes de enero. Uno estuvo al frente de \"Es mi sueño\" (El Trece) y, el otro, de \"Pasapalabra\" (Telefe). Son jóvenes, pero tienen algo de la vieja escuela de la televisión que marca la diferencia: oficio, no buscan ser más que el programa, saben escuchar y se entienden de maravillas con la cámara.",
-   "fuente": "clarin.com",
-   "t": 1798647462000
-  },
-  {
-   "tema": "espectáculos",
-   "titulo": "Cómo es por dentro la fascinación por Marianela Núñez, la rockstar del ballet: ovaciones, banderas y horas de espera para saludarla",
-   "bajada": "La bailarina recibió ovaciones, banderas argentinas y un \"olé, olé, olé\" durante el saludo que ya es su ritual. En su segunda y última función de El cascanueces , Clarín siguió de cerca el fenómeno que convierte a la bailarina en una estrella popular.",
-   "leer": "Cómo es por dentro la fascinación por Marianela Núñez, la rockstar del ballet: ovaciones, banderas y horas de espera para saludarla. La bailarina recibió ovaciones, banderas argentinas y un \"olé, olé, olé\" durante el saludo que ya es su ritual. En su segunda y última función de El cascanueces , Clarín siguió de cerca el fenómeno que convierte a la bailarina en una estrella popular.",
-   "fuente": "clarin.com",
-   "t": 1798644289000
-  },
-  {
-   "tema": "tecnología",
-   "titulo": "Dataminers descubren un final secreto descartado de Fallout 4 más de 10 años después: el sombrío desenlace al estilo Dune que ocultaba el Refugio 111",
-   "bajada": "A más de una década del estreno del RPG de Bethesda, un análisis de los archivos internos del juego sacó a la luz \"Hitting the Snooze Button\", un final alternativo nunca habilitado que llevaba al protagonista a un planeta irreconocible.",
-   "leer": "Dataminers descubren un final secreto descartado de Fallout 4 más de 10 años después: el sombrío desenlace al estilo Dune que ocultaba el Refugio 111. A más de una década del estreno del RPG de Bethesda, un análisis de los archivos internos del juego sacó a la luz \"Hitting the Snooze Button\", un final alternativo nunca habilitado que llevaba al protagonista a un planeta irreconocible.",
-   "fuente": "clarin.com",
-   "t": 1798638211000
-  },
-  {
-   "tema": "clima",
-   "titulo": "Se acerca la tormenta antes de fin de año y hay alerta por lluvias en Buenos Aires con ráfagas de 90 km/, granizo y precipitaciones de hasta 70mm",
-   "bajada": "",
-   "leer": "Se acerca la tormenta antes de fin de año y hay alerta por lluvias en Buenos Aires con ráfagas de 90 km/, granizo y precipitaciones de hasta 70mm.",
-   "fuente": "El Cronista",
-   "t": 1798634214000
-  },
-  {
-   "tema": "recitales",
-   "titulo": "Aisha Syed debuta como solista en el Teatro Colón y adelanta planes para 2027",
-   "bajada": "",
-   "leer": "Aisha Syed debuta como solista en el Teatro Colón y adelanta planes para 2027.",
-   "fuente": "Ensegundos.do",
-   "t": 1798628089000
-  },
-  {
-   "tema": "clima",
-   "titulo": "Se esperan tormentas y fuertes ráfagas de viento en el AMBA antes de Año Nuevo: qué dice el pronóstico del tiempo",
-   "bajada": "",
-   "leer": "Se esperan tormentas y fuertes ráfagas de viento en el AMBA antes de Año Nuevo: qué dice el pronóstico del tiempo.",
-   "fuente": "Infobae",
-   "t": 1798623960000
   }
  ]
 }
