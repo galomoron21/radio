@@ -1,53 +1,277 @@
 {
- "t": 1798824365275,
+ "t": 1798846761185,
  "items": [
   {
    "tema": "actualidad",
-   "titulo": "Unas 15 personas cayeron al mar tras el volcamiento de dos lanchas en Guapi, Cauca: la Armada los rescató",
-   "bajada": "Las capacidades desplegadas permitieron encontrar a los pasajeros “sanos y salvos”. Después del rescate, todos fueron trasladados al Hospital San Francisco de Asís, en Guapi, donde recibieron valoración médica de acuerdo con las condiciones que presentaban.",
-   "leer": "Unas 15 personas cayeron al mar tras el volcamiento de dos lanchas en Guapi, Cauca: la Armada los rescató. Las capacidades desplegadas permitieron encontrar a los pasajeros “sanos y salvos”. Después del rescate, todos fueron trasladados al Hospital San Francisco de Asís, en Guapi, donde recibieron valoración médica de acuerdo con las condiciones que presentaban.",
+   "titulo": "Explosivo sacude el centro de Trujillo: Atacan galería a dos cuadras de la Plaza de Armas",
+   "bajada": "La detonación ocurrió durante las primeras horas del 1 de enero del 2027 y dejó daños en el portón, la vereda y al menos cinco comercios cercanos. La PNP investiga a los responsables.",
+   "leer": "Explosivo sacude el centro de Trujillo: Atacan galería a dos cuadras de la Plaza de Armas. La detonación ocurrió durante las primeras horas del 1 de enero del 2027 y dejó daños en el portón, la vereda y al menos cinco comercios cercanos. La PNP investiga a los responsables.",
    "fuente": "infobae.com",
-   "t": 1798824060000
+   "t": 1798846500000
   },
   {
    "tema": "actualidad",
-   "titulo": "Cuánto tiempo recomiendan caminar por día después de los 65 años para notar los efectos en el cuerpo",
-   "bajada": "Qué dicen expertos en entrenamiento y medicina sobre uno de los hábitos más estudiados en la adultez mayor.",
-   "leer": "Cuánto tiempo recomiendan caminar por día después de los 65 años para notar los efectos en el cuerpo. Qué dicen expertos en entrenamiento y medicina sobre uno de los hábitos más estudiados en la adultez mayor.",
+   "titulo": "El mensaje de Donald Trump tras lanzar nuevos ataques contra Irán",
+   "bajada": "El presidente estadounidense calificó la operación como la mayor de la era militar moderna y la justificó con acusaciones de agresión sostenida durante 47 años contra su país y el mundo.",
+   "leer": "El mensaje de Donald Trump tras lanzar nuevos ataques contra Irán. El presidente estadounidense calificó la operación como la mayor de la era militar moderna y la justificó con acusaciones de agresión sostenida durante 47 años contra su país y el mundo.",
    "fuente": "infobae.com",
-   "t": 1798824041000
+   "t": 1798846320000
   },
   {
    "tema": "actualidad",
-   "titulo": "Los mejores conciertos de rock y metal que no te puedes perder este 2027 en México",
-   "bajada": "La CDMX se ha convertido en un epicentro de la música internacional y las bandas más legendarias, así como el talento emergente, llegan para emocionar a sus fanáticos.",
-   "leer": "Los mejores conciertos de rock y metal que no te puedes perder este 2027 en México. La CDMX se ha convertido en un epicentro de la música internacional y las bandas más legendarias, así como el talento emergente, llegan para emocionar a sus fanáticos.",
+   "titulo": "EE.UU. pospone visita a Panamá de buque hospital por \"necesidades operativas en evolución\"",
+   "bajada": "Ciudad de Panamá, 1 ene (EFE).- La Armada estadounidense pospuso la visita a Panamá de un buque hospital, programada del 2 al 8 de enero, \"debido a necesidades operativas en evolución\", en medio de la tensión tras el ataque de EE.UU. a instalaciones militares en Cuba del pasado 28 de diciembre. La Embajada de EE.UU.",
+   "leer": "EE.UU. pospone visita a Panamá de buque hospital por \"necesidades operativas en evolución\". Ciudad de Panamá, 1 ene (EFE).- La Armada estadounidense pospuso la visita a Panamá de un buque hospital, programada del 2 al 8 de enero, \"debido a necesidades operativas en evolución\", en medio de la tensión tras el ataque de EE.UU. a instalaciones militares en Cuba del pasado 28 de diciembre. La Embajada de EE.UU.",
    "fuente": "infobae.com",
-   "t": 1798824000000
+   "t": 1798846301000
+  },
+  {
+   "tema": "actualidad",
+   "titulo": "Estados Unidos e Israel lanzaron un fuerte bombardeo sobre Irán",
+   "bajada": "Se registraron explosiones en tres ciudades, incluida la capital, Teherán; Trump había advertido que el país “se estaba portando mal”.",
+   "leer": "Estados Unidos e Israel lanzaron un fuerte bombardeo sobre Irán. Se registraron explosiones en tres ciudades, incluida la capital, Teherán; Trump había advertido que el país “se estaba portando mal”.",
+   "fuente": "lanacion.com.ar",
+   "t": 1798846134000
+  },
+  {
+   "tema": "actualidad",
+   "titulo": "Un bombardeo del Ejército deja 29 muertos de un grupo ilegal armado en Colombia",
+   "bajada": "Es el mayor número de bajas que sufre un grupo armado en los 16 bombardeos ordenados ​por Abelardo de la Espriella desde ⁠que asumió la presidencia en agosto de 2026.",
+   "leer": "Un bombardeo del Ejército deja 29 muertos de un grupo ilegal armado en Colombia. Es el mayor número de bajas que sufre un grupo armado en los 16 bombardeos ordenados ​por Abelardo de la Espriella desde ⁠que asumió la presidencia en agosto de 2026.",
+   "fuente": "lanacion.com.ar",
+   "t": 1798845251000
   },
   {
    "tema": "fútbol",
-   "titulo": "El defensor central que se disputan entre San Lorenzo y Huracán",
+   "titulo": "Video: el primer blooper de 2027 ocurrió en la Championship",
+   "bajada": "La Segunda División de Inglaterra fue testigo de un insólito gol en contra. ¿Quién lo convirtió?",
+   "leer": "Video: el primer blooper de 2027 ocurrió en la Championship. La Segunda División de Inglaterra fue testigo de un insólito gol en contra. ¿Quién lo convirtió?",
+   "fuente": "ole.com.ar",
+   "t": 1798844904000
+  },
+  {
+   "tema": "fútbol",
+   "titulo": "Arambarri, a un paso de dejar River: se reactivó lo del Osasuna",
+   "bajada": "Tras el freno de los últimos días, hay un principio de entendimiento para que el volante uruguayo sea cedido por seis meses y con una cláusula de obligación de compra.",
+   "leer": "Arambarri, a un paso de dejar River: se reactivó lo del Osasuna. Tras el freno de los últimos días, hay un principio de entendimiento para que el volante uruguayo sea cedido por seis meses y con una cláusula de obligación de compra.",
+   "fuente": "ole.com.ar",
+   "t": 1798844875000
+  },
+  {
+   "tema": "fútbol",
+   "titulo": "Detalles exclusivos: así será la vuelta de Boca al trabajo para buscar seguir ganando en el 2027",
+   "bajada": "El plantel xeneize vuelve de sus vacaciones y comienza este sábado la pretemporada en Ezeiza. Los puntos positivos, los nombres que se vienen y las diferencia con el semestre anterior.",
+   "leer": "Detalles exclusivos: así será la vuelta de Boca al trabajo para buscar seguir ganando en el 2027. El plantel xeneize vuelve de sus vacaciones y comienza este sábado la pretemporada en Ezeiza. Los puntos positivos, los nombres que se vienen y las diferencia con el semestre anterior.",
+   "fuente": "ole.com.ar",
+   "t": 1798844858000
+  },
+  {
+   "tema": "actualidad",
+   "titulo": "Mundial femenino 2027: el desafío histórico de la Argentina, que se medirá con España, la gran candidata",
+   "bajada": "El seleccionado de Germán Portanova disputará su quinta Copa del Mundo y buscará superar por primera vez la etapa de grupos; Brasil será el anfitrión de una edición inédita en Sudamérica.",
+   "leer": "Mundial femenino 2027: el desafío histórico de la Argentina, que se medirá con España, la gran candidata. El seleccionado de Germán Portanova disputará su quinta Copa del Mundo y buscará superar por primera vez la etapa de grupos; Brasil será el anfitrión de una edición inédita en Sudamérica.",
+   "fuente": "lanacion.com.ar",
+   "t": 1798844797000
+  },
+  {
+   "tema": "fútbol",
+   "titulo": "Primera baja para River en 2027: un jugador se va a España",
    "bajada": "",
-   "leer": "El defensor central que se disputan entre San Lorenzo y Huracán.",
-   "fuente": "Mundo Azulgrana",
-   "t": 1798823542000
+   "leer": "Primera baja para River en 2027: un jugador se va a España.",
+   "fuente": "TyC Sports",
+   "t": 1798844661000
+  },
+  {
+   "tema": "música",
+   "titulo": "Visitas nacionales e internacionales en icónicos espacios culturales: un repaso de lo que dejó el 2026 en Rosario",
+   "bajada": "",
+   "leer": "Visitas nacionales e internacionales en icónicos espacios culturales: un repaso de lo que dejó el 2026 en Rosario.",
+   "fuente": "Diario Digital Conclusión",
+   "t": 1798844121000
   },
   {
    "tema": "actualidad",
-   "titulo": "Las peleas internacionales que todos queremos ver en 2027",
-   "bajada": "En el inicio del año ya se palpita el duelo entre Ennis y Fundora, pero casi no hay esperanzas por Inoue vs. “Bam” Rodríguez.",
-   "leer": "Las peleas internacionales que todos queremos ver en 2027. En el inicio del año ya se palpita el duelo entre Ennis y Fundora, pero casi no hay esperanzas por Inoue vs. “Bam” Rodríguez.",
-   "fuente": "lanacion.com.ar",
-   "t": 1798823468000
+   "titulo": "Boca y River, recargados: así se preparan para un 2027 con la Copa Libertadores como principal obsesión",
+   "bajada": "Tras repartirse cinco de los nueve títulos de la última temporada, los dos gigantes del fútbol argentino quieren iniciar un nuevo ciclo de dominio. Con Arruabarrena y Ponzio respaldados y refuerzos puntuales en carpeta, apuntan a cortar la hegemonía brasileña en Sudamérica.",
+   "leer": "Boca y River, recargados: así se preparan para un 2027 con la Copa Libertadores como principal obsesión. Tras repartirse cinco de los nueve títulos de la última temporada, los dos gigantes del fútbol argentino quieren iniciar un nuevo ciclo de dominio. Con Arruabarrena y Ponzio respaldados y refuerzos puntuales en carpeta, apuntan a cortar la hegemonía brasileña en Sudamérica.",
+   "fuente": "clarin.com",
+   "t": 1798843371000
   },
   {
    "tema": "actualidad",
-   "titulo": "De Berlín a Nueva York: los espectaculares festejos alrededor del mundo",
-   "bajada": "Espectáculos de luces, fuegos artificiales y multitudinarias concentraciones marcaron la llegada de enero en algunos de los escenarios más emblemáticos del planeta.",
-   "leer": "De Berlín a Nueva York: los espectaculares festejos alrededor del mundo. Espectáculos de luces, fuegos artificiales y multitudinarias concentraciones marcaron la llegada de enero en algunos de los escenarios más emblemáticos del planeta.",
-   "fuente": "lanacion.com.ar",
-   "t": 1798823408000
+   "titulo": "Gregory Walton, psicólogo de la Universidad de Stanford, sobre cómo superar las inseguridades: \"Las dudas como estas, si no se abordan, pueden hacerse realidad\"",
+   "bajada": "La psicología estudia cómo las inseguridades pueden condicionar nuestras decisiones y qué pequeños cambios ayudan a recuperar la confianza y afrontar nuevos desafíos.",
+   "leer": "Gregory Walton, psicólogo de la Universidad de Stanford, sobre cómo superar las inseguridades: \"Las dudas como estas, si no se abordan, pueden hacerse realidad\". La psicología estudia cómo las inseguridades pueden condicionar nuestras decisiones y qué pequeños cambios ayudan a recuperar la confianza y afrontar nuevos desafíos.",
+   "fuente": "clarin.com",
+   "t": 1798843330000
+  },
+  {
+   "tema": "actualidad",
+   "titulo": "Reportan explosiones en una ciudad clave para el régimen de Irán, en medio de amenazas de ataques por parte de Trump",
+   "bajada": "Mohsen Rezaei advirtió a Estados Unidos que una nueva agresión provocará una respuesta con una capacidad ofensiva inédita de las Fuerzas Armadas de la República Islámica. Londres había retirado a su personal militar del país.",
+   "leer": "Reportan explosiones en una ciudad clave para el régimen de Irán, en medio de amenazas de ataques por parte de Trump. Mohsen Rezaei advirtió a Estados Unidos que una nueva agresión provocará una respuesta con una capacidad ofensiva inédita de las Fuerzas Armadas de la República Islámica. Londres había retirado a su personal militar del país.",
+   "fuente": "clarin.com",
+   "t": 1798842718000
+  },
+  {
+   "tema": "economía",
+   "titulo": "Las importaciones de China ganan terreno: las compras de autos crecieron más de 1.600% desde 2023",
+   "bajada": "Las compras argentinas de bienes de consumo y vehículos al gigante asiático más que se duplicaron su número desde 2023 y ya representan el 26,7% de las importaciones provenientes de ese mercado. En paralelo, China quedó a solo u$s1.000 millones de Brasil como principal socio comercial de la Argentina.",
+   "leer": "Las importaciones de China ganan terreno: las compras de autos crecieron más de 1.600% desde 2023. Las compras argentinas de bienes de consumo y vehículos al gigante asiático más que se duplicaron su número desde 2023 y ya representan el 26,7% de las importaciones provenientes de ese mercado. En paralelo, China quedó a solo u$s1.000 millones de Brasil como principal socio comercial de la Argentina.",
+   "fuente": "ambito.com",
+   "t": 1798840440000
+  },
+  {
+   "tema": "música",
+   "titulo": "Mala Sangre se sube al escenario este domingo y promete otra noche ricotera imperdible",
+   "bajada": "",
+   "leer": "Mala Sangre se sube al escenario este domingo y promete otra noche ricotera imperdible.",
+   "fuente": "Mi 8 - Mar del Plata",
+   "t": 1798838903000
+  },
+  {
+   "tema": "fútbol",
+   "titulo": "En Europa aseguran que un gigante del fútbol mundial pagaría la cláusula de Leonel Flores",
+   "bajada": "",
+   "leer": "En Europa aseguran que un gigante del fútbol mundial pagaría la cláusula de Leonel Flores.",
+   "fuente": "TyC Sports",
+   "t": 1798838281000
+  },
+  {
+   "tema": "fútbol",
+   "titulo": "La tajante decisión de Arruabarrena con los jugadores que deben volver a Boca",
+   "bajada": "",
+   "leer": "La tajante decisión de Arruabarrena con los jugadores que deben volver a Boca.",
+   "fuente": "Olé",
+   "t": 1798837667000
+  },
+  {
+   "tema": "política",
+   "titulo": "\"Tengo mi propio tuit firmado por Trump\": la anécdota que contó Milei en un streaming de Año Nuevo sobre su mensaje en defensa de los cubanos",
+   "bajada": "El mandatario se refirió al posteo que realizó en su cuenta de X en las horas previas a que Estados Unidos ataque Cuba. \"Cuba constituye una de las demostraciones empíricas más contundentes del fracaso del socialismo\", había publicado el libertario.",
+   "leer": "\"Tengo mi propio tuit firmado por Trump\": la anécdota que contó Milei en un streaming de Año Nuevo sobre su mensaje en defensa de los cubanos. El mandatario se refirió al posteo que realizó en su cuenta de X en las horas previas a que Estados Unidos ataque Cuba. \"Cuba constituye una de las demostraciones empíricas más contundentes del fracaso del socialismo\", había publicado el libertario.",
+   "fuente": "clarin.com",
+   "t": 1798837562000
+  },
+  {
+   "tema": "espectáculos",
+   "titulo": "Mejor no desempolvar \"Belleza americana\": hoy funciona demasiado bien como biopic de Kevin Spacey",
+   "bajada": "A más de 25 años de su estreno, la película de Sam Mendes ganó otra lectura a la luz de las denuncias contra su protagonista. El actor ganó el Oscar por interpretar a un hombre obsesionado con una adolescente. Hoy, volver a verla puede resultar bastante más incómodo...",
+   "leer": "Mejor no desempolvar \"Belleza americana\": hoy funciona demasiado bien como biopic de Kevin Spacey. A más de 25 años de su estreno, la película de Sam Mendes ganó otra lectura a la luz de las denuncias contra su protagonista. El actor ganó el Oscar por interpretar a un hombre obsesionado con una adolescente. Hoy, volver a verla puede resultar bastante más incómodo...",
+   "fuente": "clarin.com",
+   "t": 1798837096000
+  },
+  {
+   "tema": "política",
+   "titulo": "El plan de Milei para ganar en primera vuelta: los acuerdos de Karina y la pelea con Kicillof",
+   "bajada": "El equilibrio frágil de La Libertad Avanza: entre el exitismo, la polarización con el gobernador bonearense y las negociaciones con gobernadores. El Presidente viaja al Foro Económico en Suiza y a Córdoba y se recluye en Olivos antes del inicio de las sesiones extraordinarias.",
+   "leer": "El plan de Milei para ganar en primera vuelta: los acuerdos de Karina y la pelea con Kicillof. El equilibrio frágil de La Libertad Avanza: entre el exitismo, la polarización con el gobernador bonearense y las negociaciones con gobernadores. El Presidente viaja al Foro Económico en Suiza y a Córdoba y se recluye en Olivos antes del inicio de las sesiones extraordinarias.",
+   "fuente": "clarin.com",
+   "t": 1798836463000
+  },
+  {
+   "tema": "el mundo",
+   "titulo": "Los demócratas asumen la mayoría en el Congreso de EE.UU. y Europa respira aliviada",
+   "bajada": "La Unión Europea espera que el nuevo equilibrio político en Washington modere las políticas más agresivas de Donald Trump. Aranceles, guerra en Ucrania y otros temas sensibles para la relación transoceánica.",
+   "leer": "Los demócratas asumen la mayoría en el Congreso de EE.UU. y Europa respira aliviada. La Unión Europea espera que el nuevo equilibrio político en Washington modere las políticas más agresivas de Donald Trump. Aranceles, guerra en Ucrania y otros temas sensibles para la relación transoceánica.",
+   "fuente": "clarin.com",
+   "t": 1798835410000
+  },
+  {
+   "tema": "fútbol",
+   "titulo": "La camiseta de River por los 125 años, la mejor del mundo en 2026",
+   "bajada": "",
+   "leer": "La camiseta de River por los 125 años, la mejor del mundo en 2026.",
+   "fuente": "Olé",
+   "t": 1798835175000
+  },
+  {
+   "tema": "recitales",
+   "titulo": "Eruca Sativa volverá a GAP el 29 de enero",
+   "bajada": "",
+   "leer": "Eruca Sativa volverá a GAP el 29 de enero.",
+   "fuente": "Fm La Boca",
+   "t": 1798834070000
+  },
+  {
+   "tema": "deportes",
+   "titulo": "El conmovedor adiós al arquero de Santos: Neymar viajó en helicóptero para el último homenaje a Diógenes y su familia",
+   "bajada": "Entre otros futbolistas, estuvieron presentes Elano y César Sampaio. Sus restos están en el mismo cementerio que Pelé y otras figuras del deporte y la cultura brasileña.",
+   "leer": "El conmovedor adiós al arquero de Santos: Neymar viajó en helicóptero para el último homenaje a Diógenes y su familia. Entre otros futbolistas, estuvieron presentes Elano y César Sampaio. Sus restos están en el mismo cementerio que Pelé y otras figuras del deporte y la cultura brasileña.",
+   "fuente": "clarin.com",
+   "t": 1798833880000
+  },
+  {
+   "tema": "política",
+   "titulo": "Milei redobló sus acusaciones contra Villarruel tras el mensaje que la vice publicó por Año Nuevo con foco en la crisis laboral: \"Había una cómplice adentro\"",
+   "bajada": "El Presidente afirmó que, en 2025, el kirchnerismo intentó un \"golpe de Estado\" y que la vicepresidenta trabajó \"activamente\" para ayudar a que eso se concretara.",
+   "leer": "Milei redobló sus acusaciones contra Villarruel tras el mensaje que la vice publicó por Año Nuevo con foco en la crisis laboral: \"Había una cómplice adentro\". El Presidente afirmó que, en 2025, el kirchnerismo intentó un \"golpe de Estado\" y que la vicepresidenta trabajó \"activamente\" para ayudar a que eso se concretara.",
+   "fuente": "clarin.com",
+   "t": 1798833816000
+  },
+  {
+   "tema": "fútbol",
+   "titulo": "El sorpresivo mensaje de fin de año de Baltasar Rodríguez que hizo reaccionar a los hinchas de Racing",
+   "bajada": "",
+   "leer": "El sorpresivo mensaje de fin de año de Baltasar Rodríguez que hizo reaccionar a los hinchas de Racing.",
+   "fuente": "0221",
+   "t": 1798831140000
+  },
+  {
+   "tema": "el mundo",
+   "titulo": "Tragedia en Bolivia: al menos 10 muertos y cinco heridos al caer el vehículo que trasladaba a una banda de cumbia durante los festejos Año Nuevo",
+   "bajada": "Integrantes del grupo \"Sabor Cumbiero\" iban a un festejo por Año Nuevo a Consata, en el norte de La Paz. Las intensas lluvias habrían deteriorado el camino.",
+   "leer": "Tragedia en Bolivia: al menos 10 muertos y cinco heridos al caer el vehículo que trasladaba a una banda de cumbia durante los festejos Año Nuevo. Integrantes del grupo \"Sabor Cumbiero\" iban a un festejo por Año Nuevo a Consata, en el norte de La Paz. Las intensas lluvias habrían deteriorado el camino.",
+   "fuente": "clarin.com",
+   "t": 1798830742000
+  },
+  {
+   "tema": "deportes",
+   "titulo": "De la cocaína y la marihuana al Ozempic: las nuevas reglas antidoping que cambian el deporte mundial en 2027",
+   "bajada": "El nuevo código modifica las sanciones por el consumo de drogas recreativas, contempla más situaciones de contaminación involuntaria y refuerza la protección de los menores de edad. Javier Milei firmó un DNU para adecuar la legislación argentina y evitar eventuales sanciones internacionales.",
+   "leer": "De la cocaína y la marihuana al Ozempic: las nuevas reglas antidoping que cambian el deporte mundial en 2027. El nuevo código modifica las sanciones por el consumo de drogas recreativas, contempla más situaciones de contaminación involuntaria y refuerza la protección de los menores de edad. Javier Milei firmó un DNU para adecuar la legislación argentina y evitar eventuales sanciones internacionales.",
+   "fuente": "clarin.com",
+   "t": 1798829950000
+  },
+  {
+   "tema": "sociedad",
+   "titulo": "Video: un joven que se puso a tirar pirotecnia desde un auto a toda velocidad por una rambla de Punta del Este en Año Nuevo",
+   "bajada": "Hubo un repudio generalizado en redes sociales tras viralizarse la grabación. A bordo de un automóvil blanco en movimiento, el muchacho asomó el torso para accionar elementos pirotécnicos en plena vía pública.",
+   "leer": "Video: un joven que se puso a tirar pirotecnia desde un auto a toda velocidad por una rambla de Punta del Este en Año Nuevo. Hubo un repudio generalizado en redes sociales tras viralizarse la grabación. A bordo de un automóvil blanco en movimiento, el muchacho asomó el torso para accionar elementos pirotécnicos en plena vía pública.",
+   "fuente": "clarin.com",
+   "t": 1798829054000
+  },
+  {
+   "tema": "deportes",
+   "titulo": "Cristiano Ronaldo y su peor inicio de 2027: no hizo goles, Al Nassr perdió el clásico y los rivales le gritaron \"Messi, Messi, Messi\"",
+   "bajada": "El \"Bicho\" sigue a ocho tantos de los 1.000 y fue reemplazado en el final del duelo contra Al Hilal, que ganó 1-0 y abrió la brecha como líder a seis puntos. Mirá el resumen.",
+   "leer": "Cristiano Ronaldo y su peor inicio de 2027: no hizo goles, Al Nassr perdió el clásico y los rivales le gritaron \"Messi, Messi, Messi\". El \"Bicho\" sigue a ocho tantos de los 1.000 y fue reemplazado en el final del duelo contra Al Hilal, que ganó 1-0 y abrió la brecha como líder a seis puntos. Mirá el resumen.",
+   "fuente": "clarin.com",
+   "t": 1798828814000
+  },
+  {
+   "tema": "clima",
+   "titulo": "Vuelve el calor al AMBA y varias provincias están bajo alerta por tormentas y temperaturas extremas",
+   "bajada": "",
+   "leer": "Vuelve el calor al AMBA y varias provincias están bajo alerta por tormentas y temperaturas extremas.",
+   "fuente": "El Destape",
+   "t": 1798827969000
+  },
+  {
+   "tema": "fútbol",
+   "titulo": "Matheu puso primera en Banfield: el llamado de Agüero, su salida de Independiente y “no venimos a mentir”",
+   "bajada": "",
+   "leer": "Matheu puso primera en Banfield: el llamado de Agüero, su salida de Independiente y “no venimos a mentir”.",
+   "fuente": "TyC Sports",
+   "t": 1798826094000
+  },
+  {
+   "tema": "economía",
+   "titulo": "Hackeo a la empresa que procesa pagos de Visa, Mastercard y American Express: paso a paso, qué hacer si bloquearon tu tarjeta",
+   "bajada": "Prisma sufrió en las últimas horas una filtración de datos por un ciberataque, e inhabilitó los plásticos como medida preventiva.",
+   "leer": "Hackeo a la empresa que procesa pagos de Visa, Mastercard y American Express: paso a paso, qué hacer si bloquearon tu tarjeta. Prisma sufrió en las últimas horas una filtración de datos por un ciberataque, e inhabilitó los plásticos como medida preventiva.",
+   "fuente": "clarin.com",
+   "t": 1798825447000
   },
   {
    "tema": "economía",
@@ -58,63 +282,7 @@
    "t": 1798823160000
   },
   {
-   "tema": "fútbol",
-   "titulo": "Misterio en la Premier League: un delantero está desaparecido desde hace 13 días",
-   "bajada": "Se trata de Robinio Vaz, punta francés del Hull City, que dejó de ir a los entrenamientos el 19 de diciembre.",
-   "leer": "Misterio en la Premier League: un delantero está desaparecido desde hace 13 días. Se trata de Robinio Vaz, punta francés del Hull City, que dejó de ir a los entrenamientos el 19 de diciembre.",
-   "fuente": "ole.com.ar",
-   "t": 1798823117000
-  },
-  {
-   "tema": "actualidad",
-   "titulo": "Síndrome del Grinch: por qué algunas personas rechazan las fiestas de fin de año",
-   "bajada": "La psicóloga Beatriz Goldberg analizó en LN+ las causas detrás del malestar emocional; propuso herramientas para enfrentar esa melancolía.",
-   "leer": "Síndrome del Grinch: por qué algunas personas rechazan las fiestas de fin de año. La psicóloga Beatriz Goldberg analizó en LN+ las causas detrás del malestar emocional; propuso herramientas para enfrentar esa melancolía.",
-   "fuente": "lanacion.com.ar",
-   "t": 1798822800000
-  },
-  {
-   "tema": "fútbol",
-   "titulo": "Copa Sudamericana 2027: cuándo es el sorteo de la fase de grupos, fechas clave y todos los clasificados",
-   "bajada": "Con seis equipos argentinos y un nuevo formato en la Primera Fase, la Conmebol definió los cruces preliminares y el calendario completo de la nueva edición de la Gran Conquista. Acá, todos los detalles.",
-   "leer": "Copa Sudamericana 2027: cuándo es el sorteo de la fase de grupos, fechas clave y todos los clasificados. Con seis equipos argentinos y un nuevo formato en la Primera Fase, la Conmebol definió los cruces preliminares y el calendario completo de la nueva edición de la Gran Conquista. Acá, todos los detalles.",
-   "fuente": "ole.com.ar",
-   "t": 1798822786000
-  },
-  {
-   "tema": "fútbol",
-   "titulo": "Dolor en el fútbol mundial: falleció Arthur Sales, quien había sufrido un fuerte golpe en la cabeza días después de jugar la final de la Intercontinental ante el PSG",
-   "bajada": "El delantero del Mamelodi Sundowns, de 24 años, estaba internado desde el 19 de diciembre, cuando sufrió un fuerte traumatismo de cráneo durante un entrenamiento.",
-   "leer": "Dolor en el fútbol mundial: falleció Arthur Sales, quien había sufrido un fuerte golpe en la cabeza días después de jugar la final de la Intercontinental ante el PSG. El delantero del Mamelodi Sundowns, de 24 años, estaba internado desde el 19 de diciembre, cuando sufrió un fuerte traumatismo de cráneo durante un entrenamiento.",
-   "fuente": "ole.com.ar",
-   "t": 1798822678000
-  },
-  {
-   "tema": "fútbol",
-   "titulo": "Furor por ver a River y a Messi en el Monumental: qué sector queda disponible en medio de la preventa",
-   "bajada": "",
-   "leer": "Furor por ver a River y a Messi en el Monumental: qué sector queda disponible en medio de la preventa.",
-   "fuente": "Olé",
-   "t": 1798822359000
-  },
-  {
-   "tema": "actualidad",
-   "titulo": "Otra tragedia en el fútbol: murió Arthur Sales, el jugador del Mamelodi subcampeón de la Copa Intercontinental que se golpeó la cabeza en una práctica",
-   "bajada": "El delantero brasileño de 24 años se accidentó en un entrenamiento, cuatro días después de perder contra el PSG en la final en Qatar. El comunicado del club sudafricano tras la lamentable noticia.",
-   "leer": "Otra tragedia en el fútbol: murió Arthur Sales, el jugador del Mamelodi subcampeón de la Copa Intercontinental que se golpeó la cabeza en una práctica. El delantero brasileño de 24 años se accidentó en un entrenamiento, cuatro días después de perder contra el PSG en la final en Qatar. El comunicado del club sudafricano tras la lamentable noticia.",
-   "fuente": "clarin.com",
-   "t": 1798821212000
-  },
-  {
-   "tema": "música",
-   "titulo": "Rata Blanca confirmó su regreso a Córdoba para mayo de 2027",
-   "bajada": "",
-   "leer": "Rata Blanca confirmó su regreso a Córdoba para mayo de 2027.",
-   "fuente": "https://www.radiourbanasf.com.ar/",
-   "t": 1798820631000
-  },
-  {
-   "tema": "actualidad",
+   "tema": "sociedad",
    "titulo": "Mar del Plata recibió el Año Nuevo con brindis en la playa y buen pronóstico para la temporada 2027",
    "bajada": "Las reservas llegaron al 86%, once puntos arriba que en el arranque del verano pasado. Si bien los números son positivos, hay cautela en el sector hotelero por cómo seguirá el nivel de ocupación durante el resto de las vacaciones.",
    "leer": "Mar del Plata recibió el Año Nuevo con brindis en la playa y buen pronóstico para la temporada 2027. Las reservas llegaron al 86%, once puntos arriba que en el arranque del verano pasado. Si bien los números son positivos, hay cautela en el sector hotelero por cómo seguirá el nivel de ocupación durante el resto de las vacaciones.",
@@ -122,28 +290,12 @@
    "t": 1798818942000
   },
   {
-   "tema": "actualidad",
-   "titulo": "Vera y Aitana, las primeras bebés de 2027 en España: nacieron a medianoche en Madrid y Valencia",
-   "bajada": "Las dos llegaron al mundo exactamente a las 00:00 del 1 de enero. Vera nació en el Hospital Puerta de Hierro de Majadahonda y Aitana, en Valencia. En los primeros minutos del año también nacieron Aarón, en Almería, y Lucas, en Badalona.",
-   "leer": "Vera y Aitana, las primeras bebés de 2027 en España: nacieron a medianoche en Madrid y Valencia. Las dos llegaron al mundo exactamente a las 00:00 del 1 de enero. Vera nació en el Hospital Puerta de Hierro de Majadahonda y Aitana, en Valencia. En los primeros minutos del año también nacieron Aarón, en Almería, y Lucas, en Badalona.",
-   "fuente": "clarin.com",
-   "t": 1798818487000
-  },
-  {
    "tema": "economía",
-   "titulo": "Arranca la baja de retenciones gradual para el campo: el costo fiscal superará los u$s1,6 millones en dos años",
-   "bajada": "El esquema de reducción gradual de los derechos de exportación comenzó a regir este 1° de enero y contempla recortes para la soja, el maíz, el sorgo y el girasol. El costo fiscal estimado será de u$s415 millones durante este año y trepará a u$s1.224 millones en 2028.",
-   "leer": "Arranca la baja de retenciones gradual para el campo: el costo fiscal superará los u$s1,6 millones en dos años. El esquema de reducción gradual de los derechos de exportación comenzó a regir este 1° de enero y contempla recortes para la soja, el maíz, el sorgo y el girasol. El costo fiscal estimado será de u$s415 millones durante este año y trepará a u$s1.224 millones en 2028.",
-   "fuente": "ambito.com",
-   "t": 1798817460000
-  },
-  {
-   "tema": "fútbol",
-   "titulo": "Fue refuerzo en Estudiantes, jugó poco y podría irse a un grande",
-   "bajada": "",
-   "leer": "Fue refuerzo en Estudiantes, jugó poco y podría irse a un grande.",
-   "fuente": "0221",
-   "t": 1798814940000
+   "titulo": "El oro cerró su peor año desde 2013: qué pasó y por qué preocupa a la minería argentina",
+   "bajada": "El metal perdió un 17% de su valor durante 2026 y retrocedió un 36% desde su máximo histórico de enero. Representa casi el 60% de las exportaciones mineras argentinas.",
+   "leer": "El oro cerró su peor año desde 2013: qué pasó y por qué preocupa a la minería argentina. El metal perdió un 17% de su valor durante 2026 y retrocedió un 36% desde su máximo histórico de enero. Representa casi el 60% de las exportaciones mineras argentinas.",
+   "fuente": "clarin.com",
+   "t": 1798818089000
   },
   {
    "tema": "fútbol",
@@ -155,11 +307,11 @@
   },
   {
    "tema": "fútbol",
-   "titulo": "Cuello: de irse gratis de Racing a posible compra millonaria",
+   "titulo": "San Lorenzo consiguió el dinero y le pagará a Piatti: de dónde salió la plata",
    "bajada": "",
-   "leer": "Cuello: de irse gratis de Racing a posible compra millonaria.",
-   "fuente": "Racing de Alma",
-   "t": 1798814050000
+   "leer": "San Lorenzo consiguió el dinero y le pagará a Piatti: de dónde salió la plata.",
+   "fuente": "Mundo Azulgrana",
+   "t": 1798814031000
   },
   {
    "tema": "fútbol",
@@ -170,84 +322,12 @@
    "t": 1798813825000
   },
   {
-   "tema": "política",
-   "titulo": "Milei habló en un streaming tras el brindis de Año Nuevo y aseguró: \"Vamos a ganar las elecciones sin tener que hacer un Plan Platita\"",
-   "bajada": "Durante la inesperada entrevista, realizada en vivo minutos de la medianoche, el Presidente además vaticinó un 2027 con menor inflación, recuperación salarial y crecimiento económico.",
-   "leer": "Milei habló en un streaming tras el brindis de Año Nuevo y aseguró: \"Vamos a ganar las elecciones sin tener que hacer un Plan Platita\". Durante la inesperada entrevista, realizada en vivo minutos de la medianoche, el Presidente además vaticinó un 2027 con menor inflación, recuperación salarial y crecimiento económico.",
-   "fuente": "clarin.com",
-   "t": 1798811352000
-  },
-  {
-   "tema": "el mundo",
-   "titulo": "Cuba celebra 68 años de la Revolución \"bajo las peores amenazas\", dice Díaz Canel",
-   "bajada": "En un mensaje en X, el presidente cubano remarcó los \"enormes sacrificios y extraordinarios esfuerzos, de muchas generaciones\". \"Saldremos adelante y venceremos todos los obstáculos\", había dicho antes Raúl Castro.",
-   "leer": "Cuba celebra 68 años de la Revolución \"bajo las peores amenazas\", dice Díaz Canel. En un mensaje en X, el presidente cubano remarcó los \"enormes sacrificios y extraordinarios esfuerzos, de muchas generaciones\". \"Saldremos adelante y venceremos todos los obstáculos\", había dicho antes Raúl Castro.",
-   "fuente": "clarin.com",
-   "t": 1798810710000
-  },
-  {
-   "tema": "fútbol",
-   "titulo": "Bomba en el mercado: Manchester United estaría dispuesto a pagar la cláusula de una joven figura de Boca Juniors",
-   "bajada": "",
-   "leer": "Bomba en el mercado: Manchester United estaría dispuesto a pagar la cláusula de una joven figura de Boca Juniors.",
-   "fuente": "Infobae",
-   "t": 1798810020000
-  },
-  {
-   "tema": "sociedad",
-   "titulo": "Año Nuevo trágico en Mar del Plata: murió un joven al caer de un paredón en Playa Grande",
-   "bajada": "El llamado al 911 llegó este viernes por la mañana, y la Policía Científica se encuentra trabajando en el lugar.",
-   "leer": "Año Nuevo trágico en Mar del Plata: murió un joven al caer de un paredón en Playa Grande. El llamado al 911 llegó este viernes por la mañana, y la Policía Científica se encuentra trabajando en el lugar.",
-   "fuente": "clarin.com",
-   "t": 1798809894000
-  },
-  {
-   "tema": "el mundo",
-   "titulo": "Israel bombardea Gaza en Año Nuevo y deja al menos 14 muertos, entre ellos niños",
-   "bajada": "Entre las víctimas hay siete integrantes de una misma familia y el hijo de un alcalde. La nueva escalada militar frustró las expectativas de los residentes que aguardaban mayor estabilidad para el inicio de 2027.",
-   "leer": "Israel bombardea Gaza en Año Nuevo y deja al menos 14 muertos, entre ellos niños. Entre las víctimas hay siete integrantes de una misma familia y el hijo de un alcalde. La nueva escalada militar frustró las expectativas de los residentes que aguardaban mayor estabilidad para el inicio de 2027.",
-   "fuente": "clarin.com",
-   "t": 1798808395000
-  },
-  {
-   "tema": "sociedad",
-   "titulo": "Súper Niño en Argentina, EN VIVO: más crecidas en el Litoral, vuelve el calor al AMBA y hay alerta amarilla en el interior",
-   "bajada": "¿Qué dice el último pronóstico del tiempo del Servicio Meteorológico Nacional en el comienzo de un nuevo año?",
-   "leer": "¿Qué dice el último pronóstico del tiempo del Servicio Meteorológico Nacional en el comienzo de un nuevo año?",
-   "fuente": "clarin.com",
-   "t": 1798807533000
-  },
-  {
-   "tema": "música",
-   "titulo": "La Plata volvió a ser un punto cultural clave para el pop, el rock y la música emergente",
-   "bajada": "",
-   "leer": "La Plata volvió a ser un punto cultural clave para el pop, el rock y la música emergente.",
-   "fuente": "0221",
-   "t": 1798807320000
-  },
-  {
    "tema": "espectáculos",
    "titulo": "Los nuevos Dumbledore, McGonagall, Snape y Hagrid: cómo entrar en un personaje que el público ya cree conocer",
    "bajada": "• John Lithgow confiesa que empezó a filmar aterrado y Janet McTeer lleva en su vestuario un recuerdo de Maggie Smith. • Paapa Essiedu pasó de esperar los libros a medianoche a interpretar a Snape, y Nick Frost todavía no cae.",
    "leer": "Los nuevos Dumbledore, McGonagall, Snape y Hagrid: cómo entrar en un personaje que el público ya cree conocer. • John Lithgow confiesa que empezó a filmar aterrado y Janet McTeer lleva en su vestuario un recuerdo de Maggie Smith. • Paapa Essiedu pasó de esperar los libros a medianoche a interpretar a Snape, y Nick Frost todavía no cae.",
    "fuente": "clarin.com",
    "t": 1798807086000
-  },
-  {
-   "tema": "política",
-   "titulo": "Milei, EN VIVO: \"Dejar atrás el pasado decadente\", el mensaje del Presidente a los jóvenes por Año Nuevo y el pedido de reelección",
-   "bajada": "El mandatario compartió un video minutos después de la medianoche desde la Quinta de Olivos.",
-   "leer": "El mandatario compartió un video minutos después de la medianoche desde la Quinta de Olivos.",
-   "fuente": "clarin.com",
-   "t": 1798806441000
-  },
-  {
-   "tema": "fútbol",
-   "titulo": "Qué hará Boca con los jugadores que no serán considerados",
-   "bajada": "",
-   "leer": "Qué hará Boca con los jugadores que no serán considerados.",
-   "fuente": "TyC Sports",
-   "t": 1798805517000
   },
   {
    "tema": "clima",
@@ -258,36 +338,12 @@
    "t": 1798805453000
   },
   {
-   "tema": "clima",
-   "titulo": "Vuelve el calor al AMBA en el arranque de 2027 y hay alertas por tormentas en varias provincias",
-   "bajada": "",
-   "leer": "Vuelve el calor al AMBA en el arranque de 2027 y hay alertas por tormentas en varias provincias.",
-   "fuente": "Crónica",
-   "t": 1798805393000
-  },
-  {
-   "tema": "fútbol",
-   "titulo": "River avanza en la venta de un futbolistas que estuvo cedido en 2026",
-   "bajada": "",
-   "leer": "River avanza en la venta de un futbolistas que estuvo cedido en 2026.",
-   "fuente": "TyC Sports",
-   "t": 1798805387000
-  },
-  {
    "tema": "fútbol",
    "titulo": "Independiente cumplió 122 años: cinco proezas, ídolos, desafíos y todos sus títulos",
    "bajada": "",
    "leer": "Independiente cumplió 122 años: cinco proezas, ídolos, desafíos y todos sus títulos.",
    "fuente": "Olé",
    "t": 1798799404000
-  },
-  {
-   "tema": "política",
-   "titulo": "Cristina enfrenta dos juicio clave en el año electoral y Máximo va por primera vez al banquillo",
-   "bajada": "El TOF 7 proyecta ingresar en la etapa de alegatos por la causa Cuadernos durante la primera parte del año. En paralelo, entre febrero y marzo se inician las indagatorias presenciales en el debate unificado de Hotesur y Los Sauces.",
-   "leer": "Cristina enfrenta dos juicio clave en el año electoral y Máximo va por primera vez al banquillo. El TOF 7 proyecta ingresar en la etapa de alegatos por la causa Cuadernos durante la primera parte del año. En paralelo, entre febrero y marzo se inician las indagatorias presenciales en el debate unificado de Hotesur y Los Sauces.",
-   "fuente": "clarin.com",
-   "t": 1798797604000
   },
   {
    "tema": "recitales",
@@ -306,36 +362,12 @@
    "t": 1798794008000
   },
   {
-   "tema": "espectáculos",
-   "titulo": "Entre clásicos monumentales, la huella de Borges y la salida inesperada de Julio Bocca: cómo fue el año del Ballet del Teatro Colón",
-   "bajada": "La compañía concluyó un ciclo marcado por la salida de Julio Bocca de la dirección y una cartelera diversa en propuestas estéticas. El repertorio combinó títulos tradicionales con piezas contemporáneas y puestas internacionales, aunque con escasa presencia de creadores residentes en el país.",
-   "leer": "Entre clásicos monumentales, la huella de Borges y la salida inesperada de Julio Bocca: cómo fue el año del Ballet del Teatro Colón. La compañía concluyó un ciclo marcado por la salida de Julio Bocca de la dirección y una cartelera diversa en propuestas estéticas. El repertorio combinó títulos tradicionales con piezas contemporáneas y puestas internacionales, aunque con escasa presencia de creadores residentes en el país.",
-   "fuente": "clarin.com",
-   "t": 1798794007000
-  },
-  {
    "tema": "tecnología",
    "titulo": "Baches, inflación y elecciones: cómo es MuniSim, el videojuego viral que te permite ser intendente de tu ciudad",
    "bajada": "Fue desarrollado en un mes por un ingeniero informático del conurbano bonaerense con ayuda de la inteligencia artificial. Recrea ciudades argentinas con sus calles, barrios y lugares emblemáticos. Cómo jugar gratis desde el celular o la computadora.",
    "leer": "Baches, inflación y elecciones: cómo es MuniSim, el videojuego viral que te permite ser intendente de tu ciudad. Fue desarrollado en un mes por un ingeniero informático del conurbano bonaerense con ayuda de la inteligencia artificial. Recrea ciudades argentinas con sus calles, barrios y lugares emblemáticos. Cómo jugar gratis desde el celular o la computadora.",
    "fuente": "clarin.com",
    "t": 1798794005000
-  },
-  {
-   "tema": "deportes",
-   "titulo": "Calendario deportivo 2027: los grandes eventos mundiales y el camino de los atletas argentinos hacia Los Ángeles 2028",
-   "bajada": "Desde el Mundial de básquetbol en Qatar hasta la Copa del Mundo de rugby en Australia, múltiples disciplinas celebrarán sus máximas competencias globales. La cita continental en la capital peruana entregará pasajes directos en 19 deportes para la delegación albiceleste.",
-   "leer": "Calendario deportivo 2027: los grandes eventos mundiales y el camino de los atletas argentinos hacia Los Ángeles 2028. Desde el Mundial de básquetbol en Qatar hasta la Copa del Mundo de rugby en Australia, múltiples disciplinas celebrarán sus máximas competencias globales. La cita continental en la capital peruana entregará pasajes directos en 19 deportes para la delegación albiceleste.",
-   "fuente": "clarin.com",
-   "t": 1798793161000
-  },
-  {
-   "tema": "deportes",
-   "titulo": "Es argentina, fue jugadora en San Telmo y Benfica de Portugal y hoy practica fútbol gaélico, el deporte sensación de Irlanda",
-   "bajada": "Es el deporte nacional y se transmite en directo por TV abierta y streaming. Yanina Venara se interiorizó y comenzó a jugarlo exclusivamente. Pero extrañó la número 5 y ahora también juega fútbol convencional en Dublín.",
-   "leer": "Es argentina, fue jugadora en San Telmo y Benfica de Portugal y hoy practica fútbol gaélico, el deporte sensación de Irlanda. Es el deporte nacional y se transmite en directo por TV abierta y streaming. Yanina Venara se interiorizó y comenzó a jugarlo exclusivamente. Pero extrañó la número 5 y ahora también juega fútbol convencional en Dublín.",
-   "fuente": "clarin.com",
-   "t": 1798792441000
   }
  ]
 }
