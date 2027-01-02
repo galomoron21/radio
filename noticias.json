@@ -1,45 +1,165 @@
 {
- "t": 1798846761185,
+ "t": 1798870668493,
  "items": [
   {
    "tema": "actualidad",
-   "titulo": "Explosivo sacude el centro de Trujillo: Atacan galería a dos cuadras de la Plaza de Armas",
-   "bajada": "La detonación ocurrió durante las primeras horas del 1 de enero del 2027 y dejó daños en el portón, la vereda y al menos cinco comercios cercanos. La PNP investiga a los responsables.",
-   "leer": "Explosivo sacude el centro de Trujillo: Atacan galería a dos cuadras de la Plaza de Armas. La detonación ocurrió durante las primeras horas del 1 de enero del 2027 y dejó daños en el portón, la vereda y al menos cinco comercios cercanos. La PNP investiga a los responsables.",
-   "fuente": "infobae.com",
-   "t": 1798846500000
-  },
-  {
-   "tema": "actualidad",
-   "titulo": "El mensaje de Donald Trump tras lanzar nuevos ataques contra Irán",
-   "bajada": "El presidente estadounidense calificó la operación como la mayor de la era militar moderna y la justificó con acusaciones de agresión sostenida durante 47 años contra su país y el mundo.",
-   "leer": "El mensaje de Donald Trump tras lanzar nuevos ataques contra Irán. El presidente estadounidense calificó la operación como la mayor de la era militar moderna y la justificó con acusaciones de agresión sostenida durante 47 años contra su país y el mundo.",
-   "fuente": "infobae.com",
-   "t": 1798846320000
-  },
-  {
-   "tema": "actualidad",
-   "titulo": "EE.UU. pospone visita a Panamá de buque hospital por \"necesidades operativas en evolución\"",
-   "bajada": "Ciudad de Panamá, 1 ene (EFE).- La Armada estadounidense pospuso la visita a Panamá de un buque hospital, programada del 2 al 8 de enero, \"debido a necesidades operativas en evolución\", en medio de la tensión tras el ataque de EE.UU. a instalaciones militares en Cuba del pasado 28 de diciembre. La Embajada de EE.UU.",
-   "leer": "EE.UU. pospone visita a Panamá de buque hospital por \"necesidades operativas en evolución\". Ciudad de Panamá, 1 ene (EFE).- La Armada estadounidense pospuso la visita a Panamá de un buque hospital, programada del 2 al 8 de enero, \"debido a necesidades operativas en evolución\", en medio de la tensión tras el ataque de EE.UU. a instalaciones militares en Cuba del pasado 28 de diciembre. La Embajada de EE.UU.",
-   "fuente": "infobae.com",
-   "t": 1798846301000
-  },
-  {
-   "tema": "actualidad",
-   "titulo": "Estados Unidos e Israel lanzaron un fuerte bombardeo sobre Irán",
-   "bajada": "Se registraron explosiones en tres ciudades, incluida la capital, Teherán; Trump había advertido que el país “se estaba portando mal”.",
-   "leer": "Estados Unidos e Israel lanzaron un fuerte bombardeo sobre Irán. Se registraron explosiones en tres ciudades, incluida la capital, Teherán; Trump había advertido que el país “se estaba portando mal”.",
+   "titulo": "EE.UU. e Israel lanzaron una feroz ofensiva conjunta contra Irán",
+   "bajada": "Se registraron explosiones en varias ciudades, incluida la capital; Trump confirmó que para el ataque se usaron aviones, misiles y drones; Teherán respondió lanzando misiles.",
+   "leer": "EE.UU. e Israel lanzaron una feroz ofensiva conjunta contra Irán. Se registraron explosiones en varias ciudades, incluida la capital; Trump confirmó que para el ataque se usaron aviones, misiles y drones; Teherán respondió lanzando misiles.",
    "fuente": "lanacion.com.ar",
-   "t": 1798846134000
+   "t": 1798870567000
   },
   {
    "tema": "actualidad",
-   "titulo": "Un bombardeo del Ejército deja 29 muertos de un grupo ilegal armado en Colombia",
-   "bajada": "Es el mayor número de bajas que sufre un grupo armado en los 16 bombardeos ordenados ​por Abelardo de la Espriella desde ⁠que asumió la presidencia en agosto de 2026.",
-   "leer": "Un bombardeo del Ejército deja 29 muertos de un grupo ilegal armado en Colombia. Es el mayor número de bajas que sufre un grupo armado en los 16 bombardeos ordenados ​por Abelardo de la Espriella desde ⁠que asumió la presidencia en agosto de 2026.",
+   "titulo": "Un bosque como regalo de Reyes: una idea diferente que deja huella y sigue creciendo",
+   "bajada": "¿Y si este año los Reyes Magos regalaran un bosque? Banco de Bosques permite convertir una donación en una forma de proteger los bosques nativos argentinos.",
+   "leer": "Un bosque como regalo de Reyes: una idea diferente que deja huella y sigue creciendo. ¿Y si este año los Reyes Magos regalaran un bosque? Banco de Bosques permite convertir una donación en una forma de proteger los bosques nativos argentinos.",
    "fuente": "lanacion.com.ar",
-   "t": 1798845251000
+   "t": 1798869720000
+  },
+  {
+   "tema": "actualidad",
+   "titulo": "EN VIVO: Trump afirmó que los ataques de EEUU tuvieron como objetivo una reunión del líder supremo iraní, Mojtaba Khamenei, y altos mandos militares",
+   "bajada": "El mandatario sostuvo que Washington podría conocer el resultado del bombardeo “quizás en 24 a 48 horas” o “cuando aparezcan los cuerpos”. Además, descartó reanudar las negociaciones con Teherán y aseguró que la ofensiva continuará “el tiempo que haga falta”.",
+   "leer": "El mandatario sostuvo que Washington podría conocer el resultado del bombardeo “quizás en 24 a 48 horas” o “cuando aparezcan los cuerpos”. Además, descartó reanudar las negociaciones con Teherán y aseguró que la ofensiva continuará “el tiempo que haga falta”.",
+   "fuente": "infobae.com",
+   "t": 1798869698000
+  },
+  {
+   "tema": "actualidad",
+   "titulo": "Un muerto y dos heridos en Dubái por los restos de un misil en medio de ataques iraníes",
+   "bajada": "Redacción Internacional, 2 ene (EFE).- Una persona murió y dos resultaron heridas este sábado en Dubái a raíz de la caída de restos de un misil antiaéreo, en el contexto de la nueva ofensiva de EE.UU. e Israel contra Irán y la respuesta de Teherán, apuntaron las autoridades emiratíes.",
+   "leer": "Un muerto y dos heridos en Dubái por los restos de un misil en medio de ataques iraníes. Redacción Internacional, 2 ene (EFE).- Una persona murió y dos resultaron heridas este sábado en Dubái a raíz de la caída de restos de un misil antiaéreo, en el contexto de la nueva ofensiva de EE.UU. e Israel contra Irán y la respuesta de Teherán, apuntaron las autoridades emiratíes.",
+   "fuente": "infobae.com",
+   "t": 1798869626000
+  },
+  {
+   "tema": "actualidad",
+   "titulo": "Daniel López Rosetti explicó por qué moverse es fundamental para la salud del cuerpo y la mente",
+   "bajada": "El especialista detalló cómo la actividad programada impacta en la salud mental; sostiene que el ejercicio físico actúa como una herramienta terapéutica efectiva para pacientes con cuadros de tristeza.",
+   "leer": "Daniel López Rosetti explicó por qué moverse es fundamental para la salud del cuerpo y la mente. El especialista detalló cómo la actividad programada impacta en la salud mental; sostiene que el ejercicio físico actúa como una herramienta terapéutica efectiva para pacientes con cuadros de tristeza.",
+   "fuente": "lanacion.com.ar",
+   "t": 1798869600000
+  },
+  {
+   "tema": "actualidad",
+   "titulo": "El régimen de Irán ratificó su respaldo a la dictadura cubana tras el operativo de Estados Unidos",
+   "bajada": "La cancillería felicitó este viernes a las autoridades y a la población de la isla por el Día de la Liberación y denunció la presión económica ejercida por Washington contra el país caribeño.",
+   "leer": "El régimen de Irán ratificó su respaldo a la dictadura cubana tras el operativo de Estados Unidos. La cancillería felicitó este viernes a las autoridades y a la población de la isla por el Día de la Liberación y denunció la presión económica ejercida por Washington contra el país caribeño.",
+   "fuente": "infobae.com",
+   "t": 1798869570000
+  },
+  {
+   "tema": "actualidad",
+   "titulo": "Así es MOAB, la poderosa arma que lanzó Estados Unidos este sábado contra Irán: \"la madre de todas las bombas\"",
+   "bajada": "Trump confirmó que lanzaron el proyectil durante la ofensiva. Desde la guerra contra Afganistán que Estados Unidos no la utilizaba. Es considerada el arma no nuclear más poderosa de Estados Unidos. Pesa casi 10.000 kilos.",
+   "leer": "Así es MOAB, la poderosa arma que lanzó Estados Unidos este sábado contra Irán: \"la madre de todas las bombas\". Trump confirmó que lanzaron el proyectil durante la ofensiva. Desde la guerra contra Afganistán que Estados Unidos no la utilizaba. Es considerada el arma no nuclear más poderosa de Estados Unidos. Pesa casi 10.000 kilos.",
+   "fuente": "clarin.com",
+   "t": 1798868415000
+  },
+  {
+   "tema": "fútbol",
+   "titulo": "San Lorenzo arranca la pretemporada con casi 20 bajas y sin refuerzos",
+   "bajada": "",
+   "leer": "San Lorenzo arranca la pretemporada con casi 20 bajas y sin refuerzos.",
+   "fuente": "Mundo Azulgrana",
+   "t": 1798867886000
+  },
+  {
+   "tema": "actualidad",
+   "titulo": "Josh Allen, quarterback de los Buffalo Bills, sobre la presión de rendir en la NFL: \"No he jugado mi mejor fútbol en las últimas semanas\"",
+   "bajada": "El quarterback reconoció que atravesaba un período de rendimiento irregular, aunque su equipo continuaba ganando. Sus palabras reflejan la presión que enfrentan las grandes figuras del deporte profesional.",
+   "leer": "Josh Allen, quarterback de los Buffalo Bills, sobre la presión de rendir en la NFL: \"No he jugado mi mejor fútbol en las últimas semanas\". El quarterback reconoció que atravesaba un período de rendimiento irregular, aunque su equipo continuaba ganando. Sus palabras reflejan la presión que enfrentan las grandes figuras del deporte profesional.",
+   "fuente": "clarin.com",
+   "t": 1798867455000
+  },
+  {
+   "tema": "actualidad",
+   "titulo": "Rosa Gallardo, 41 años, explica qué encontró en un pueblo de Málaga para dejar atrás la ciudad: \"Dejé Madrid y Londres para empezar una nueva vida en Villanueva del Trabuco\"",
+   "bajada": "La decisión respondió al deseo de llevar una vida más tranquila, con gastos más moderados respecto a una gran ciudad. En su nuevo lugar, encontró el espacio para desarrollar su pasión por la fotografía.",
+   "leer": "Rosa Gallardo, 41 años, explica qué encontró en un pueblo de Málaga para dejar atrás la ciudad: \"Dejé Madrid y Londres para empezar una nueva vida en Villanueva del Trabuco\". La decisión respondió al deseo de llevar una vida más tranquila, con gastos más moderados respecto a una gran ciudad. En su nuevo lugar, encontró el espacio para desarrollar su pasión por la fotografía.",
+   "fuente": "clarin.com",
+   "t": 1798867216000
+  },
+  {
+   "tema": "fútbol",
+   "titulo": "Furor por ver a River y a Messi en el Monumental: qué sector queda disponible en medio de la preventa",
+   "bajada": "",
+   "leer": "Furor por ver a River y a Messi en el Monumental: qué sector queda disponible en medio de la preventa.",
+   "fuente": "Olé",
+   "t": 1798865325000
+  },
+  {
+   "tema": "música",
+   "titulo": "\"Spinetta InVisible y el Jardín de sus presentes\"",
+   "bajada": "",
+   "leer": "\"Spinetta InVisible y el Jardín de sus presentes\".",
+   "fuente": "El Tribuno",
+   "t": 1798862700000
+  },
+  {
+   "tema": "recitales",
+   "titulo": "Luis Miguel agotó ya dos Vélez y anunció una 3ª fecha para diciembre de 2027, ante la enorme demanda de sus fanáticos",
+   "bajada": "",
+   "leer": "Luis Miguel agotó ya dos Vélez y anunció una 3ª fecha para diciembre de 2027, ante la enorme demanda de sus fanáticos.",
+   "fuente": "https://www.lafolkargentina.com.ar/",
+   "t": 1798861331000
+  },
+  {
+   "tema": "el mundo",
+   "titulo": "En un masivo ataque, Estados Unidos e Israel alcanzaron el búnker del líder supremo de Irán, Mojtaba Khamenei",
+   "bajada": "Se reportaron múltiples estallidos en la capital iraní. También en Mashhad, la segunda ciudad del país y en la que se cree estaba el líder del régimen teocrático. El presidente de EE.UU. dijo que la ofensiva tiene una magnitud \"como rara vez se ha visto en la era militar moderna\".",
+   "leer": "En un masivo ataque, Estados Unidos e Israel alcanzaron el búnker del líder supremo de Irán, Mojtaba Khamenei. Se reportaron múltiples estallidos en la capital iraní. También en Mashhad, la segunda ciudad del país y en la que se cree estaba el líder del régimen teocrático. El presidente de EE.UU. dijo que la ofensiva tiene una magnitud \"como rara vez se ha visto en la era militar moderna\".",
+   "fuente": "clarin.com",
+   "t": 1798861168000
+  },
+  {
+   "tema": "el mundo",
+   "titulo": "Crece la escalada bélica: Irán anunció el inicio de una ofensiva contra Estados Unidos e Israel \"sin límites geográficos\"",
+   "bajada": "El portavoz del Cuartel General Central Jatam al Anbiya, coronel Ebrahim Zolfagari, confirmó el inicio de una contestación contundente ante las recientes agresiones. Desde Teherán advirtieron que cualquier amenaza recibirá una réplica devastadora e inmediata que no reconocerá fronteras.",
+   "leer": "Crece la escalada bélica: Irán anunció el inicio de una ofensiva contra Estados Unidos e Israel \"sin límites geográficos\". El portavoz del Cuartel General Central Jatam al Anbiya, coronel Ebrahim Zolfagari, confirmó el inicio de una contestación contundente ante las recientes agresiones. Desde Teherán advirtieron que cualquier amenaza recibirá una réplica devastadora e inmediata que no reconocerá fronteras.",
+   "fuente": "clarin.com",
+   "t": 1798851727000
+  },
+  {
+   "tema": "fútbol",
+   "titulo": "Vélez cumplió 117 años: los cinco hitos de su historia, sus ídolos y desafíos para el 2027",
+   "bajada": "En un nuevo aniversario del Fortín, Olé repasa sus jornadas de gloria. Las figuras que lo ubicaron como una institución modelo para el fútbol argentino y el objetivo del club con Quinteros a la cabeza.",
+   "leer": "Vélez cumplió 117 años: los cinco hitos de su historia, sus ídolos y desafíos para el 2027. En un nuevo aniversario del Fortín, Olé repasa sus jornadas de gloria. Las figuras que lo ubicaron como una institución modelo para el fútbol argentino y el objetivo del club con Quinteros a la cabeza.",
+   "fuente": "ole.com.ar",
+   "t": 1798848958000
+  },
+  {
+   "tema": "fútbol",
+   "titulo": "El nuevo presidente de Independiente denuncia que Grindetti dejó una deuda de 9500 millones en cheques rechaza",
+   "bajada": "",
+   "leer": "El nuevo presidente de Independiente denuncia que Grindetti dejó una deuda de 9500 millones en cheques rechaza.",
+   "fuente": "La Política Online",
+   "t": 1798848108000
+  },
+  {
+   "tema": "fútbol",
+   "titulo": "El mensaje de Bizarrap a Vélez por su aniversario: \"Espero que tengamos muchas alegrías en 2027\"",
+   "bajada": "El reconocido productor musical, que es hincha del Fortín, grabó un video para hacerle llegar un cálido saludo a los socios de cara al año entrante. Mirá...",
+   "leer": "El mensaje de Bizarrap a Vélez por su aniversario: \"Espero que tengamos muchas alegrías en 2027\". El reconocido productor musical, que es hincha del Fortín, grabó un video para hacerle llegar un cálido saludo a los socios de cara al año entrante. Mirá...",
+   "fuente": "ole.com.ar",
+   "t": 1798848007000
+  },
+  {
+   "tema": "fútbol",
+   "titulo": "El rival de Boca Juniors en Copa Argentina fichó a un futbolista de apellido Messi: su historia",
+   "bajada": "",
+   "leer": "El rival de Boca Juniors en Copa Argentina fichó a un futbolista de apellido Messi: su historia.",
+   "fuente": "Infobae",
+   "t": 1798846980000
+  },
+  {
+   "tema": "fútbol",
+   "titulo": "Matías Galarza alimentó la ilusión de jugar en Boca con un sugestivo posteo",
+   "bajada": "",
+   "leer": "Matías Galarza alimentó la ilusión de jugar en Boca con un sugestivo posteo.",
+   "fuente": "TyC Sports",
+   "t": 1798846594000
   },
   {
    "tema": "fútbol",
@@ -50,28 +170,12 @@
    "t": 1798844904000
   },
   {
-   "tema": "fútbol",
-   "titulo": "Arambarri, a un paso de dejar River: se reactivó lo del Osasuna",
-   "bajada": "Tras el freno de los últimos días, hay un principio de entendimiento para que el volante uruguayo sea cedido por seis meses y con una cláusula de obligación de compra.",
-   "leer": "Arambarri, a un paso de dejar River: se reactivó lo del Osasuna. Tras el freno de los últimos días, hay un principio de entendimiento para que el volante uruguayo sea cedido por seis meses y con una cláusula de obligación de compra.",
-   "fuente": "ole.com.ar",
-   "t": 1798844875000
-  },
-  {
-   "tema": "fútbol",
-   "titulo": "Detalles exclusivos: así será la vuelta de Boca al trabajo para buscar seguir ganando en el 2027",
-   "bajada": "El plantel xeneize vuelve de sus vacaciones y comienza este sábado la pretemporada en Ezeiza. Los puntos positivos, los nombres que se vienen y las diferencia con el semestre anterior.",
-   "leer": "Detalles exclusivos: así será la vuelta de Boca al trabajo para buscar seguir ganando en el 2027. El plantel xeneize vuelve de sus vacaciones y comienza este sábado la pretemporada en Ezeiza. Los puntos positivos, los nombres que se vienen y las diferencia con el semestre anterior.",
-   "fuente": "ole.com.ar",
-   "t": 1798844858000
-  },
-  {
-   "tema": "actualidad",
-   "titulo": "Mundial femenino 2027: el desafío histórico de la Argentina, que se medirá con España, la gran candidata",
-   "bajada": "El seleccionado de Germán Portanova disputará su quinta Copa del Mundo y buscará superar por primera vez la etapa de grupos; Brasil será el anfitrión de una edición inédita en Sudamérica.",
-   "leer": "Mundial femenino 2027: el desafío histórico de la Argentina, que se medirá con España, la gran candidata. El seleccionado de Germán Portanova disputará su quinta Copa del Mundo y buscará superar por primera vez la etapa de grupos; Brasil será el anfitrión de una edición inédita en Sudamérica.",
-   "fuente": "lanacion.com.ar",
-   "t": 1798844797000
+   "tema": "clima",
+   "titulo": "Qué anticipa el SMN sobre las lluvias y temperaturas este verano",
+   "bajada": "",
+   "leer": "Qué anticipa el SMN sobre las lluvias y temperaturas este verano.",
+   "fuente": "La Arena",
+   "t": 1798844874000
   },
   {
    "tema": "fútbol",
@@ -82,15 +186,15 @@
    "t": 1798844661000
   },
   {
-   "tema": "música",
-   "titulo": "Visitas nacionales e internacionales en icónicos espacios culturales: un repaso de lo que dejó el 2026 en Rosario",
-   "bajada": "",
-   "leer": "Visitas nacionales e internacionales en icónicos espacios culturales: un repaso de lo que dejó el 2026 en Rosario.",
-   "fuente": "Diario Digital Conclusión",
-   "t": 1798844121000
+   "tema": "economía",
+   "titulo": "Fraude digital: la Inteligencia Artificial ejecutará el 95% de los ataques este año",
+   "bajada": "Al cierre del 2026 el 63% de las estafas se hacían con este método. Los agentes de IA ganan protagonismo y son capaces de ejecutar tareas de forma autónoma.",
+   "leer": "Fraude digital: la Inteligencia Artificial ejecutará el 95% de los ataques este año. Al cierre del 2026 el 63% de las estafas se hacían con este método. Los agentes de IA ganan protagonismo y son capaces de ejecutar tareas de forma autónoma.",
+   "fuente": "clarin.com",
+   "t": 1798843632000
   },
   {
-   "tema": "actualidad",
+   "tema": "deportes",
    "titulo": "Boca y River, recargados: así se preparan para un 2027 con la Copa Libertadores como principal obsesión",
    "bajada": "Tras repartirse cinco de los nueve títulos de la última temporada, los dos gigantes del fútbol argentino quieren iniciar un nuevo ciclo de dominio. Con Arruabarrena y Ponzio respaldados y refuerzos puntuales en carpeta, apuntan a cortar la hegemonía brasileña en Sudamérica.",
    "leer": "Boca y River, recargados: así se preparan para un 2027 con la Copa Libertadores como principal obsesión. Tras repartirse cinco de los nueve títulos de la última temporada, los dos gigantes del fútbol argentino quieren iniciar un nuevo ciclo de dominio. Con Arruabarrena y Ponzio respaldados y refuerzos puntuales en carpeta, apuntan a cortar la hegemonía brasileña en Sudamérica.",
@@ -98,20 +202,20 @@
    "t": 1798843371000
   },
   {
-   "tema": "actualidad",
-   "titulo": "Gregory Walton, psicólogo de la Universidad de Stanford, sobre cómo superar las inseguridades: \"Las dudas como estas, si no se abordan, pueden hacerse realidad\"",
-   "bajada": "La psicología estudia cómo las inseguridades pueden condicionar nuestras decisiones y qué pequeños cambios ayudan a recuperar la confianza y afrontar nuevos desafíos.",
-   "leer": "Gregory Walton, psicólogo de la Universidad de Stanford, sobre cómo superar las inseguridades: \"Las dudas como estas, si no se abordan, pueden hacerse realidad\". La psicología estudia cómo las inseguridades pueden condicionar nuestras decisiones y qué pequeños cambios ayudan a recuperar la confianza y afrontar nuevos desafíos.",
+   "tema": "política",
+   "titulo": "José Luis Manzano le puso un 9 al Gobierno de Milei y destacó la velocidad del ajuste: \"Nunca se vio esta disciplina fiscal y monetaria\"",
+   "bajada": "El empresario y ex ministro del Interior de Carlos Saúl Menem elogió la gestión libertaria. También habló de Axel Kicillof y de Sergio Massa.",
+   "leer": "José Luis Manzano le puso un 9 al Gobierno de Milei y destacó la velocidad del ajuste: \"Nunca se vio esta disciplina fiscal y monetaria\". El empresario y ex ministro del Interior de Carlos Saúl Menem elogió la gestión libertaria. También habló de Axel Kicillof y de Sergio Massa.",
    "fuente": "clarin.com",
-   "t": 1798843330000
+   "t": 1798841562000
   },
   {
-   "tema": "actualidad",
-   "titulo": "Reportan explosiones en una ciudad clave para el régimen de Irán, en medio de amenazas de ataques por parte de Trump",
-   "bajada": "Mohsen Rezaei advirtió a Estados Unidos que una nueva agresión provocará una respuesta con una capacidad ofensiva inédita de las Fuerzas Armadas de la República Islámica. Londres había retirado a su personal militar del país.",
-   "leer": "Reportan explosiones en una ciudad clave para el régimen de Irán, en medio de amenazas de ataques por parte de Trump. Mohsen Rezaei advirtió a Estados Unidos que una nueva agresión provocará una respuesta con una capacidad ofensiva inédita de las Fuerzas Armadas de la República Islámica. Londres había retirado a su personal militar del país.",
-   "fuente": "clarin.com",
-   "t": 1798842718000
+   "tema": "fútbol",
+   "titulo": "Lejos de Vélez y Racing: se definió el destino de Matías Pellegrini",
+   "bajada": "",
+   "leer": "Lejos de Vélez y Racing: se definió el destino de Matías Pellegrini.",
+   "fuente": "TyC Sports",
+   "t": 1798841540000
   },
   {
    "tema": "economía",
@@ -122,28 +226,20 @@
    "t": 1798840440000
   },
   {
+   "tema": "política",
+   "titulo": "La pelea por la comunicación alteró al mundo peronista y dos demandas acechan a Milei",
+   "bajada": "La entrevista de Rosemblat y cambios en la grilla impactaron en la oposición. El Presidente entra al 2027 con reclamos por los salarios y el empleo.",
+   "leer": "La pelea por la comunicación alteró al mundo peronista y dos demandas acechan a Milei. La entrevista de Rosemblat y cambios en la grilla impactaron en la oposición. El Presidente entra al 2027 con reclamos por los salarios y el empleo.",
+   "fuente": "clarin.com",
+   "t": 1798839270000
+  },
+  {
    "tema": "música",
    "titulo": "Mala Sangre se sube al escenario este domingo y promete otra noche ricotera imperdible",
    "bajada": "",
    "leer": "Mala Sangre se sube al escenario este domingo y promete otra noche ricotera imperdible.",
    "fuente": "Mi 8 - Mar del Plata",
    "t": 1798838903000
-  },
-  {
-   "tema": "fútbol",
-   "titulo": "En Europa aseguran que un gigante del fútbol mundial pagaría la cláusula de Leonel Flores",
-   "bajada": "",
-   "leer": "En Europa aseguran que un gigante del fútbol mundial pagaría la cláusula de Leonel Flores.",
-   "fuente": "TyC Sports",
-   "t": 1798838281000
-  },
-  {
-   "tema": "fútbol",
-   "titulo": "La tajante decisión de Arruabarrena con los jugadores que deben volver a Boca",
-   "bajada": "",
-   "leer": "La tajante decisión de Arruabarrena con los jugadores que deben volver a Boca.",
-   "fuente": "Olé",
-   "t": 1798837667000
   },
   {
    "tema": "política",
@@ -162,30 +258,6 @@
    "t": 1798837096000
   },
   {
-   "tema": "política",
-   "titulo": "El plan de Milei para ganar en primera vuelta: los acuerdos de Karina y la pelea con Kicillof",
-   "bajada": "El equilibrio frágil de La Libertad Avanza: entre el exitismo, la polarización con el gobernador bonearense y las negociaciones con gobernadores. El Presidente viaja al Foro Económico en Suiza y a Córdoba y se recluye en Olivos antes del inicio de las sesiones extraordinarias.",
-   "leer": "El plan de Milei para ganar en primera vuelta: los acuerdos de Karina y la pelea con Kicillof. El equilibrio frágil de La Libertad Avanza: entre el exitismo, la polarización con el gobernador bonearense y las negociaciones con gobernadores. El Presidente viaja al Foro Económico en Suiza y a Córdoba y se recluye en Olivos antes del inicio de las sesiones extraordinarias.",
-   "fuente": "clarin.com",
-   "t": 1798836463000
-  },
-  {
-   "tema": "el mundo",
-   "titulo": "Los demócratas asumen la mayoría en el Congreso de EE.UU. y Europa respira aliviada",
-   "bajada": "La Unión Europea espera que el nuevo equilibrio político en Washington modere las políticas más agresivas de Donald Trump. Aranceles, guerra en Ucrania y otros temas sensibles para la relación transoceánica.",
-   "leer": "Los demócratas asumen la mayoría en el Congreso de EE.UU. y Europa respira aliviada. La Unión Europea espera que el nuevo equilibrio político en Washington modere las políticas más agresivas de Donald Trump. Aranceles, guerra en Ucrania y otros temas sensibles para la relación transoceánica.",
-   "fuente": "clarin.com",
-   "t": 1798835410000
-  },
-  {
-   "tema": "fútbol",
-   "titulo": "La camiseta de River por los 125 años, la mejor del mundo en 2026",
-   "bajada": "",
-   "leer": "La camiseta de River por los 125 años, la mejor del mundo en 2026.",
-   "fuente": "Olé",
-   "t": 1798835175000
-  },
-  {
    "tema": "recitales",
    "titulo": "Eruca Sativa volverá a GAP el 29 de enero",
    "bajada": "",
@@ -202,28 +274,12 @@
    "t": 1798833880000
   },
   {
-   "tema": "política",
-   "titulo": "Milei redobló sus acusaciones contra Villarruel tras el mensaje que la vice publicó por Año Nuevo con foco en la crisis laboral: \"Había una cómplice adentro\"",
-   "bajada": "El Presidente afirmó que, en 2025, el kirchnerismo intentó un \"golpe de Estado\" y que la vicepresidenta trabajó \"activamente\" para ayudar a que eso se concretara.",
-   "leer": "Milei redobló sus acusaciones contra Villarruel tras el mensaje que la vice publicó por Año Nuevo con foco en la crisis laboral: \"Había una cómplice adentro\". El Presidente afirmó que, en 2025, el kirchnerismo intentó un \"golpe de Estado\" y que la vicepresidenta trabajó \"activamente\" para ayudar a que eso se concretara.",
-   "fuente": "clarin.com",
-   "t": 1798833816000
-  },
-  {
    "tema": "fútbol",
    "titulo": "El sorpresivo mensaje de fin de año de Baltasar Rodríguez que hizo reaccionar a los hinchas de Racing",
    "bajada": "",
    "leer": "El sorpresivo mensaje de fin de año de Baltasar Rodríguez que hizo reaccionar a los hinchas de Racing.",
    "fuente": "0221",
    "t": 1798831140000
-  },
-  {
-   "tema": "el mundo",
-   "titulo": "Tragedia en Bolivia: al menos 10 muertos y cinco heridos al caer el vehículo que trasladaba a una banda de cumbia durante los festejos Año Nuevo",
-   "bajada": "Integrantes del grupo \"Sabor Cumbiero\" iban a un festejo por Año Nuevo a Consata, en el norte de La Paz. Las intensas lluvias habrían deteriorado el camino.",
-   "leer": "Tragedia en Bolivia: al menos 10 muertos y cinco heridos al caer el vehículo que trasladaba a una banda de cumbia durante los festejos Año Nuevo. Integrantes del grupo \"Sabor Cumbiero\" iban a un festejo por Año Nuevo a Consata, en el norte de La Paz. Las intensas lluvias habrían deteriorado el camino.",
-   "fuente": "clarin.com",
-   "t": 1798830742000
   },
   {
    "tema": "deportes",
@@ -240,14 +296,6 @@
    "leer": "Video: un joven que se puso a tirar pirotecnia desde un auto a toda velocidad por una rambla de Punta del Este en Año Nuevo. Hubo un repudio generalizado en redes sociales tras viralizarse la grabación. A bordo de un automóvil blanco en movimiento, el muchacho asomó el torso para accionar elementos pirotécnicos en plena vía pública.",
    "fuente": "clarin.com",
    "t": 1798829054000
-  },
-  {
-   "tema": "deportes",
-   "titulo": "Cristiano Ronaldo y su peor inicio de 2027: no hizo goles, Al Nassr perdió el clásico y los rivales le gritaron \"Messi, Messi, Messi\"",
-   "bajada": "El \"Bicho\" sigue a ocho tantos de los 1.000 y fue reemplazado en el final del duelo contra Al Hilal, que ganó 1-0 y abrió la brecha como líder a seis puntos. Mirá el resumen.",
-   "leer": "Cristiano Ronaldo y su peor inicio de 2027: no hizo goles, Al Nassr perdió el clásico y los rivales le gritaron \"Messi, Messi, Messi\". El \"Bicho\" sigue a ocho tantos de los 1.000 y fue reemplazado en el final del duelo contra Al Hilal, que ganó 1-0 y abrió la brecha como líder a seis puntos. Mirá el resumen.",
-   "fuente": "clarin.com",
-   "t": 1798828814000
   },
   {
    "tema": "clima",
@@ -268,8 +316,8 @@
   {
    "tema": "economía",
    "titulo": "Hackeo a la empresa que procesa pagos de Visa, Mastercard y American Express: paso a paso, qué hacer si bloquearon tu tarjeta",
-   "bajada": "Prisma sufrió en las últimas horas una filtración de datos por un ciberataque, e inhabilitó los plásticos como medida preventiva.",
-   "leer": "Hackeo a la empresa que procesa pagos de Visa, Mastercard y American Express: paso a paso, qué hacer si bloquearon tu tarjeta. Prisma sufrió en las últimas horas una filtración de datos por un ciberataque, e inhabilitó los plásticos como medida preventiva.",
+   "bajada": "Prisma inhabilitó algunos plásticos como medida preventiva tras el hackeo que sufrió el 30 de diciembre. Cómo saber si tu tarjeta está afectada, qué datos revisar y qué pasa con las compras.",
+   "leer": "Hackeo a la empresa que procesa pagos de Visa, Mastercard y American Express: paso a paso, qué hacer si bloquearon tu tarjeta. Prisma inhabilitó algunos plásticos como medida preventiva tras el hackeo que sufrió el 30 de diciembre. Cómo saber si tu tarjeta está afectada, qué datos revisar y qué pasa con las compras.",
    "fuente": "clarin.com",
    "t": 1798825447000
   },
@@ -299,22 +347,6 @@
   },
   {
    "tema": "fútbol",
-   "titulo": "Baltasar Rodríguez les pidió disculpas a los hinchas de Racing: “Siempre estaré agradecido”",
-   "bajada": "",
-   "leer": "Baltasar Rodríguez les pidió disculpas a los hinchas de Racing: “Siempre estaré agradecido”.",
-   "fuente": "TyC Sports",
-   "t": 1798814252000
-  },
-  {
-   "tema": "fútbol",
-   "titulo": "San Lorenzo consiguió el dinero y le pagará a Piatti: de dónde salió la plata",
-   "bajada": "",
-   "leer": "San Lorenzo consiguió el dinero y le pagará a Piatti: de dónde salió la plata.",
-   "fuente": "Mundo Azulgrana",
-   "t": 1798814031000
-  },
-  {
-   "tema": "fútbol",
    "titulo": "Limpieza en San Lorenzo: los 13 jugadores que dejaron el club en el inicio del 2027",
    "bajada": "",
    "leer": "Limpieza en San Lorenzo: los 13 jugadores que dejaron el club en el inicio del 2027.",
@@ -328,46 +360,6 @@
    "leer": "Los nuevos Dumbledore, McGonagall, Snape y Hagrid: cómo entrar en un personaje que el público ya cree conocer. • John Lithgow confiesa que empezó a filmar aterrado y Janet McTeer lleva en su vestuario un recuerdo de Maggie Smith. • Paapa Essiedu pasó de esperar los libros a medianoche a interpretar a Snape, y Nick Frost todavía no cae.",
    "fuente": "clarin.com",
    "t": 1798807086000
-  },
-  {
-   "tema": "clima",
-   "titulo": "Sube la temperatura en el AMBA y hay alerta por tormentas",
-   "bajada": "",
-   "leer": "Sube la temperatura en el AMBA y hay alerta por tormentas.",
-   "fuente": "Diario El Norte - San Nicolás",
-   "t": 1798805453000
-  },
-  {
-   "tema": "fútbol",
-   "titulo": "Independiente cumplió 122 años: cinco proezas, ídolos, desafíos y todos sus títulos",
-   "bajada": "",
-   "leer": "Independiente cumplió 122 años: cinco proezas, ídolos, desafíos y todos sus títulos.",
-   "fuente": "Olé",
-   "t": 1798799404000
-  },
-  {
-   "tema": "recitales",
-   "titulo": "Recitales 2027 en Argentina: fechas y artistas confirmados",
-   "bajada": "",
-   "leer": "Recitales 2027 en Argentina: fechas y artistas confirmados.",
-   "fuente": "Opinando San Nicolás",
-   "t": 1798796340000
-  },
-  {
-   "tema": "espectáculos",
-   "titulo": "Qué hacer en Buenos Aires y en los centros turísticos el primer fin de semana del año: planes para disfrutar del viernes 1° al domingo 3, con recitales, teatro, cine, streaming y muestras",
-   "bajada": "Desde teatros y clubes hasta el sillón de casa: planes para todos este finde en la ciudad. Este viernes, sábado, domingo, lunes y martes también hay una gran oferta de espectáculos en las sierras o en la costa.",
-   "leer": "Qué hacer en Buenos Aires y en los centros turísticos el primer fin de semana del año: planes para disfrutar del viernes 1° al domingo 3, con recitales, teatro, cine, streaming y muestras. Desde teatros y clubes hasta el sillón de casa: planes para todos este finde en la ciudad. Este viernes, sábado, domingo, lunes y martes también hay una gran oferta de espectáculos en las sierras o en la costa.",
-   "fuente": "clarin.com",
-   "t": 1798794008000
-  },
-  {
-   "tema": "tecnología",
-   "titulo": "Baches, inflación y elecciones: cómo es MuniSim, el videojuego viral que te permite ser intendente de tu ciudad",
-   "bajada": "Fue desarrollado en un mes por un ingeniero informático del conurbano bonaerense con ayuda de la inteligencia artificial. Recrea ciudades argentinas con sus calles, barrios y lugares emblemáticos. Cómo jugar gratis desde el celular o la computadora.",
-   "leer": "Baches, inflación y elecciones: cómo es MuniSim, el videojuego viral que te permite ser intendente de tu ciudad. Fue desarrollado en un mes por un ingeniero informático del conurbano bonaerense con ayuda de la inteligencia artificial. Recrea ciudades argentinas con sus calles, barrios y lugares emblemáticos. Cómo jugar gratis desde el celular o la computadora.",
-   "fuente": "clarin.com",
-   "t": 1798794005000
   }
  ]
 }
